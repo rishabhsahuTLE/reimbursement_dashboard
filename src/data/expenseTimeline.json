@@ -1,0 +1,4475 @@
+{
+  "generatedAt": "2026-08-11T12:54:33.626Z",
+  "monthly": {
+    "periods": [
+      "2025-11",
+      "2025-12",
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07"
+    ],
+    "byDepartment": [
+      {
+        "department": "Administration",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          1200,
+          55534,
+          0,
+          36040,
+          0
+        ]
+      },
+      {
+        "department": "DA Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          9896,
+          5229,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "department": "DSO",
+        "series": [
+          0,
+          5610,
+          12272.82,
+          46774.4,
+          100294.95000000003,
+          147044,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "department": "Edtech Corporate",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          171819,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "department": "Enterprise",
+        "series": [
+          0,
+          0,
+          0,
+          3816,
+          19749.16,
+          64772.090000000004,
+          63164.03999999999,
+          59751.85,
+          66982
+        ]
+      },
+      {
+        "department": "Finance",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          3598.96,
+          24311.15,
+          0,
+          30366.9,
+          0
+        ]
+      },
+      {
+        "department": "Human Resources",
+        "series": [
+          0,
+          0,
+          8200,
+          0,
+          22415,
+          20477.629999999997,
+          5095,
+          9232.01,
+          0
+        ]
+      },
+      {
+        "department": "Impact",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          38668.28,
+          17121,
+          40501,
+          0
+        ]
+      },
+      {
+        "department": "Impact Projects",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          6340,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "department": "Leadership",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          53975,
+          13717,
+          132053,
+          0
+        ]
+      },
+      {
+        "department": "Marketing",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          9012,
+          27409.94,
+          5339,
+          3137,
+          5999
+        ]
+      },
+      {
+        "department": "Operations",
+        "series": [
+          0,
+          42762,
+          4558,
+          4648.33,
+          339865.44,
+          374533.89,
+          229916.52999999997,
+          270427.1,
+          42470.740000000005
+        ]
+      },
+      {
+        "department": "Premier B2C",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          13238.33,
+          0
+        ]
+      },
+      {
+        "department": "Premier BD",
+        "series": [
+          33112,
+          65805,
+          2690,
+          10929,
+          70226,
+          27741,
+          9376,
+          0,
+          0
+        ]
+      },
+      {
+        "department": "Premier Institutes",
+        "series": [
+          0,
+          0,
+          108643,
+          88087,
+          0,
+          71201.08,
+          27978.019999999997,
+          19332,
+          0
+        ]
+      },
+      {
+        "department": "Technology",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          61462.159999999996,
+          91944.53,
+          153515.79,
+          243855.12999999998,
+          895
+        ]
+      },
+      {
+        "department": "TLG",
+        "series": [
+          0,
+          0,
+          7081,
+          11650,
+          30816.079999999998,
+          46249.63,
+          55318.630000000005,
+          2891,
+          0
+        ]
+      },
+      {
+        "department": "University B2C",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          44125,
+          22459.989999999998,
+          119614.38,
+          6403.2
+        ]
+      },
+      {
+        "department": "University BD",
+        "series": [
+          0,
+          3664.85,
+          7826.719999999999,
+          9517.93,
+          88841.95,
+          199727.09000000003,
+          246519.46000000008,
+          153230.07,
+          10012
+        ]
+      },
+      {
+        "department": "University Sales",
+        "series": [
+          0,
+          0,
+          10849,
+          20780,
+          24668,
+          229178.97000000003,
+          213962.38,
+          90058,
+          0
+        ]
+      }
+    ],
+    "byEmployee": [
+      {
+        "empCode": "SG0040",
+        "name": "Maniraj Nadar",
+        "department": "Technology",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          13166,
+          0,
+          130145,
+          142672,
+          0
+        ]
+      },
+      {
+        "empCode": "T15280",
+        "name": "Pooja Bhushan",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          245408,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T13872",
+        "name": "Shashwat Sagar Dubey",
+        "department": "Premier BD",
+        "series": [
+          5650,
+          65805,
+          76650,
+          70440,
+          21700,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "SG0014",
+        "name": "Shantanu Rooj",
+        "department": "Leadership",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          53975,
+          13717,
+          132053,
+          0
+        ]
+      },
+      {
+        "empCode": "T16783",
+        "name": "Swen Deepak Pegado",
+        "department": "Technology",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          47401.159999999996,
+          52029.53,
+          16689.79,
+          63989.22,
+          0
+        ]
+      },
+      {
+        "empCode": "T12988",
+        "name": "Vikash Sharma",
+        "department": "Premier BD",
+        "series": [
+          27462,
+          0,
+          24153,
+          24148,
+          37801,
+          37540,
+          8576,
+          19332,
+          0
+        ]
+      },
+      {
+        "empCode": "T12553",
+        "name": "Jaideep Prem Kewalramani",
+        "department": "Edtech Corporate",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          171819,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T15046",
+        "name": "Purushotham R",
+        "department": "University B2C",
+        "series": [
+          0,
+          0,
+          0,
+          14383,
+          15286,
+          61305,
+          37003,
+          30783,
+          0
+        ]
+      },
+      {
+        "empCode": "T17010",
+        "name": "Ashutosh Dubey",
+        "department": "University BD",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          14696,
+          54289.95,
+          36718.85,
+          31932.67,
+          0
+        ]
+      },
+      {
+        "empCode": "SG0091",
+        "name": "Iyaz Ahmed",
+        "department": "University B2C",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          26841,
+          44007,
+          26442,
+          38808,
+          0
+        ]
+      },
+      {
+        "empCode": "T11305",
+        "name": "Atul Kumar Rana",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          3000,
+          31438,
+          74443,
+          6055.85,
+          2523,
+          0
+        ]
+      },
+      {
+        "empCode": "SG0506",
+        "name": "Chetan Dixit",
+        "department": "University Sales",
+        "series": [
+          0,
+          0,
+          0,
+          7425,
+          0,
+          62066,
+          39766,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T15255",
+        "name": "Shubham Dubey",
+        "department": "University BD",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          5962,
+          31843,
+          29223,
+          36020,
+          3431
+        ]
+      },
+      {
+        "empCode": "T11537",
+        "name": "Harsh Vardhan",
+        "department": "Enterprise",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          3490,
+          31960,
+          28413,
+          34107,
+          2340
+        ]
+      },
+      {
+        "empCode": "T15657",
+        "name": "Varun Maheshwari",
+        "department": "Impact",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          34513.28,
+          17121,
+          40501,
+          0
+        ]
+      },
+      {
+        "empCode": "T15557",
+        "name": "Adarsh Akhilesh Singh",
+        "department": "Enterprise",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          5220,
+          12899,
+          2750,
+          4300,
+          62043
+        ]
+      },
+      {
+        "empCode": "T11294",
+        "name": "Roshan Deepak Pinto",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          2739,
+          25592,
+          46277,
+          12401,
+          0
+        ]
+      },
+      {
+        "empCode": "T15226",
+        "name": "Nakul Jaydev Joshi",
+        "department": "University BD",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          21590,
+          26227,
+          13768,
+          19682,
+          0
+        ]
+      },
+      {
+        "empCode": "T11828",
+        "name": "Leelasankar Chattu",
+        "department": "University B2C",
+        "series": [
+          0,
+          0,
+          150,
+          33504.4,
+          24668,
+          21144,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T12097",
+        "name": "Rohit Dogra",
+        "department": "University BD",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          10094,
+          27471,
+          23261,
+          13952,
+          4161
+        ]
+      },
+      {
+        "empCode": "T13887",
+        "name": "Rahul Chandrakant Puri",
+        "department": "University BD",
+        "series": [
+          0,
+          3664.85,
+          7826.719999999999,
+          9517.93,
+          23009.95,
+          20932.780000000002,
+          10928.029999999999,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T16935",
+        "name": "Karishma Shashikant Shah",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          5508,
+          27607,
+          26557,
+          7386,
+          4348
+        ]
+      },
+      {
+        "empCode": "SG0037",
+        "name": "Ketan Vira",
+        "department": "Administration",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          33640,
+          0,
+          36040,
+          0
+        ]
+      },
+      {
+        "empCode": "T15604",
+        "name": "Mahesh Kumar",
+        "department": "University BD",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          4180,
+          22305,
+          34170,
+          2490,
+          2420
+        ]
+      },
+      {
+        "empCode": "T11281",
+        "name": "Swarup Bhattacharya",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          13482.02,
+          11770,
+          6651.099999999999,
+          31724.879999999997,
+          1044.65
+        ]
+      },
+      {
+        "empCode": "T17404",
+        "name": "Deepti",
+        "department": "University BD",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          5527.92,
+          38248.16,
+          19008.82,
+          0
+        ]
+      },
+      {
+        "empCode": "C16315",
+        "name": "Manjeet",
+        "department": "TLG",
+        "series": [
+          0,
+          0,
+          7081,
+          6104,
+          8328,
+          14942,
+          24807,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T14774",
+        "name": "Abhishek Kumar Singh",
+        "department": "Technology",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          895,
+          14825,
+          6681,
+          37193.91,
+          895
+        ]
+      },
+      {
+        "empCode": "T16161",
+        "name": "Aayush Lal",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          22047.97,
+          17537.96,
+          17616.510000000002,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "SG0514",
+        "name": "Mrunal Samant",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          500,
+          37129,
+          500,
+          13841,
+          4732
+        ]
+      },
+      {
+        "empCode": "T15733",
+        "name": "Priyanka Tijare",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          13747,
+          14436,
+          19800,
+          6087
+        ]
+      },
+      {
+        "empCode": "SG0516",
+        "name": "Preetish Gupta",
+        "department": "University Sales",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          17366.57,
+          24869.9,
+          880,
+          10292.21,
+          0
+        ]
+      },
+      {
+        "empCode": "T15208",
+        "name": "Vikram Kumar",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4000,
+          5000,
+          43197,
+          0
+        ]
+      },
+      {
+        "empCode": "C16314",
+        "name": "Sudhanshu Didvaniya",
+        "department": "TLG",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          10176.079999999998,
+          19323.629999999997,
+          19498.63,
+          2064,
+          0
+        ]
+      },
+      {
+        "empCode": "T16001",
+        "name": "Vijaytha Gopal Ail",
+        "department": "Finance",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          22092.800000000003,
+          0,
+          28917,
+          0
+        ]
+      },
+      {
+        "empCode": "T16637",
+        "name": "Venkata Swami Naidu Surisetty",
+        "department": "University B2C",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          17060,
+          19215,
+          12734,
+          0
+        ]
+      },
+      {
+        "empCode": "T15865",
+        "name": "Hemlata Sandhu",
+        "department": "Premier BD",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          750,
+          34370,
+          13380,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "SG0320",
+        "name": "Uditendu Bose",
+        "department": "University Sales",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          24639.690000000002,
+          13437.380000000001,
+          10348.33,
+          0
+        ]
+      },
+      {
+        "empCode": "T15293",
+        "name": "Manjot Singh Grewal",
+        "department": "University B2C",
+        "series": [
+          0,
+          0,
+          7128,
+          10257,
+          4578,
+          26078,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T16616",
+        "name": "Gaurav Vaishnav",
+        "department": "Operations",
+        "series": [
+          0,
+          42762,
+          4010,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T11748",
+        "name": "Durgesh Sharma",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          9896,
+          20091,
+          9672.5,
+          6424,
+          0
+        ]
+      },
+      {
+        "empCode": "T14999",
+        "name": "Malla Hari Krishna",
+        "department": "University B2C",
+        "series": [
+          0,
+          0,
+          3506,
+          1985,
+          1580,
+          9929,
+          13322,
+          12015.269999999999,
+          0
+        ]
+      },
+      {
+        "empCode": "T15016",
+        "name": "Partha Saha",
+        "department": "University B2C",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          12565,
+          17415,
+          9458,
+          0
+        ]
+      },
+      {
+        "empCode": "T11285",
+        "name": "Ashraf Mujawar",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          924.3299999999999,
+          7168.8099999999995,
+          14839.32,
+          12891.329999999998,
+          3588.01,
+          0
+        ]
+      },
+      {
+        "empCode": "T17472",
+        "name": "Megha Arora",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2655,
+          36190,
+          0
+        ]
+      },
+      {
+        "empCode": "SG0374",
+        "name": "Dasari Gopi",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          14760,
+          2504,
+          11297,
+          9669
+        ]
+      },
+      {
+        "empCode": "T16960",
+        "name": "Bipin Kumar Tiwari",
+        "department": "University B2C",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          16643.58,
+          15596.519999999999,
+          4795.2
+        ]
+      },
+      {
+        "empCode": "T15534",
+        "name": "Gaurav Mishra",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          1133,
+          5729,
+          7000,
+          14203,
+          8043
+        ]
+      },
+      {
+        "empCode": "T17419",
+        "name": "Sunil Rai",
+        "department": "University BD",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          7538,
+          16368.76,
+          11633.06,
+          0
+        ]
+      },
+      {
+        "empCode": "T17115",
+        "name": "Subinoy Chandra",
+        "department": "University B2C",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          15232,
+          19300,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T16006",
+        "name": "Nida Parvez",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          6420,
+          10000,
+          12880,
+          0
+        ]
+      },
+      {
+        "empCode": "T11299",
+        "name": "Pradyut Misra",
+        "department": "Enterprise",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3249,
+          17618,
+          7432,
+          0
+        ]
+      },
+      {
+        "empCode": "T13689",
+        "name": "Karan Kapoor",
+        "department": "University B2C",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          18145,
+          3983,
+          0,
+          5494,
+          588
+        ]
+      },
+      {
+        "empCode": "T14920",
+        "name": "Prabhat Kumar Trivedi",
+        "department": "University B2C",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          681,
+          13439.85,
+          397,
+          13017,
+          0
+        ]
+      },
+      {
+        "empCode": "T15478",
+        "name": "Susmita Dutta",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          15066,
+          8560,
+          3429,
+          0
+        ]
+      },
+      {
+        "empCode": "SG0182",
+        "name": "Amitava Dey",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          2522,
+          9524,
+          10873,
+          3386,
+          0
+        ]
+      },
+      {
+        "empCode": "T16992",
+        "name": "Subhash Chand Sharma",
+        "department": "University Sales",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          337,
+          21848,
+          2896,
+          730,
+          0
+        ]
+      },
+      {
+        "empCode": "T17167",
+        "name": "Ankit Sen Roy",
+        "department": "University BD",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1334.44,
+          24186.08,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "SG0400",
+        "name": "Geetika Kohli",
+        "department": "Premier Institutes",
+        "series": [
+          0,
+          0,
+          10530,
+          4428,
+          9975,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T14967",
+        "name": "Nitin Ashok Makharia",
+        "department": "Technology",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          24650,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T16921",
+        "name": "Divya Balakrishna Shetty",
+        "department": "Human Resources",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          11915,
+          12211,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T14614",
+        "name": "Isak Akkas Ali Shaikh",
+        "department": "Marketing",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          14489.94,
+          0,
+          3137,
+          5999
+        ]
+      },
+      {
+        "empCode": "T16868",
+        "name": "Priyanka Pradeep Thakur",
+        "department": "Administration",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          1200,
+          21894,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T16750",
+        "name": "Mohammad Aman",
+        "department": "University B2C",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          140,
+          4426,
+          18490,
+          0
+        ]
+      },
+      {
+        "empCode": "T14486",
+        "name": "Shubham Kumar",
+        "department": "University B2C",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4000,
+          4396,
+          13220,
+          220
+        ]
+      },
+      {
+        "empCode": "T17333",
+        "name": "Gaurav Chakraborty",
+        "department": "Enterprise",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          9155,
+          8309.04,
+          3453.85,
+          0
+        ]
+      },
+      {
+        "empCode": "T16595",
+        "name": "Sakshy Jain",
+        "department": "Human Resources",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          8266.63,
+          5095,
+          7409,
+          0
+        ]
+      },
+      {
+        "empCode": "T16333",
+        "name": "Akshay Kumar",
+        "department": "Premier Institutes",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          20073,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "C16365",
+        "name": "Arjun Kumar Mandal",
+        "department": "TLG",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          8678,
+          11013,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T15179",
+        "name": "Santhosh Singireddy",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          1020,
+          6365,
+          6443,
+          5265,
+          0
+        ]
+      },
+      {
+        "empCode": "T15933",
+        "name": "Manoj Kumar Gupta",
+        "department": "DSO",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          8833,
+          10008.96,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T16390",
+        "name": "Omesha Johari",
+        "department": "Human Resources",
+        "series": [
+          0,
+          0,
+          8200,
+          0,
+          10500,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T13954",
+        "name": "Mayank Sood",
+        "department": "Premier Institutes",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          6959.08,
+          11135.46,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T16451",
+        "name": "Vivek Kumar",
+        "department": "University B2C",
+        "series": [
+          0,
+          0,
+          1488.8200000000002,
+          0,
+          2227.6400000000003,
+          589,
+          8938,
+          4850,
+          0
+        ]
+      },
+      {
+        "empCode": "T12174",
+        "name": "Apoorv Avinash Aphale",
+        "department": "Marketing",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          9012,
+          8524,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "C16352",
+        "name": "Nachiketa Das",
+        "department": "TLG",
+        "series": [
+          0,
+          0,
+          0,
+          5546,
+          8682,
+          3306,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T16475",
+        "name": "Vinay Behl",
+        "department": "Enterprise",
+        "series": [
+          0,
+          0,
+          0,
+          2077,
+          2439,
+          0,
+          5241,
+          5171,
+          2599
+        ]
+      },
+      {
+        "empCode": "T16493",
+        "name": "Thippanagiri Umamaheswara Rao",
+        "department": "University Sales",
+        "series": [
+          0,
+          5610,
+          10849,
+          0,
+          959,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T15958",
+        "name": "Sarika Shivaprasad Hegde",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          16140.32,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T16116",
+        "name": "Anthonyalexchandar J",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          751.12,
+          3722.29,
+          6211.17,
+          3551.5499999999997,
+          1773.4099999999999
+        ]
+      },
+      {
+        "empCode": "T14858",
+        "name": "Uppalapati Venkata Tilak",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          15164.380000000001,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T17413",
+        "name": "Rakesh Kumar Pradhan",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2380,
+          12430,
+          0
+        ]
+      },
+      {
+        "empCode": "T15412",
+        "name": "Ashish Kumar Srivastava",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          6200,
+          150,
+          4992,
+          3057
+        ]
+      },
+      {
+        "empCode": "T15617",
+        "name": "Priyanka Mohan Gupta",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          6500,
+          0,
+          7100,
+          0
+        ]
+      },
+      {
+        "empCode": "T17116",
+        "name": "Ayushi Rawat",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          11378,
+          1821,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T16751",
+        "name": "Khushboo Sharma",
+        "department": "University Sales",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          5950,
+          6402,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T14142",
+        "name": "Ayush",
+        "department": "Premier B2C",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          11620,
+          0
+        ]
+      },
+      {
+        "empCode": "T12783",
+        "name": "Meenakshi Gupta",
+        "department": "University B2C",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3750,
+          7798,
+          0
+        ]
+      },
+      {
+        "empCode": "T17306",
+        "name": "Gaurav Chandani",
+        "department": "Enterprise",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          5743.55,
+          0,
+          5288,
+          0
+        ]
+      },
+      {
+        "empCode": "T17332",
+        "name": "Anjali Tiwari",
+        "department": "Impact",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          10495,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T16904",
+        "name": "Pratima Suresh Barsing",
+        "department": "University Sales",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2340,
+          4364,
+          3661,
+          0
+        ]
+      },
+      {
+        "empCode": "T16892",
+        "name": "Anmol Ramesh Shanbhag",
+        "department": "Enterprise",
+        "series": [
+          0,
+          0,
+          0,
+          1739,
+          8600.16,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T16421",
+        "name": "Kapil Mendiratta",
+        "department": "University BD",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          9310,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T17290",
+        "name": "Joyotree Roy",
+        "department": "University BD",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2258,
+          3004,
+          2915,
+          0
+        ]
+      },
+      {
+        "empCode": "SG0444",
+        "name": "Srimathi Rajagopalan",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          7753,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T15768",
+        "name": "Praneet Vijay Beera",
+        "department": "Marketing",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4396,
+          1999,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T12770",
+        "name": "Sakshi Seth",
+        "department": "University Sales",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1280,
+          3860,
+          1200,
+          0
+        ]
+      },
+      {
+        "empCode": "T16029",
+        "name": "Priyanka Rekhi",
+        "department": "University Sales",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          1160.74,
+          4869.710000000001,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T16519",
+        "name": "Aashi Batra",
+        "department": "University B2C",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1000,
+          2000,
+          3000,
+          0
+        ]
+      },
+      {
+        "empCode": "T16670",
+        "name": "Pallovi Adhikari",
+        "department": "University Sales",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4793.68,
+          1169,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T16484",
+        "name": "Rajini Sharma B",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          4237.52,
+          493,
+          492.98,
+          492.98,
+          0
+        ]
+      },
+      {
+        "empCode": "T17002",
+        "name": "Urmil Ujjal Chakravarty",
+        "department": "University Sales",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          5250,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T16063",
+        "name": "Landa Hema Latha",
+        "department": "University Sales",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          5130,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T17566",
+        "name": "Siddhartha Bose",
+        "department": "University B2C",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4728,
+          0
+        ]
+      },
+      {
+        "empCode": "T15209",
+        "name": "Ankit Pathak",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2680.4399999999996,
+          2038.6799999999998
+        ]
+      },
+      {
+        "empCode": "T17507",
+        "name": "Akshay Malhotra",
+        "department": "Premier Institutes",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4262.56,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T16151",
+        "name": "Shrutika Sharma",
+        "department": "DSO",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          4174.4400000000005,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T17264",
+        "name": "Iftasham Islam",
+        "department": "University B2C",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3304,
+          445,
+          425.01,
+          0
+        ]
+      },
+      {
+        "empCode": "T16759",
+        "name": "Isha Sharma",
+        "department": "University Sales",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          719,
+          3419,
+          0
+        ]
+      },
+      {
+        "empCode": "T17068",
+        "name": "Tabish Ali Naqvi",
+        "department": "University Sales",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          500,
+          1642,
+          1762,
+          158,
+          0
+        ]
+      },
+      {
+        "empCode": "T11492",
+        "name": "Manisha Paul",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1275,
+          1585,
+          0,
+          993
+        ]
+      },
+      {
+        "empCode": "C16316",
+        "name": "Shashi Bhushan Singh",
+        "department": "TLG",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          3630,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T16912",
+        "name": "Prasenjit Paul",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1642,
+          725,
+          1248,
+          0
+        ]
+      },
+      {
+        "empCode": "SG0247",
+        "name": "Deepika Swapnil Kshirsagar",
+        "department": "Marketing",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3340,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T15670",
+        "name": "Priti Ganesh Chowta",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1379,
+          1399,
+          500,
+          0
+        ]
+      },
+      {
+        "empCode": "T15857",
+        "name": "Mariyam Siddiqua S",
+        "department": "DSO",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3133.74,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T12976",
+        "name": "Neha Jitendra Shukla",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3101,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "SG0029",
+        "name": "Ravindranath Nagachar",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          3051,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T15758",
+        "name": "Shyam R",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2877,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "SG0153",
+        "name": "Sanhita Pal",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          198,
+          1692.71,
+          931.66,
+          0
+        ]
+      },
+      {
+        "empCode": "T16511",
+        "name": "Shradha Joshi",
+        "department": "Finance",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          2800,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T15288",
+        "name": "Shivani Malik",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          923,
+          1877,
+          0
+        ]
+      },
+      {
+        "empCode": "T16048",
+        "name": "Rimi Roy Chowdhury",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2712,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "SG0299",
+        "name": "Sayan Sen",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          612,
+          1386,
+          367.76,
+          279
+        ]
+      },
+      {
+        "empCode": "T16046",
+        "name": "Sumeet Singh Panwar",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          233,
+          537,
+          1136,
+          497,
+          197,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T17259",
+        "name": "Rahul Kulkarni",
+        "department": "Enterprise",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1765.54,
+          833,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T16107",
+        "name": "Jatin Pankaj Vyas",
+        "department": "DSO",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2597,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T17057",
+        "name": "Amena Krishnendu Das",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2524.8199999999997,
+          0
+        ]
+      },
+      {
+        "empCode": "T15584",
+        "name": "Rahul Arora",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2200,
+          0
+        ]
+      },
+      {
+        "empCode": "T15450",
+        "name": "Rudrapal Singh Thakur",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          2109,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T17009",
+        "name": "Sameer Kumar",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          959,
+          165,
+          496,
+          406
+        ]
+      },
+      {
+        "empCode": "T14303",
+        "name": "Niteeka",
+        "department": "University B2C",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          298,
+          0,
+          1582,
+          0
+        ]
+      },
+      {
+        "empCode": "SG0053",
+        "name": "Girish Chandra Sahoo",
+        "department": "Finance",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1830,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T14349",
+        "name": "Ankita",
+        "department": "DSO",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          1800,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "SG0381",
+        "name": "Malle Samba Siva Rao",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1700,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T16454",
+        "name": "Tushal Kumar",
+        "department": "Premier B2C",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1618.33,
+          0
+        ]
+      },
+      {
+        "empCode": "T13759",
+        "name": "Akansha Bisht",
+        "department": "University B2C",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          800,
+          800
+        ]
+      },
+      {
+        "empCode": "T16602",
+        "name": "Vipin Sahani",
+        "department": "University Sales",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1500,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "SG0537",
+        "name": "Jenny Lalawmpuii",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1500,
+          0
+        ]
+      },
+      {
+        "empCode": "T17438",
+        "name": "Aayushi Mehra",
+        "department": "Finance",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1449.9,
+          0
+        ]
+      },
+      {
+        "empCode": "T16656",
+        "name": "Mitali Bhatt",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1400,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "SG0380",
+        "name": "Vivek Vinod Mankar",
+        "department": "Finance",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          798.96,
+          388.35,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T17409",
+        "name": "Bineta Das",
+        "department": "Human Resources",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1148.01,
+          0
+        ]
+      },
+      {
+        "empCode": "T17444",
+        "name": "Sakshi Rana",
+        "department": "University B2C",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1084,
+          0
+        ]
+      },
+      {
+        "empCode": "T13760",
+        "name": "Afreen Qureshi",
+        "department": "University Sales",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          995,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T16808",
+        "name": "Yukta Raghav",
+        "department": "University B2C",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          229,
+          250,
+          492,
+          0
+        ]
+      },
+      {
+        "empCode": "T17233",
+        "name": "Aditya Singh",
+        "department": "University Sales",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          399,
+          440,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "SG0046",
+        "name": "Amita Chitroda",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          315,
+          187,
+          325,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "C16368",
+        "name": "Rupak Gayen",
+        "department": "TLG",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          827,
+          0
+        ]
+      },
+      {
+        "empCode": "AR00276740",
+        "name": "Zishan Yusuf Ansari",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          779,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T16866",
+        "name": "Shashi",
+        "department": "University B2C",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          434,
+          300,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T17416",
+        "name": "Kunsh Pathak",
+        "department": "Human Resources",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          675,
+          0
+        ]
+      },
+      {
+        "empCode": "T16878",
+        "name": "Vandrangi Sai Kamal",
+        "department": "University B2C",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          620,
+          0
+        ]
+      },
+      {
+        "empCode": "T17257",
+        "name": "Arpita De",
+        "department": "DSO",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          619,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T12701",
+        "name": "Suviksha V Shetty",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          532,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T17168",
+        "name": "Apurva Singh",
+        "department": "University Sales",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          468,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "SG0415",
+        "name": "Antara Baidya",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          449,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "SG0455",
+        "name": "Yadav Pankaj Rajnath",
+        "department": "Technology",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          440,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "empCode": "T16690",
+        "name": "Ranjeet Kumar",
+        "department": "University B2C",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          164.99,
+          166.56,
+          0
+        ]
+      },
+      {
+        "empCode": "T17137",
+        "name": "Akanksha Saxena",
+        "department": "University B2C",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          299,
+          0
+        ]
+      },
+      {
+        "empCode": "T14759",
+        "name": "Saket Pramod Patil",
+        "department": "Operations",
+        "series": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          65,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "yearly": {
+    "periods": [
+      "2025",
+      "2026"
+    ],
+    "byDepartment": [
+      {
+        "department": "Administration",
+        "series": [
+          0,
+          92774
+        ]
+      },
+      {
+        "department": "DA Operations",
+        "series": [
+          0,
+          15125
+        ]
+      },
+      {
+        "department": "DSO",
+        "series": [
+          5610,
+          306386.17
+        ]
+      },
+      {
+        "department": "Edtech Corporate",
+        "series": [
+          0,
+          171819
+        ]
+      },
+      {
+        "department": "Enterprise",
+        "series": [
+          0,
+          278235.14
+        ]
+      },
+      {
+        "department": "Finance",
+        "series": [
+          0,
+          58277.009999999995
+        ]
+      },
+      {
+        "department": "Human Resources",
+        "series": [
+          0,
+          65419.64
+        ]
+      },
+      {
+        "department": "Impact",
+        "series": [
+          0,
+          96290.28
+        ]
+      },
+      {
+        "department": "Impact Projects",
+        "series": [
+          0,
+          6340
+        ]
+      },
+      {
+        "department": "Leadership",
+        "series": [
+          0,
+          199745
+        ]
+      },
+      {
+        "department": "Marketing",
+        "series": [
+          0,
+          50896.94
+        ]
+      },
+      {
+        "department": "Operations",
+        "series": [
+          42762,
+          1266420.029999999
+        ]
+      },
+      {
+        "department": "Premier B2C",
+        "series": [
+          0,
+          13238.33
+        ]
+      },
+      {
+        "department": "Premier BD",
+        "series": [
+          98917,
+          120962
+        ]
+      },
+      {
+        "department": "Premier Institutes",
+        "series": [
+          0,
+          315241.1
+        ]
+      },
+      {
+        "department": "Technology",
+        "series": [
+          0,
+          551672.61
+        ]
+      },
+      {
+        "department": "TLG",
+        "series": [
+          0,
+          154006.34
+        ]
+      },
+      {
+        "department": "University B2C",
+        "series": [
+          0,
+          192602.57
+        ]
+      },
+      {
+        "department": "University BD",
+        "series": [
+          3664.85,
+          715675.2199999999
+        ]
+      },
+      {
+        "department": "University Sales",
+        "series": [
+          0,
+          589496.3500000001
+        ]
+      }
+    ],
+    "byEmployee": [
+      {
+        "empCode": "SG0040",
+        "name": "Maniraj Nadar",
+        "department": "Technology",
+        "series": [
+          0,
+          285983
+        ]
+      },
+      {
+        "empCode": "T15280",
+        "name": "Pooja Bhushan",
+        "department": "Operations",
+        "series": [
+          0,
+          245408
+        ]
+      },
+      {
+        "empCode": "T13872",
+        "name": "Shashwat Sagar Dubey",
+        "department": "Premier BD",
+        "series": [
+          71455,
+          168790
+        ]
+      },
+      {
+        "empCode": "SG0014",
+        "name": "Shantanu Rooj",
+        "department": "Leadership",
+        "series": [
+          0,
+          199745
+        ]
+      },
+      {
+        "empCode": "T16783",
+        "name": "Swen Deepak Pegado",
+        "department": "Technology",
+        "series": [
+          0,
+          180109.69999999995
+        ]
+      },
+      {
+        "empCode": "T12988",
+        "name": "Vikash Sharma",
+        "department": "Premier BD",
+        "series": [
+          27462,
+          151550
+        ]
+      },
+      {
+        "empCode": "T12553",
+        "name": "Jaideep Prem Kewalramani",
+        "department": "Edtech Corporate",
+        "series": [
+          0,
+          171819
+        ]
+      },
+      {
+        "empCode": "T15046",
+        "name": "Purushotham R",
+        "department": "University B2C",
+        "series": [
+          0,
+          158760
+        ]
+      },
+      {
+        "empCode": "T17010",
+        "name": "Ashutosh Dubey",
+        "department": "University BD",
+        "series": [
+          0,
+          137637.47000000003
+        ]
+      },
+      {
+        "empCode": "SG0091",
+        "name": "Iyaz Ahmed",
+        "department": "University B2C",
+        "series": [
+          0,
+          136098
+        ]
+      },
+      {
+        "empCode": "T11305",
+        "name": "Atul Kumar Rana",
+        "department": "Operations",
+        "series": [
+          0,
+          117459.85
+        ]
+      },
+      {
+        "empCode": "SG0506",
+        "name": "Chetan Dixit",
+        "department": "University Sales",
+        "series": [
+          0,
+          109257
+        ]
+      },
+      {
+        "empCode": "T15255",
+        "name": "Shubham Dubey",
+        "department": "University BD",
+        "series": [
+          0,
+          106479
+        ]
+      },
+      {
+        "empCode": "T11537",
+        "name": "Harsh Vardhan",
+        "department": "Enterprise",
+        "series": [
+          0,
+          100310
+        ]
+      },
+      {
+        "empCode": "T15657",
+        "name": "Varun Maheshwari",
+        "department": "Impact",
+        "series": [
+          0,
+          92135.28
+        ]
+      },
+      {
+        "empCode": "T15557",
+        "name": "Adarsh Akhilesh Singh",
+        "department": "Enterprise",
+        "series": [
+          0,
+          87212
+        ]
+      },
+      {
+        "empCode": "T11294",
+        "name": "Roshan Deepak Pinto",
+        "department": "Operations",
+        "series": [
+          0,
+          87009
+        ]
+      },
+      {
+        "empCode": "T15226",
+        "name": "Nakul Jaydev Joshi",
+        "department": "University BD",
+        "series": [
+          0,
+          81267
+        ]
+      },
+      {
+        "empCode": "T11828",
+        "name": "Leelasankar Chattu",
+        "department": "University B2C",
+        "series": [
+          0,
+          79466.4
+        ]
+      },
+      {
+        "empCode": "T12097",
+        "name": "Rohit Dogra",
+        "department": "University BD",
+        "series": [
+          0,
+          78939
+        ]
+      },
+      {
+        "empCode": "T13887",
+        "name": "Rahul Chandrakant Puri",
+        "department": "University BD",
+        "series": [
+          3664.85,
+          72215.41
+        ]
+      },
+      {
+        "empCode": "T16935",
+        "name": "Karishma Shashikant Shah",
+        "department": "Operations",
+        "series": [
+          0,
+          71406
+        ]
+      },
+      {
+        "empCode": "SG0037",
+        "name": "Ketan Vira",
+        "department": "Administration",
+        "series": [
+          0,
+          69680
+        ]
+      },
+      {
+        "empCode": "T15604",
+        "name": "Mahesh Kumar",
+        "department": "University BD",
+        "series": [
+          0,
+          65565
+        ]
+      },
+      {
+        "empCode": "T11281",
+        "name": "Swarup Bhattacharya",
+        "department": "Operations",
+        "series": [
+          0,
+          64672.64999999999
+        ]
+      },
+      {
+        "empCode": "T17404",
+        "name": "Deepti",
+        "department": "University BD",
+        "series": [
+          0,
+          62784.9
+        ]
+      },
+      {
+        "empCode": "C16315",
+        "name": "Manjeet",
+        "department": "TLG",
+        "series": [
+          0,
+          61262
+        ]
+      },
+      {
+        "empCode": "T14774",
+        "name": "Abhishek Kumar Singh",
+        "department": "Technology",
+        "series": [
+          0,
+          60489.91
+        ]
+      },
+      {
+        "empCode": "T16161",
+        "name": "Aayush Lal",
+        "department": "Operations",
+        "series": [
+          0,
+          57202.44
+        ]
+      },
+      {
+        "empCode": "SG0514",
+        "name": "Mrunal Samant",
+        "department": "Operations",
+        "series": [
+          0,
+          56702
+        ]
+      },
+      {
+        "empCode": "T15733",
+        "name": "Priyanka Tijare",
+        "department": "Operations",
+        "series": [
+          0,
+          54070
+        ]
+      },
+      {
+        "empCode": "SG0516",
+        "name": "Preetish Gupta",
+        "department": "University Sales",
+        "series": [
+          0,
+          53408.67999999999
+        ]
+      },
+      {
+        "empCode": "T15208",
+        "name": "Vikram Kumar",
+        "department": "Operations",
+        "series": [
+          0,
+          52197
+        ]
+      },
+      {
+        "empCode": "C16314",
+        "name": "Sudhanshu Didvaniya",
+        "department": "TLG",
+        "series": [
+          0,
+          51062.34
+        ]
+      },
+      {
+        "empCode": "T16001",
+        "name": "Vijaytha Gopal Ail",
+        "department": "Finance",
+        "series": [
+          0,
+          51009.8
+        ]
+      },
+      {
+        "empCode": "T16637",
+        "name": "Venkata Swami Naidu Surisetty",
+        "department": "University B2C",
+        "series": [
+          0,
+          49009
+        ]
+      },
+      {
+        "empCode": "T15865",
+        "name": "Hemlata Sandhu",
+        "department": "Premier BD",
+        "series": [
+          0,
+          48500
+        ]
+      },
+      {
+        "empCode": "SG0320",
+        "name": "Uditendu Bose",
+        "department": "University Sales",
+        "series": [
+          0,
+          48425.40000000001
+        ]
+      },
+      {
+        "empCode": "T15293",
+        "name": "Manjot Singh Grewal",
+        "department": "University B2C",
+        "series": [
+          0,
+          48041
+        ]
+      },
+      {
+        "empCode": "T16616",
+        "name": "Gaurav Vaishnav",
+        "department": "Operations",
+        "series": [
+          42762,
+          4010
+        ]
+      },
+      {
+        "empCode": "T11748",
+        "name": "Durgesh Sharma",
+        "department": "Operations",
+        "series": [
+          0,
+          46083.5
+        ]
+      },
+      {
+        "empCode": "T14999",
+        "name": "Malla Hari Krishna",
+        "department": "University B2C",
+        "series": [
+          0,
+          42337.27
+        ]
+      },
+      {
+        "empCode": "T15016",
+        "name": "Partha Saha",
+        "department": "University B2C",
+        "series": [
+          0,
+          39438
+        ]
+      },
+      {
+        "empCode": "T11285",
+        "name": "Ashraf Mujawar",
+        "department": "Operations",
+        "series": [
+          0,
+          39411.8
+        ]
+      },
+      {
+        "empCode": "T17472",
+        "name": "Megha Arora",
+        "department": "Operations",
+        "series": [
+          0,
+          38845
+        ]
+      },
+      {
+        "empCode": "SG0374",
+        "name": "Dasari Gopi",
+        "department": "Operations",
+        "series": [
+          0,
+          38230
+        ]
+      },
+      {
+        "empCode": "T16960",
+        "name": "Bipin Kumar Tiwari",
+        "department": "University B2C",
+        "series": [
+          0,
+          37035.3
+        ]
+      },
+      {
+        "empCode": "T15534",
+        "name": "Gaurav Mishra",
+        "department": "Operations",
+        "series": [
+          0,
+          36108
+        ]
+      },
+      {
+        "empCode": "T17419",
+        "name": "Sunil Rai",
+        "department": "University BD",
+        "series": [
+          0,
+          35539.82
+        ]
+      },
+      {
+        "empCode": "T17115",
+        "name": "Subinoy Chandra",
+        "department": "University B2C",
+        "series": [
+          0,
+          34532
+        ]
+      },
+      {
+        "empCode": "T16006",
+        "name": "Nida Parvez",
+        "department": "Operations",
+        "series": [
+          0,
+          29300
+        ]
+      },
+      {
+        "empCode": "T11299",
+        "name": "Pradyut Misra",
+        "department": "Enterprise",
+        "series": [
+          0,
+          28299
+        ]
+      },
+      {
+        "empCode": "T13689",
+        "name": "Karan Kapoor",
+        "department": "University B2C",
+        "series": [
+          0,
+          28210
+        ]
+      },
+      {
+        "empCode": "T14920",
+        "name": "Prabhat Kumar Trivedi",
+        "department": "University B2C",
+        "series": [
+          0,
+          27534.85
+        ]
+      },
+      {
+        "empCode": "T15478",
+        "name": "Susmita Dutta",
+        "department": "Operations",
+        "series": [
+          0,
+          27055
+        ]
+      },
+      {
+        "empCode": "SG0182",
+        "name": "Amitava Dey",
+        "department": "Operations",
+        "series": [
+          0,
+          26305
+        ]
+      },
+      {
+        "empCode": "T16992",
+        "name": "Subhash Chand Sharma",
+        "department": "University Sales",
+        "series": [
+          0,
+          25811
+        ]
+      },
+      {
+        "empCode": "T17167",
+        "name": "Ankit Sen Roy",
+        "department": "University BD",
+        "series": [
+          0,
+          25520.52
+        ]
+      },
+      {
+        "empCode": "SG0400",
+        "name": "Geetika Kohli",
+        "department": "Premier Institutes",
+        "series": [
+          0,
+          24933
+        ]
+      },
+      {
+        "empCode": "T14967",
+        "name": "Nitin Ashok Makharia",
+        "department": "Technology",
+        "series": [
+          0,
+          24650
+        ]
+      },
+      {
+        "empCode": "T16921",
+        "name": "Divya Balakrishna Shetty",
+        "department": "Human Resources",
+        "series": [
+          0,
+          24126
+        ]
+      },
+      {
+        "empCode": "T14614",
+        "name": "Isak Akkas Ali Shaikh",
+        "department": "Marketing",
+        "series": [
+          0,
+          23625.940000000002
+        ]
+      },
+      {
+        "empCode": "T16868",
+        "name": "Priyanka Pradeep Thakur",
+        "department": "Administration",
+        "series": [
+          0,
+          23094
+        ]
+      },
+      {
+        "empCode": "T16750",
+        "name": "Mohammad Aman",
+        "department": "University B2C",
+        "series": [
+          0,
+          23056
+        ]
+      },
+      {
+        "empCode": "T14486",
+        "name": "Shubham Kumar",
+        "department": "University B2C",
+        "series": [
+          0,
+          21836
+        ]
+      },
+      {
+        "empCode": "T17333",
+        "name": "Gaurav Chakraborty",
+        "department": "Enterprise",
+        "series": [
+          0,
+          20917.89
+        ]
+      },
+      {
+        "empCode": "T16595",
+        "name": "Sakshy Jain",
+        "department": "Human Resources",
+        "series": [
+          0,
+          20770.629999999997
+        ]
+      },
+      {
+        "empCode": "T16333",
+        "name": "Akshay Kumar",
+        "department": "Premier Institutes",
+        "series": [
+          0,
+          20073
+        ]
+      },
+      {
+        "empCode": "C16365",
+        "name": "Arjun Kumar Mandal",
+        "department": "TLG",
+        "series": [
+          0,
+          19691
+        ]
+      },
+      {
+        "empCode": "T15179",
+        "name": "Santhosh Singireddy",
+        "department": "Operations",
+        "series": [
+          0,
+          19093
+        ]
+      },
+      {
+        "empCode": "T15933",
+        "name": "Manoj Kumar Gupta",
+        "department": "DSO",
+        "series": [
+          0,
+          18841.96
+        ]
+      },
+      {
+        "empCode": "T16390",
+        "name": "Omesha Johari",
+        "department": "Human Resources",
+        "series": [
+          0,
+          18700
+        ]
+      },
+      {
+        "empCode": "T13954",
+        "name": "Mayank Sood",
+        "department": "Premier Institutes",
+        "series": [
+          0,
+          18094.54
+        ]
+      },
+      {
+        "empCode": "T16451",
+        "name": "Vivek Kumar",
+        "department": "University B2C",
+        "series": [
+          0,
+          18093.46
+        ]
+      },
+      {
+        "empCode": "T12174",
+        "name": "Apoorv Avinash Aphale",
+        "department": "Marketing",
+        "series": [
+          0,
+          17536
+        ]
+      },
+      {
+        "empCode": "C16352",
+        "name": "Nachiketa Das",
+        "department": "TLG",
+        "series": [
+          0,
+          17534
+        ]
+      },
+      {
+        "empCode": "T16475",
+        "name": "Vinay Behl",
+        "department": "Enterprise",
+        "series": [
+          0,
+          17527
+        ]
+      },
+      {
+        "empCode": "T16493",
+        "name": "Thippanagiri Umamaheswara Rao",
+        "department": "University Sales",
+        "series": [
+          5610,
+          11808
+        ]
+      },
+      {
+        "empCode": "T15958",
+        "name": "Sarika Shivaprasad Hegde",
+        "department": "Operations",
+        "series": [
+          0,
+          16140.32
+        ]
+      },
+      {
+        "empCode": "T16116",
+        "name": "Anthonyalexchandar J",
+        "department": "Operations",
+        "series": [
+          0,
+          16009.54
+        ]
+      },
+      {
+        "empCode": "T14858",
+        "name": "Uppalapati Venkata Tilak",
+        "department": "Operations",
+        "series": [
+          0,
+          15164.380000000001
+        ]
+      },
+      {
+        "empCode": "T17413",
+        "name": "Rakesh Kumar Pradhan",
+        "department": "Operations",
+        "series": [
+          0,
+          14810
+        ]
+      },
+      {
+        "empCode": "T15412",
+        "name": "Ashish Kumar Srivastava",
+        "department": "Operations",
+        "series": [
+          0,
+          14399
+        ]
+      },
+      {
+        "empCode": "T15617",
+        "name": "Priyanka Mohan Gupta",
+        "department": "Operations",
+        "series": [
+          0,
+          13600
+        ]
+      },
+      {
+        "empCode": "T17116",
+        "name": "Ayushi Rawat",
+        "department": "Operations",
+        "series": [
+          0,
+          13199
+        ]
+      },
+      {
+        "empCode": "T16751",
+        "name": "Khushboo Sharma",
+        "department": "University Sales",
+        "series": [
+          0,
+          12352
+        ]
+      },
+      {
+        "empCode": "T14142",
+        "name": "Ayush",
+        "department": "Premier B2C",
+        "series": [
+          0,
+          11620
+        ]
+      },
+      {
+        "empCode": "T12783",
+        "name": "Meenakshi Gupta",
+        "department": "University B2C",
+        "series": [
+          0,
+          11548
+        ]
+      },
+      {
+        "empCode": "T17306",
+        "name": "Gaurav Chandani",
+        "department": "Enterprise",
+        "series": [
+          0,
+          11031.55
+        ]
+      },
+      {
+        "empCode": "T17332",
+        "name": "Anjali Tiwari",
+        "department": "Impact",
+        "series": [
+          0,
+          10495
+        ]
+      },
+      {
+        "empCode": "T16904",
+        "name": "Pratima Suresh Barsing",
+        "department": "University Sales",
+        "series": [
+          0,
+          10365
+        ]
+      },
+      {
+        "empCode": "T16892",
+        "name": "Anmol Ramesh Shanbhag",
+        "department": "Enterprise",
+        "series": [
+          0,
+          10339.16
+        ]
+      },
+      {
+        "empCode": "T16421",
+        "name": "Kapil Mendiratta",
+        "department": "University BD",
+        "series": [
+          0,
+          9310
+        ]
+      },
+      {
+        "empCode": "T17290",
+        "name": "Joyotree Roy",
+        "department": "University BD",
+        "series": [
+          0,
+          8177
+        ]
+      },
+      {
+        "empCode": "SG0444",
+        "name": "Srimathi Rajagopalan",
+        "department": "Operations",
+        "series": [
+          0,
+          7753
+        ]
+      },
+      {
+        "empCode": "T15768",
+        "name": "Praneet Vijay Beera",
+        "department": "Marketing",
+        "series": [
+          0,
+          6395
+        ]
+      },
+      {
+        "empCode": "T12770",
+        "name": "Sakshi Seth",
+        "department": "University Sales",
+        "series": [
+          0,
+          6340
+        ]
+      },
+      {
+        "empCode": "T16029",
+        "name": "Priyanka Rekhi",
+        "department": "University Sales",
+        "series": [
+          0,
+          6030.450000000001
+        ]
+      },
+      {
+        "empCode": "T16519",
+        "name": "Aashi Batra",
+        "department": "University B2C",
+        "series": [
+          0,
+          6000
+        ]
+      },
+      {
+        "empCode": "T16670",
+        "name": "Pallovi Adhikari",
+        "department": "University Sales",
+        "series": [
+          0,
+          5962.68
+        ]
+      },
+      {
+        "empCode": "T16484",
+        "name": "Rajini Sharma B",
+        "department": "Operations",
+        "series": [
+          0,
+          5716.48
+        ]
+      },
+      {
+        "empCode": "T17002",
+        "name": "Urmil Ujjal Chakravarty",
+        "department": "University Sales",
+        "series": [
+          0,
+          5250
+        ]
+      },
+      {
+        "empCode": "T16063",
+        "name": "Landa Hema Latha",
+        "department": "University Sales",
+        "series": [
+          0,
+          5130
+        ]
+      },
+      {
+        "empCode": "T17566",
+        "name": "Siddhartha Bose",
+        "department": "University B2C",
+        "series": [
+          0,
+          4728
+        ]
+      },
+      {
+        "empCode": "T15209",
+        "name": "Ankit Pathak",
+        "department": "Operations",
+        "series": [
+          0,
+          4719.12
+        ]
+      },
+      {
+        "empCode": "T17507",
+        "name": "Akshay Malhotra",
+        "department": "Premier Institutes",
+        "series": [
+          0,
+          4262.56
+        ]
+      },
+      {
+        "empCode": "T16151",
+        "name": "Shrutika Sharma",
+        "department": "DSO",
+        "series": [
+          0,
+          4174.4400000000005
+        ]
+      },
+      {
+        "empCode": "T17264",
+        "name": "Iftasham Islam",
+        "department": "University B2C",
+        "series": [
+          0,
+          4174.01
+        ]
+      },
+      {
+        "empCode": "T16759",
+        "name": "Isha Sharma",
+        "department": "University Sales",
+        "series": [
+          0,
+          4138
+        ]
+      },
+      {
+        "empCode": "T17068",
+        "name": "Tabish Ali Naqvi",
+        "department": "University Sales",
+        "series": [
+          0,
+          4062
+        ]
+      },
+      {
+        "empCode": "T11492",
+        "name": "Manisha Paul",
+        "department": "Operations",
+        "series": [
+          0,
+          3853
+        ]
+      },
+      {
+        "empCode": "C16316",
+        "name": "Shashi Bhushan Singh",
+        "department": "TLG",
+        "series": [
+          0,
+          3630
+        ]
+      },
+      {
+        "empCode": "T16912",
+        "name": "Prasenjit Paul",
+        "department": "Operations",
+        "series": [
+          0,
+          3615
+        ]
+      },
+      {
+        "empCode": "SG0247",
+        "name": "Deepika Swapnil Kshirsagar",
+        "department": "Marketing",
+        "series": [
+          0,
+          3340
+        ]
+      },
+      {
+        "empCode": "T15670",
+        "name": "Priti Ganesh Chowta",
+        "department": "Operations",
+        "series": [
+          0,
+          3278
+        ]
+      },
+      {
+        "empCode": "T15857",
+        "name": "Mariyam Siddiqua S",
+        "department": "DSO",
+        "series": [
+          0,
+          3133.74
+        ]
+      },
+      {
+        "empCode": "T12976",
+        "name": "Neha Jitendra Shukla",
+        "department": "Operations",
+        "series": [
+          0,
+          3101
+        ]
+      },
+      {
+        "empCode": "SG0029",
+        "name": "Ravindranath Nagachar",
+        "department": "Operations",
+        "series": [
+          0,
+          3051
+        ]
+      },
+      {
+        "empCode": "T15758",
+        "name": "Shyam R",
+        "department": "Operations",
+        "series": [
+          0,
+          2877
+        ]
+      },
+      {
+        "empCode": "SG0153",
+        "name": "Sanhita Pal",
+        "department": "Operations",
+        "series": [
+          0,
+          2822.37
+        ]
+      },
+      {
+        "empCode": "T16511",
+        "name": "Shradha Joshi",
+        "department": "Finance",
+        "series": [
+          0,
+          2800
+        ]
+      },
+      {
+        "empCode": "T15288",
+        "name": "Shivani Malik",
+        "department": "Operations",
+        "series": [
+          0,
+          2800
+        ]
+      },
+      {
+        "empCode": "T16048",
+        "name": "Rimi Roy Chowdhury",
+        "department": "Operations",
+        "series": [
+          0,
+          2712
+        ]
+      },
+      {
+        "empCode": "SG0299",
+        "name": "Sayan Sen",
+        "department": "Operations",
+        "series": [
+          0,
+          2644.76
+        ]
+      },
+      {
+        "empCode": "T16046",
+        "name": "Sumeet Singh Panwar",
+        "department": "Operations",
+        "series": [
+          0,
+          2600
+        ]
+      },
+      {
+        "empCode": "T17259",
+        "name": "Rahul Kulkarni",
+        "department": "Enterprise",
+        "series": [
+          0,
+          2598.54
+        ]
+      },
+      {
+        "empCode": "T16107",
+        "name": "Jatin Pankaj Vyas",
+        "department": "DSO",
+        "series": [
+          0,
+          2597
+        ]
+      },
+      {
+        "empCode": "T17057",
+        "name": "Amena Krishnendu Das",
+        "department": "Operations",
+        "series": [
+          0,
+          2524.8199999999997
+        ]
+      },
+      {
+        "empCode": "T15584",
+        "name": "Rahul Arora",
+        "department": "Operations",
+        "series": [
+          0,
+          2200
+        ]
+      },
+      {
+        "empCode": "T15450",
+        "name": "Rudrapal Singh Thakur",
+        "department": "Operations",
+        "series": [
+          0,
+          2109
+        ]
+      },
+      {
+        "empCode": "T17009",
+        "name": "Sameer Kumar",
+        "department": "Operations",
+        "series": [
+          0,
+          2026
+        ]
+      },
+      {
+        "empCode": "T14303",
+        "name": "Niteeka",
+        "department": "University B2C",
+        "series": [
+          0,
+          1880
+        ]
+      },
+      {
+        "empCode": "SG0053",
+        "name": "Girish Chandra Sahoo",
+        "department": "Finance",
+        "series": [
+          0,
+          1830
+        ]
+      },
+      {
+        "empCode": "T14349",
+        "name": "Ankita",
+        "department": "DSO",
+        "series": [
+          0,
+          1800
+        ]
+      },
+      {
+        "empCode": "SG0381",
+        "name": "Malle Samba Siva Rao",
+        "department": "Operations",
+        "series": [
+          0,
+          1700
+        ]
+      },
+      {
+        "empCode": "T16454",
+        "name": "Tushal Kumar",
+        "department": "Premier B2C",
+        "series": [
+          0,
+          1618.33
+        ]
+      },
+      {
+        "empCode": "T13759",
+        "name": "Akansha Bisht",
+        "department": "University B2C",
+        "series": [
+          0,
+          1600
+        ]
+      },
+      {
+        "empCode": "T16602",
+        "name": "Vipin Sahani",
+        "department": "University Sales",
+        "series": [
+          0,
+          1500
+        ]
+      },
+      {
+        "empCode": "SG0537",
+        "name": "Jenny Lalawmpuii",
+        "department": "Operations",
+        "series": [
+          0,
+          1500
+        ]
+      },
+      {
+        "empCode": "T17438",
+        "name": "Aayushi Mehra",
+        "department": "Finance",
+        "series": [
+          0,
+          1449.9
+        ]
+      },
+      {
+        "empCode": "T16656",
+        "name": "Mitali Bhatt",
+        "department": "Operations",
+        "series": [
+          0,
+          1400
+        ]
+      },
+      {
+        "empCode": "SG0380",
+        "name": "Vivek Vinod Mankar",
+        "department": "Finance",
+        "series": [
+          0,
+          1187.31
+        ]
+      },
+      {
+        "empCode": "T17409",
+        "name": "Bineta Das",
+        "department": "Human Resources",
+        "series": [
+          0,
+          1148.01
+        ]
+      },
+      {
+        "empCode": "T17444",
+        "name": "Sakshi Rana",
+        "department": "University B2C",
+        "series": [
+          0,
+          1084
+        ]
+      },
+      {
+        "empCode": "T13760",
+        "name": "Afreen Qureshi",
+        "department": "University Sales",
+        "series": [
+          0,
+          995
+        ]
+      },
+      {
+        "empCode": "T16808",
+        "name": "Yukta Raghav",
+        "department": "University B2C",
+        "series": [
+          0,
+          971
+        ]
+      },
+      {
+        "empCode": "T17233",
+        "name": "Aditya Singh",
+        "department": "University Sales",
+        "series": [
+          0,
+          839
+        ]
+      },
+      {
+        "empCode": "SG0046",
+        "name": "Amita Chitroda",
+        "department": "Operations",
+        "series": [
+          0,
+          827
+        ]
+      },
+      {
+        "empCode": "C16368",
+        "name": "Rupak Gayen",
+        "department": "TLG",
+        "series": [
+          0,
+          827
+        ]
+      },
+      {
+        "empCode": "AR00276740",
+        "name": "Zishan Yusuf Ansari",
+        "department": "Operations",
+        "series": [
+          0,
+          779
+        ]
+      },
+      {
+        "empCode": "T16866",
+        "name": "Shashi",
+        "department": "University B2C",
+        "series": [
+          0,
+          734
+        ]
+      },
+      {
+        "empCode": "T17416",
+        "name": "Kunsh Pathak",
+        "department": "Human Resources",
+        "series": [
+          0,
+          675
+        ]
+      },
+      {
+        "empCode": "T16878",
+        "name": "Vandrangi Sai Kamal",
+        "department": "University B2C",
+        "series": [
+          0,
+          620
+        ]
+      },
+      {
+        "empCode": "T17257",
+        "name": "Arpita De",
+        "department": "DSO",
+        "series": [
+          0,
+          619
+        ]
+      },
+      {
+        "empCode": "T12701",
+        "name": "Suviksha V Shetty",
+        "department": "Operations",
+        "series": [
+          0,
+          532
+        ]
+      },
+      {
+        "empCode": "T17168",
+        "name": "Apurva Singh",
+        "department": "University Sales",
+        "series": [
+          0,
+          468
+        ]
+      },
+      {
+        "empCode": "SG0415",
+        "name": "Antara Baidya",
+        "department": "Operations",
+        "series": [
+          0,
+          449
+        ]
+      },
+      {
+        "empCode": "SG0455",
+        "name": "Yadav Pankaj Rajnath",
+        "department": "Technology",
+        "series": [
+          0,
+          440
+        ]
+      },
+      {
+        "empCode": "T16690",
+        "name": "Ranjeet Kumar",
+        "department": "University B2C",
+        "series": [
+          0,
+          331.54999999999995
+        ]
+      },
+      {
+        "empCode": "T17137",
+        "name": "Akanksha Saxena",
+        "department": "University B2C",
+        "series": [
+          0,
+          299
+        ]
+      },
+      {
+        "empCode": "T14759",
+        "name": "Saket Pramod Patil",
+        "department": "Operations",
+        "series": [
+          0,
+          65
+        ]
+      }
+    ]
+  }
+}

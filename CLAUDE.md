@@ -1,0 +1,77 @@
+# Reimbursement Dashboard — context for Claude sessions
+
+Internal analytics dashboard for TeamLease Edtech, visualizing employee reimbursement
+claims (Zing) and travel bookings (Quest2Travel). Static React site — no backend.
+Keep this file updated via the `repo-guardian` agent whenever structure/scripts/schemas drift.
+
+## Stack
+
+- Vite + React + TypeScript, plain CSS (no framework), Recharts for charts.
+- Data pipeline: a **manual** Node/TS script (`data-prep/`) parses the source xlsx into
+  static JSON committed under `src/data/`. The React app never talks to a backend —
+  every chart `import`s its JSON directly.
+- `source-data/Employee Dashboard .xlsx` is gitignored (PII) — lives locally only, never committed.
+
+## Commands
+
+- `npm run dev` — Vite dev server.
+- `npm run data:refresh` — re-parse `source-data/Employee Dashboard .xlsx` → `src/data/*.json`. Requires the xlsx to exist locally; **not** run as part of `build`.
+- `npm run build` — `tsc -b && vite build`. Does NOT depend on `data:refresh` — builds straight from committed JSON, so Vercel never needs the xlsx.
+- `npm run smoke` — `scripts/smoke-test.sh` — build + grep bundle for expected content + preview server responds 200. See `.claude/agents/repo-guardian.md`.
+
+## Source data (two sheets in the xlsx)
+
+- **Zing**: employee reimbursement claims. Key fields: `EmpCode`, `Employee Name`, `Department`, `BU Head` (identical to Department in this sheet), `Designation`, `Claim Type`/`Claim Sub Type`, `Claim Date`, `Bill Amount` (claimed), `Action Amount` (approved/paid — the "actual" figure everywhere).
+- **Quest2travel**: travel vendor bookings. Key fields: `Emp ID`, `Name of Passenger`, `Travel Month`, `Location` (route), `Nature of Transaction` (Airways/Railways/Bus/Hotel ± Debit/Credit), `Amounts` (fare), `BU` (32 short codes, distinct from Zing's Department/BU Head naming).
+- No budget figures exist anywhere — "budget vs actual" is deliberately reframed as **Claimed vs Approved**.
+- Dates mix Excel serials and `DD-MM-YYYY`/`DD.MM.YYYY` text in both sheets — handled by one parser: `data-prep/lib/dateUtils.ts#parseFlexibleDate`.
+- Credit-note rows (`Hotel Credit`, `Bus Credit`) store the refund as a **positive** number in the source — negated during aggregation (`normalize.ts#signedAmount`) so refunds reduce spend rather than inflate it.
+- Quest2travel has no genuine "travel mode" field distinct from expense type (`Nature of Ticket` is a messy duplicate) — `byTravelMode` in `travelAnalytics.json` is deliberately aliased to `byExpenseType`.
+
+## Data pipeline (`data-prep/`)
+
+```
+data-prep/build-data.ts        entry point — orchestrates everything below
+data-prep/lib/
+  readWorkbook.ts               SheetJS read of the two sheets
+  dateUtils.ts                  parseFlexibleDate, month/year bucketing
+  normalize.ts                  EmpCode/name normalization, transaction-label lookup table, signedAmount
+  normalizeRows.ts              raw rows -> NormalizedClaim[] / NormalizedBooking[], skip+log bad rows
+  qualityReport.ts              accumulates skip counts -> src/data/_dataQuality.json
+  types.ts                      raw row shapes + output JSON shapes (source of truth)
+data-prep/transforms/           one file per output JSON (departmentSpend, topSpenders,
+                                 highVolumeClaims, expenseTimeline, monthlyTrend, travelAnalytics)
+```
+
+Output JSON shapes are mirrored by hand in `src/types/data.ts` — if you change a transform's
+output shape, update both `data-prep/lib/types.ts` and `src/types/data.ts`.
+
+## Widgets (`src/components/charts/`)
+
+| Component | Data file | Notes |
+|---|---|---|
+| `DepartmentSpendChart` | `departmentSpend.json` | Toggle: Department (Zing, Claimed vs Approved) / BU (Quest2travel, top 15 + "Other") |
+| `TopSpendersWidget` + `EmployeeDetailModal` | `topSpenders.json` | Top 10 by approved amount; click row → modal |
+| `HighVolumeCarousel` | `highVolumeClaims.json` | Auto-rotating "ticket" tiles, top 5 claim types by count |
+| `ExpenseSummaryLineChart` | `expenseTimeline.json` | Dropdowns: department/employee-wise × monthly/yearly; search-to-add entities, capped at 8 series |
+| `MonthlyTrendComboChart` | `monthlyTrend.json` | Two stacked single-axis charts (total spend bars + % change bars) — deliberately NOT a dual-axis chart, see dataviz anti-patterns |
+| `TravelAnalyticsPanel` | `travelAnalytics.json` | Dropdown across 5 dimensions, plots average fare |
+
+## Design conventions
+
+- Color tokens, chart chrome, and mark specs follow the `dataviz` Claude Code skill
+  (categorical palette in `src/index.css` `:root`, no dual-axis charts anywhere,
+  legends only for 2+ series, rect legend icons for bars vs line icons for lines).
+- Currency formatting uses `Intl.NumberFormat('en-IN', ...)` (`src/utils/format.ts`) for
+  Indian digit grouping and K/L/Cr compact notation — not `$`/`K`/`M`.
+- Light/dark theme via `prefers-color-scheme` only (no manual toggle built).
+- All Recharts `Bar`/`Line` elements set `isAnimationActive={false}` — deterministic
+  render, no flash-of-unstyled-chart on first paint.
+
+## Known gotchas
+
+- **This repo lives on a Windows-mounted path under WSL** (`/mnt/c/...`) — Vite's file
+  watcher needs polling (`vite.config.ts` sets `server.watch.usePolling`), or edits won't
+  trigger HMR/dev-server reloads.
+- `npm run preview`'s child `vite` process doesn't receive signals forwarded to `npm`'s
+  own PID — `scripts/smoke-test.sh` kills by port (`lsof -ti:$PORT`), not by `$!`.

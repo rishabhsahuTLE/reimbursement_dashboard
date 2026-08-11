@@ -1,0 +1,15 @@
+{
+  "generatedAt": "2026-08-11T12:54:33.705Z",
+  "zing": {
+    "totalRows": 3999,
+    "skippedRows": 0,
+    "issues": {}
+  },
+  "quest2travel": {
+    "totalRows": 999,
+    "skippedRows": 1,
+    "issues": {
+      "missing_emp_id": 1
+    }
+  }
+}

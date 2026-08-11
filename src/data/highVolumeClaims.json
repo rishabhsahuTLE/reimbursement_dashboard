@@ -1,0 +1,120 @@
+{
+  "generatedAt": "2026-08-11T12:54:33.590Z",
+  "tiles": [
+    {
+      "claimType": "Domestic Travel",
+      "claimCount": 2245,
+      "totalAmount": 2510325.490000001,
+      "subTypes": [
+        {
+          "claimSubType": "By Road",
+          "count": 1119,
+          "totalAmount": 986526.9399999998
+        },
+        {
+          "claimSubType": "Food Expense",
+          "count": 776,
+          "totalAmount": 623832.3500000001
+        },
+        {
+          "claimSubType": "By Train",
+          "count": 124,
+          "totalAmount": 135855.31000000003
+        },
+        {
+          "claimSubType": "Others",
+          "count": 102,
+          "totalAmount": 134829.47
+        },
+        {
+          "claimSubType": "Accommodation",
+          "count": 83,
+          "totalAmount": 381967.42000000004
+        },
+        {
+          "claimSubType": "Diem Allowances",
+          "count": 30,
+          "totalAmount": 61580
+        },
+        {
+          "claimSubType": "By Flight",
+          "count": 11,
+          "totalAmount": 185734
+        }
+      ]
+    },
+    {
+      "claimType": "Conveyance",
+      "claimCount": 1310,
+      "totalAmount": 1048236.2599999995,
+      "subTypes": [
+        {
+          "claimSubType": "Public Transport",
+          "count": 828,
+          "totalAmount": 580706.2599999999
+        },
+        {
+          "claimSubType": "Personal Vehicle",
+          "count": 444,
+          "totalAmount": 453434
+        },
+        {
+          "claimSubType": "Parking or Toll Expenses",
+          "count": 38,
+          "totalAmount": 14096
+        }
+      ]
+    },
+    {
+      "claimType": "Repair and Maintenance",
+      "claimCount": 227,
+      "totalAmount": 1335363.77,
+      "subTypes": [
+        {
+          "claimSubType": "Misc Expense",
+          "count": 218,
+          "totalAmount": 1329863.77
+        },
+        {
+          "claimSubType": "Computer Hire Charge",
+          "count": 9,
+          "totalAmount": 5500
+        }
+      ]
+    },
+    {
+      "claimType": "Business Promotion",
+      "claimCount": 85,
+      "totalAmount": 266780.23000000004,
+      "subTypes": [
+        {
+          "claimSubType": "Business Promotion",
+          "count": 85,
+          "totalAmount": 266780.23000000004
+        }
+      ]
+    },
+    {
+      "claimType": "Printing Stationary and courier",
+      "claimCount": 82,
+      "totalAmount": 213697.02000000002,
+      "subTypes": [
+        {
+          "claimSubType": "Stationery Purchases",
+          "count": 35,
+          "totalAmount": 174103.01
+        },
+        {
+          "claimSubType": "Courier Charges",
+          "count": 30,
+          "totalAmount": 18933.010000000002
+        },
+        {
+          "claimSubType": "Photocopy Charges",
+          "count": 17,
+          "totalAmount": 20661
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2393 @@
+{
+  "generatedAt": "2026-08-11T12:54:33.674Z",
+  "byEmployee": [
+    {
+      "key": "T12097",
+      "label": "MR. ROHIT DOGRA",
+      "bookingCount": 64,
+      "totalAmount": 434686,
+      "avgFare": 6791.96875
+    },
+    {
+      "key": "SG0014",
+      "label": "MR. SHANTANU ROOJ",
+      "bookingCount": 51,
+      "totalAmount": 418223,
+      "avgFare": 8200.450980392157
+    },
+    {
+      "key": "T12553",
+      "label": "MR. JAIDEEP KEWALRAMANI",
+      "bookingCount": 58,
+      "totalAmount": 398585,
+      "avgFare": 6872.1551724137935
+    },
+    {
+      "key": "SG0400",
+      "label": "MS. GEETIKA KOHLI",
+      "bookingCount": 44,
+      "totalAmount": 365741,
+      "avgFare": 8312.295454545454
+    },
+    {
+      "key": "SG0320",
+      "label": "MR. UDITENDU BOSE",
+      "bookingCount": 39,
+      "totalAmount": 347491,
+      "avgFare": 8910.02564102564
+    },
+    {
+      "key": "T15657",
+      "label": "MR. VARUN MAHESHWARI",
+      "bookingCount": 33,
+      "totalAmount": 266643,
+      "avgFare": 8080.090909090909
+    },
+    {
+      "key": "T15865",
+      "label": "MS. HEMLATA SANDHU",
+      "bookingCount": 34,
+      "totalAmount": 251426,
+      "avgFare": 7394.882352941177
+    },
+    {
+      "key": "T17404",
+      "label": "MS. DEEPTI",
+      "bookingCount": 39,
+      "totalAmount": 243311,
+      "avgFare": 6238.74358974359
+    },
+    {
+      "key": "SG0506",
+      "label": "MR. CHETAN DIXIT",
+      "bookingCount": 33,
+      "totalAmount": 217705,
+      "avgFare": 6597.121212121212
+    },
+    {
+      "key": "T11294",
+      "label": "MR. ROSHAN DEEPAK PINTO",
+      "bookingCount": 19,
+      "totalAmount": 172709,
+      "avgFare": 9089.947368421053
+    },
+    {
+      "key": "T11537",
+      "label": "MR. HARSH VARDHAN",
+      "bookingCount": 16,
+      "totalAmount": 164578,
+      "avgFare": 10286.125
+    },
+    {
+      "key": "T13872",
+      "label": "MR. SHASHWAT SAGAR DUBEY",
+      "bookingCount": 23,
+      "totalAmount": 158152,
+      "avgFare": 6876.173913043478
+    },
+    {
+      "key": "T15604",
+      "label": "MR. MAHESH KUMAR",
+      "bookingCount": 33,
+      "totalAmount": 146754,
+      "avgFare": 4447.090909090909
+    },
+    {
+      "key": "T11281",
+      "label": "MR. SWARUP BHATTACHARYA",
+      "bookingCount": 20,
+      "totalAmount": 145484,
+      "avgFare": 7274.2
+    },
+    {
+      "key": "T17419",
+      "label": "MR. SUNIL RAI",
+      "bookingCount": 14,
+      "totalAmount": 129268,
+      "avgFare": 9233.42857142857
+    },
+    {
+      "key": "T11299",
+      "label": "MR. PRADYUT MISRA",
+      "bookingCount": 12,
+      "totalAmount": 120613,
+      "avgFare": 10051.083333333334
+    },
+    {
+      "key": "T15226",
+      "label": "MR. NAKUL JAYDEV JOSHI",
+      "bookingCount": 36,
+      "totalAmount": 114937,
+      "avgFare": 3192.6944444444443
+    },
+    {
+      "key": "T17333",
+      "label": "MR. GAURAV CHAKRABORTY",
+      "bookingCount": 13,
+      "totalAmount": 114104,
+      "avgFare": 8777.23076923077
+    },
+    {
+      "key": "T16921",
+      "label": "MS. DIVYA SHETTY",
+      "bookingCount": 13,
+      "totalAmount": 112637,
+      "avgFare": 8664.384615384615
+    },
+    {
+      "key": "T16637",
+      "label": "MR. VENKATA SWAMI NAIDU SURISETTY",
+      "bookingCount": 21,
+      "totalAmount": 111719,
+      "avgFare": 5319.952380952381
+    },
+    {
+      "key": "T15733",
+      "label": "MS. PRIYANKA TIJARE",
+      "bookingCount": 17,
+      "totalAmount": 110671,
+      "avgFare": 6510.058823529412
+    },
+    {
+      "key": "T13887",
+      "label": "MR. RAHUL CHANDRAKANT PURI",
+      "bookingCount": 19,
+      "totalAmount": 109499,
+      "avgFare": 5763.105263157895
+    },
+    {
+      "key": "T15958",
+      "label": "MS. SARIKA HEGDE",
+      "bookingCount": 10,
+      "totalAmount": 107942,
+      "avgFare": 10794.2
+    },
+    {
+      "key": "T12988",
+      "label": "MR. VIKASH SHARMA",
+      "bookingCount": 16,
+      "totalAmount": 106445,
+      "avgFare": 6652.8125
+    },
+    {
+      "key": "T15016",
+      "label": "MR. PARTHA SAHA",
+      "bookingCount": 12,
+      "totalAmount": 88911,
+      "avgFare": 7409.25
+    },
+    {
+      "key": "T13954",
+      "label": "MR. MAYANK SOOD",
+      "bookingCount": 11,
+      "totalAmount": 83155,
+      "avgFare": 7559.545454545455
+    },
+    {
+      "key": "T16475",
+      "label": "MR. VINAY BEHL",
+      "bookingCount": 9,
+      "totalAmount": 80028,
+      "avgFare": 8892
+    },
+    {
+      "key": "SG0516",
+      "label": "MR. PREETISH GUPTA",
+      "bookingCount": 9,
+      "totalAmount": 77630,
+      "avgFare": 8625.555555555555
+    },
+    {
+      "key": "SG0444",
+      "label": "MRS. SRIMATHI R",
+      "bookingCount": 10,
+      "totalAmount": 76053,
+      "avgFare": 7605.3
+    },
+    {
+      "key": "CQ00791466",
+      "label": "MS. ANJALI TIWARI",
+      "bookingCount": 9,
+      "totalAmount": 71208,
+      "avgFare": 7912
+    },
+    {
+      "key": "T15255",
+      "label": "MR. SHUBHAM DUBEY",
+      "bookingCount": 18,
+      "totalAmount": 68859,
+      "avgFare": 3825.5
+    },
+    {
+      "key": "T11310",
+      "label": "MR. DINESH KUMAR",
+      "bookingCount": 8,
+      "totalAmount": 68523,
+      "avgFare": 8565.375
+    },
+    {
+      "key": "SG0514",
+      "label": "MS. MRUNAL SAMANT",
+      "bookingCount": 8,
+      "totalAmount": 67689,
+      "avgFare": 8461.125
+    },
+    {
+      "key": "SG0070",
+      "label": "MS. KAVITA ROOJ",
+      "bookingCount": 8,
+      "totalAmount": 57976,
+      "avgFare": 7247
+    },
+    {
+      "key": "T11748",
+      "label": "MR. DURGESH SHARMA",
+      "bookingCount": 13,
+      "totalAmount": 55353,
+      "avgFare": 4257.923076923077
+    },
+    {
+      "key": "T16640",
+      "label": "MR. MUKESH RISHI",
+      "bookingCount": 11,
+      "totalAmount": 54844,
+      "avgFare": 4985.818181818182
+    },
+    {
+      "key": "T15478",
+      "label": "MS. SUSMITA DUTTA",
+      "bookingCount": 8,
+      "totalAmount": 53785,
+      "avgFare": 6723.125
+    },
+    {
+      "key": "T17010",
+      "label": "MR. ASHUTOSH DUBEY",
+      "bookingCount": 13,
+      "totalAmount": 52727,
+      "avgFare": 4055.923076923077
+    },
+    {
+      "key": "T17507",
+      "label": "MR. AKSHAY MALHOTRA",
+      "bookingCount": 8,
+      "totalAmount": 48479,
+      "avgFare": 6059.875
+    },
+    {
+      "key": "T17002",
+      "label": "MR. URMIL UJJAL CHAKRAVARTY",
+      "bookingCount": 9,
+      "totalAmount": 48229,
+      "avgFare": 5358.777777777777
+    },
+    {
+      "key": "SG0324",
+      "label": "MR. MITHILESH M KOYGHADI",
+      "bookingCount": 5,
+      "totalAmount": 47261,
+      "avgFare": 9452.2
+    },
+    {
+      "key": "T11305",
+      "label": "MR. ATUL KUMAR RANA",
+      "bookingCount": 6,
+      "totalAmount": 47195,
+      "avgFare": 7865.833333333333
+    },
+    {
+      "key": "T16992",
+      "label": "MR. SUBHASH CHAND SHARMA",
+      "bookingCount": 10,
+      "totalAmount": 47050,
+      "avgFare": 4705
+    },
+    {
+      "key": "T17566",
+      "label": "MR. SIDDHARTHA BOSE",
+      "bookingCount": 5,
+      "totalAmount": 46201,
+      "avgFare": 9240.2
+    },
+    {
+      "key": "T16289",
+      "label": "MR. SAGAR GUPTA",
+      "bookingCount": 4,
+      "totalAmount": 43501,
+      "avgFare": 10875.25
+    },
+    {
+      "key": "T16161",
+      "label": "MR. AAYUSH LAL",
+      "bookingCount": 7,
+      "totalAmount": 40568,
+      "avgFare": 5795.428571428572
+    },
+    {
+      "key": "T17306",
+      "label": "MR. GAURAV CHANDANI",
+      "bookingCount": 4,
+      "totalAmount": 36381,
+      "avgFare": 9095.25
+    },
+    {
+      "key": "CQ00821174",
+      "label": "MR. SOUMAJIT PRAMANIK",
+      "bookingCount": 3,
+      "totalAmount": 31169,
+      "avgFare": 10389.666666666666
+    },
+    {
+      "key": "T15557",
+      "label": "MR. ADARSH AKHILESH SINGH",
+      "bookingCount": 5,
+      "totalAmount": 30302,
+      "avgFare": 6060.4
+    },
+    {
+      "key": "T14142",
+      "label": "MR. AYUSH",
+      "bookingCount": 2,
+      "totalAmount": 28453,
+      "avgFare": 14226.5
+    },
+    {
+      "key": "SG0046",
+      "label": "MS. AMITA CHITRODA",
+      "bookingCount": 3,
+      "totalAmount": 27355,
+      "avgFare": 9118.333333333334
+    },
+    {
+      "key": "T11285",
+      "label": "MR. MOHAMED ASHRAF MOHAMED HAFIZ MUJAWAR",
+      "bookingCount": 3,
+      "totalAmount": 27309,
+      "avgFare": 9103
+    },
+    {
+      "key": "T16451",
+      "label": "MR. VIVEK KUMAR",
+      "bookingCount": 4,
+      "totalAmount": 26931,
+      "avgFare": 6732.75
+    },
+    {
+      "key": "T16960",
+      "label": "MR. BIPIN KUMAR TIWARI",
+      "bookingCount": 5,
+      "totalAmount": 26326,
+      "avgFare": 5265.2
+    },
+    {
+      "key": "T16670",
+      "label": "MS. PALLOVI ADHIKARI",
+      "bookingCount": 3,
+      "totalAmount": 26293,
+      "avgFare": 8764.333333333334
+    },
+    {
+      "key": "CQ00835697",
+      "label": "MR. TANMAY PALKAR",
+      "bookingCount": 3,
+      "totalAmount": 26074,
+      "avgFare": 8691.333333333334
+    },
+    {
+      "key": "CQ00821175",
+      "label": "MR. RAHUL JAIN",
+      "bookingCount": 3,
+      "totalAmount": 25383,
+      "avgFare": 8461
+    },
+    {
+      "key": "CQ00803753",
+      "label": "MR. SUNIL RAI",
+      "bookingCount": 2,
+      "totalAmount": 22780,
+      "avgFare": 11390
+    },
+    {
+      "key": "CQ00821176",
+      "label": "MR. SHAHSNK KURM",
+      "bookingCount": 3,
+      "totalAmount": 22434,
+      "avgFare": 7478
+    },
+    {
+      "key": "T17144",
+      "label": "MR. VIKISH SETHI",
+      "bookingCount": 2,
+      "totalAmount": 21570,
+      "avgFare": 10785
+    },
+    {
+      "key": "T11286",
+      "label": "MS. MAUSAM JAISWAL",
+      "bookingCount": 2,
+      "totalAmount": 20589,
+      "avgFare": 10294.5
+    },
+    {
+      "key": "T16759",
+      "label": "MS. ISHA SHARMA",
+      "bookingCount": 4,
+      "totalAmount": 19397,
+      "avgFare": 4849.25
+    },
+    {
+      "key": "CQ00827875",
+      "label": "MS. GEETA HURAKADLI",
+      "bookingCount": 2,
+      "totalAmount": 17813,
+      "avgFare": 8906.5
+    },
+    {
+      "key": "CQ00836178",
+      "label": "MR. DHRUV GOEL",
+      "bookingCount": 2,
+      "totalAmount": 17655,
+      "avgFare": 8827.5
+    },
+    {
+      "key": "T13229",
+      "label": "MR. ABHAY SINGH",
+      "bookingCount": 2,
+      "totalAmount": 17546,
+      "avgFare": 8773
+    },
+    {
+      "key": "T14858",
+      "label": "MR. UPPALAPATI VENKATA TILAK",
+      "bookingCount": 2,
+      "totalAmount": 17339,
+      "avgFare": 8669.5
+    },
+    {
+      "key": "T14999",
+      "label": "MR. MALLA HARI KRISHNA NA",
+      "bookingCount": 10,
+      "totalAmount": 16981,
+      "avgFare": 1698.1
+    },
+    {
+      "key": "SG0053",
+      "label": "MR. GIRISH CHANDRA SAHOO",
+      "bookingCount": 2,
+      "totalAmount": 16797,
+      "avgFare": 8398.5
+    },
+    {
+      "key": "CQ00786665",
+      "label": "MR. GAURAV CHAKRABORTY",
+      "bookingCount": 3,
+      "totalAmount": 16483,
+      "avgFare": 5494.333333333333
+    },
+    {
+      "key": "T16107",
+      "label": "MR. JATIN PANKAJ VYAS",
+      "bookingCount": 2,
+      "totalAmount": 16472,
+      "avgFare": 8236
+    },
+    {
+      "key": "T15644",
+      "label": "MS. RICHA JHA",
+      "bookingCount": 2,
+      "totalAmount": 16472,
+      "avgFare": 8236
+    },
+    {
+      "key": "T16151",
+      "label": "MS. SHRUTIKA SHARMA",
+      "bookingCount": 2,
+      "totalAmount": 15947,
+      "avgFare": 7973.5
+    },
+    {
+      "key": "CQ00788778",
+      "label": "MR. GAURAV CHANDANI",
+      "bookingCount": 2,
+      "totalAmount": 15940,
+      "avgFare": 7970
+    },
+    {
+      "key": "T16333",
+      "label": "MR. AKSHAY KUMAR",
+      "bookingCount": 2,
+      "totalAmount": 15634,
+      "avgFare": 7817
+    },
+    {
+      "key": "CQ00815843",
+      "label": "MR. AKSHAY MALHOTRA",
+      "bookingCount": 2,
+      "totalAmount": 15568,
+      "avgFare": 7784
+    },
+    {
+      "key": "T16759,T16640",
+      "label": "MS. ISHA SHARMA,MR. MUKESH RISHI",
+      "bookingCount": 1,
+      "totalAmount": 15400,
+      "avgFare": 15400
+    },
+    {
+      "key": "T12174",
+      "label": "MR. APOORV AVINASH APHALE",
+      "bookingCount": 2,
+      "totalAmount": 15280,
+      "avgFare": 7640
+    },
+    {
+      "key": "T16001",
+      "label": "MS. VIJAYTHA GOPAL AIL",
+      "bookingCount": 2,
+      "totalAmount": 13483,
+      "avgFare": 6741.5
+    },
+    {
+      "key": "CQ00834995",
+      "label": "MS. BLESY BABU",
+      "bookingCount": 2,
+      "totalAmount": 12834,
+      "avgFare": 6417
+    },
+    {
+      "key": "T15179",
+      "label": "MR. SANTHOSH SINGIREDDY",
+      "bookingCount": 3,
+      "totalAmount": 8474,
+      "avgFare": 2824.6666666666665
+    },
+    {
+      "key": "T14920",
+      "label": "MR. PRABHAT KUMAR TRIVEDI NA",
+      "bookingCount": 3,
+      "totalAmount": 6947,
+      "avgFare": 2315.6666666666665
+    },
+    {
+      "key": "CQ00808655",
+      "label": "MS. AAYUSHI MEHRA",
+      "bookingCount": 1,
+      "totalAmount": 6567,
+      "avgFare": 6567
+    },
+    {
+      "key": "T16878,T14999",
+      "label": "MR. VANDRANGI SAI KAMAL,MR. MALLA HARI KRISHNA NA",
+      "bookingCount": 2,
+      "totalAmount": 4513,
+      "avgFare": 2256.5
+    },
+    {
+      "key": "T16878",
+      "label": "MR. VANDRANGI SAI KAMAL",
+      "bookingCount": 5,
+      "totalAmount": 4506,
+      "avgFare": 901.2
+    },
+    {
+      "key": "T16842",
+      "label": "MR. ANANTKUMAR VAGHELA",
+      "bookingCount": 3,
+      "totalAmount": 4120,
+      "avgFare": 1373.3333333333333
+    },
+    {
+      "key": "CQ00790246,CQ00790142",
+      "label": "MS. PALLAVI SINGH,MR. RISHI SINGH",
+      "bookingCount": 1,
+      "totalAmount": 4000,
+      "avgFare": 4000
+    },
+    {
+      "key": "T16814,T16787",
+      "label": "MR. DIGVIJAY SINGH,MR. DEEPAK RAJHARWAL",
+      "bookingCount": 1,
+      "totalAmount": 3900,
+      "avgFare": 3900
+    },
+    {
+      "key": "CQ00790142",
+      "label": "MR. RISHI SINGH",
+      "bookingCount": 1,
+      "totalAmount": 3000,
+      "avgFare": 3000
+    },
+    {
+      "key": "CQ00816684",
+      "label": "MR. PALASH GUPTA",
+      "bookingCount": 2,
+      "totalAmount": 2559,
+      "avgFare": 1279.5
+    },
+    {
+      "key": "T16836",
+      "label": "MR. DIPESH JAVERI GANGAR",
+      "bookingCount": 1,
+      "totalAmount": 2438,
+      "avgFare": 2438
+    },
+    {
+      "key": "T16787",
+      "label": "MR. DEEPAK RAJHARWAL",
+      "bookingCount": 1,
+      "totalAmount": 1881,
+      "avgFare": 1881
+    },
+    {
+      "key": "T16814",
+      "label": "MR. DIGVIJAY SINGH",
+      "bookingCount": 1,
+      "totalAmount": 1881,
+      "avgFare": 1881
+    },
+    {
+      "key": "T17413",
+      "label": "MR. RAKESH KUMAR PRADHAN",
+      "bookingCount": 2,
+      "totalAmount": 1783,
+      "avgFare": 891.5
+    }
+  ],
+  "byMonth": [
+    {
+      "key": "2026-03",
+      "label": "Mar 2026",
+      "bookingCount": 135,
+      "totalAmount": 978441,
+      "avgFare": 7247.711111111111
+    },
+    {
+      "key": "2026-04",
+      "label": "Apr 2026",
+      "bookingCount": 284,
+      "totalAmount": 2012011,
+      "avgFare": 7084.545774647887
+    },
+    {
+      "key": "2026-05",
+      "label": "May 2026",
+      "bookingCount": 319,
+      "totalAmount": 1912576,
+      "avgFare": 5995.53605015674
+    },
+    {
+      "key": "2026-06",
+      "label": "Jun 2026",
+      "bookingCount": 260,
+      "totalAmount": 2040479,
+      "avgFare": 7847.996153846154
+    }
+  ],
+  "byLocation": [
+    {
+      "key": "Mumbai-New Delhi",
+      "label": "Mumbai-New Delhi",
+      "bookingCount": 96,
+      "totalAmount": 711298,
+      "avgFare": 7409.354166666667
+    },
+    {
+      "key": "New Delhi-Mumbai",
+      "label": "New Delhi-Mumbai",
+      "bookingCount": 76,
+      "totalAmount": 587845,
+      "avgFare": 7734.8026315789475
+    },
+    {
+      "key": "Uttar Pradesh",
+      "label": "Uttar Pradesh",
+      "bookingCount": 51,
+      "totalAmount": 403638,
+      "avgFare": 7914.470588235294
+    },
+    {
+      "key": "Bangalore-Mumbai",
+      "label": "Bangalore-Mumbai",
+      "bookingCount": 29,
+      "totalAmount": 198916,
+      "avgFare": 6859.172413793103
+    },
+    {
+      "key": "Karnataka",
+      "label": "Karnataka",
+      "bookingCount": 25,
+      "totalAmount": 176649,
+      "avgFare": 7065.96
+    },
+    {
+      "key": "Mumbai-Bangalore",
+      "label": "Mumbai-Bangalore",
+      "bookingCount": 21,
+      "totalAmount": 164079,
+      "avgFare": 7813.285714285715
+    },
+    {
+      "key": "Mumbai-Kolkata",
+      "label": "Mumbai-Kolkata",
+      "bookingCount": 17,
+      "totalAmount": 159567,
+      "avgFare": 9386.29411764706
+    },
+    {
+      "key": "Patna-Mumbai",
+      "label": "Patna-Mumbai",
+      "bookingCount": 5,
+      "totalAmount": 155662,
+      "avgFare": 31132.4
+    },
+    {
+      "key": "Kolkata-Mumbai",
+      "label": "Kolkata-Mumbai",
+      "bookingCount": 15,
+      "totalAmount": 149425,
+      "avgFare": 9961.666666666666
+    },
+    {
+      "key": "Bangalore-New Delhi",
+      "label": "Bangalore-New Delhi",
+      "bookingCount": 12,
+      "totalAmount": 118334,
+      "avgFare": 9861.166666666666
+    },
+    {
+      "key": "New Delhi-Kolkata",
+      "label": "New Delhi-Kolkata",
+      "bookingCount": 15,
+      "totalAmount": 110423,
+      "avgFare": 7361.533333333334
+    },
+    {
+      "key": "Madhya Pradesh",
+      "label": "Madhya Pradesh",
+      "bookingCount": 17,
+      "totalAmount": 106304,
+      "avgFare": 6253.176470588235
+    },
+    {
+      "key": "New Delhi-Bangalore",
+      "label": "New Delhi-Bangalore",
+      "bookingCount": 11,
+      "totalAmount": 101689,
+      "avgFare": 9244.454545454546
+    },
+    {
+      "key": "Maharashtra",
+      "label": "Maharashtra",
+      "bookingCount": 11,
+      "totalAmount": 99845,
+      "avgFare": 9076.818181818182
+    },
+    {
+      "key": "Tamil Nadu",
+      "label": "Tamil Nadu",
+      "bookingCount": 17,
+      "totalAmount": 96609,
+      "avgFare": 5682.882352941177
+    },
+    {
+      "key": "Mumbai-Raipur",
+      "label": "Mumbai-Raipur",
+      "bookingCount": 13,
+      "totalAmount": 88335,
+      "avgFare": 6795
+    },
+    {
+      "key": "New Delhi-Hubli",
+      "label": "New Delhi-Hubli",
+      "bookingCount": 8,
+      "totalAmount": 88124,
+      "avgFare": 11015.5
+    },
+    {
+      "key": "Kolkata-New Delhi",
+      "label": "Kolkata-New Delhi",
+      "bookingCount": 12,
+      "totalAmount": 78512,
+      "avgFare": 6542.666666666667
+    },
+    {
+      "key": "Raipur-New Delhi",
+      "label": "Raipur-New Delhi",
+      "bookingCount": 8,
+      "totalAmount": 74679,
+      "avgFare": 9334.875
+    },
+    {
+      "key": "Delhi",
+      "label": "Delhi",
+      "bookingCount": 7,
+      "totalAmount": 69520,
+      "avgFare": 9931.42857142857
+    },
+    {
+      "key": "Pune-New Delhi",
+      "label": "Pune-New Delhi",
+      "bookingCount": 8,
+      "totalAmount": 66861,
+      "avgFare": 8357.625
+    },
+    {
+      "key": "Chennai-New Delhi",
+      "label": "Chennai-New Delhi",
+      "bookingCount": 7,
+      "totalAmount": 66295,
+      "avgFare": 9470.714285714286
+    },
+    {
+      "key": "Gorakhpur-New Delhi",
+      "label": "Gorakhpur-New Delhi",
+      "bookingCount": 14,
+      "totalAmount": 66020,
+      "avgFare": 4715.714285714285
+    },
+    {
+      "key": "New Delhi-Pune",
+      "label": "New Delhi-Pune",
+      "bookingCount": 7,
+      "totalAmount": 65772,
+      "avgFare": 9396
+    },
+    {
+      "key": "New Delhi-Jharsuguda",
+      "label": "New Delhi-Jharsuguda",
+      "bookingCount": 8,
+      "totalAmount": 63789,
+      "avgFare": 7973.625
+    },
+    {
+      "key": "Andhra Pradesh",
+      "label": "Andhra Pradesh",
+      "bookingCount": 11,
+      "totalAmount": 61586,
+      "avgFare": 5598.727272727273
+    },
+    {
+      "key": "Mumbai-Chennai/Chennai-Tuticorin",
+      "label": "Mumbai-Chennai/Chennai-Tuticorin",
+      "bookingCount": 4,
+      "totalAmount": 60780,
+      "avgFare": 15195
+    },
+    {
+      "key": "New Delhi-Gorakhpur",
+      "label": "New Delhi-Gorakhpur",
+      "bookingCount": 8,
+      "totalAmount": 59015,
+      "avgFare": 7376.875
+    },
+    {
+      "key": "New Delhi-Raipur",
+      "label": "New Delhi-Raipur",
+      "bookingCount": 7,
+      "totalAmount": 58942,
+      "avgFare": 8420.285714285714
+    },
+    {
+      "key": "New Delhi-Ranchi",
+      "label": "New Delhi-Ranchi",
+      "bookingCount": 5,
+      "totalAmount": 52302,
+      "avgFare": 10460.4
+    },
+    {
+      "key": "Bangalore-Kolkata",
+      "label": "Bangalore-Kolkata",
+      "bookingCount": 4,
+      "totalAmount": 51995,
+      "avgFare": 12998.75
+    },
+    {
+      "key": "Raipur-Mumbai",
+      "label": "Raipur-Mumbai",
+      "bookingCount": 7,
+      "totalAmount": 51135,
+      "avgFare": 7305
+    },
+    {
+      "key": "Hubli-New Delhi",
+      "label": "Hubli-New Delhi",
+      "bookingCount": 6,
+      "totalAmount": 50164,
+      "avgFare": 8360.666666666666
+    },
+    {
+      "key": "New Delhi-Dehradun",
+      "label": "New Delhi-Dehradun",
+      "bookingCount": 8,
+      "totalAmount": 48002,
+      "avgFare": 6000.25
+    },
+    {
+      "key": "Aizawl-Kolkata/Kolkata-Mumbai",
+      "label": "Aizawl-Kolkata/Kolkata-Mumbai",
+      "bookingCount": 4,
+      "totalAmount": 46566,
+      "avgFare": 11641.5
+    },
+    {
+      "key": "Bihar",
+      "label": "Bihar",
+      "bookingCount": 12,
+      "totalAmount": 46303,
+      "avgFare": 3858.5833333333335
+    },
+    {
+      "key": "Chhattisgarh",
+      "label": "Chhattisgarh",
+      "bookingCount": 8,
+      "totalAmount": 45962,
+      "avgFare": 5745.25
+    },
+    {
+      "key": "New Delhi-Vijayawada",
+      "label": "New Delhi-Vijayawada",
+      "bookingCount": 5,
+      "totalAmount": 43687,
+      "avgFare": 8737.4
+    },
+    {
+      "key": "Jharkhand",
+      "label": "Jharkhand",
+      "bookingCount": 10,
+      "totalAmount": 43209,
+      "avgFare": 4320.9
+    },
+    {
+      "key": "Gujarat",
+      "label": "Gujarat",
+      "bookingCount": 11,
+      "totalAmount": 41538,
+      "avgFare": 3776.181818181818
+    },
+    {
+      "key": "Chennai-Chandigarh",
+      "label": "Chennai-Chandigarh",
+      "bookingCount": 4,
+      "totalAmount": 39488,
+      "avgFare": 9872
+    },
+    {
+      "key": "Dehradun-New Delhi",
+      "label": "Dehradun-New Delhi",
+      "bookingCount": 10,
+      "totalAmount": 39071,
+      "avgFare": 3907.1
+    },
+    {
+      "key": "Odisha",
+      "label": "Odisha",
+      "bookingCount": 10,
+      "totalAmount": 37727,
+      "avgFare": 3772.7
+    },
+    {
+      "key": "Bhopal-Mumbai",
+      "label": "Bhopal-Mumbai",
+      "bookingCount": 7,
+      "totalAmount": 37556,
+      "avgFare": 5365.142857142857
+    },
+    {
+      "key": "Aizawl-New Delhi",
+      "label": "Aizawl-New Delhi",
+      "bookingCount": 4,
+      "totalAmount": 36713,
+      "avgFare": 9178.25
+    },
+    {
+      "key": "Uttarakhand",
+      "label": "Uttarakhand",
+      "bookingCount": 10,
+      "totalAmount": 35708,
+      "avgFare": 3570.8
+    },
+    {
+      "key": "Hubli-Bangalore/Bangalore-Chennai",
+      "label": "Hubli-Bangalore/Bangalore-Chennai",
+      "bookingCount": 6,
+      "totalAmount": 35564,
+      "avgFare": 5927.333333333333
+    },
+    {
+      "key": "Raipur-Navi Mumbai",
+      "label": "Raipur-Navi Mumbai",
+      "bookingCount": 6,
+      "totalAmount": 32866,
+      "avgFare": 5477.666666666667
+    },
+    {
+      "key": "Patna-Chandigarh",
+      "label": "Patna-Chandigarh",
+      "bookingCount": 4,
+      "totalAmount": 32261,
+      "avgFare": 8065.25
+    },
+    {
+      "key": "Vijayawada-New Delhi",
+      "label": "Vijayawada-New Delhi",
+      "bookingCount": 5,
+      "totalAmount": 31658,
+      "avgFare": 6331.6
+    },
+    {
+      "key": "Aizawl-Kolkata",
+      "label": "Aizawl-Kolkata",
+      "bookingCount": 5,
+      "totalAmount": 31631,
+      "avgFare": 6326.2
+    },
+    {
+      "key": "Ranchi-New Delhi",
+      "label": "Ranchi-New Delhi",
+      "bookingCount": 4,
+      "totalAmount": 31043,
+      "avgFare": 7760.75
+    },
+    {
+      "key": "Darbhanga-New Delhi",
+      "label": "Darbhanga-New Delhi",
+      "bookingCount": 5,
+      "totalAmount": 30448,
+      "avgFare": 6089.6
+    },
+    {
+      "key": "Jharsuguda-New Delhi",
+      "label": "Jharsuguda-New Delhi",
+      "bookingCount": 3,
+      "totalAmount": 29216,
+      "avgFare": 9738.666666666666
+    },
+    {
+      "key": "New Delhi-Prayagraj",
+      "label": "New Delhi-Prayagraj",
+      "bookingCount": 5,
+      "totalAmount": 28691,
+      "avgFare": 5738.2
+    },
+    {
+      "key": "New Delhi-Chennai",
+      "label": "New Delhi-Chennai",
+      "bookingCount": 3,
+      "totalAmount": 28489,
+      "avgFare": 9496.333333333334
+    },
+    {
+      "key": "Telangana",
+      "label": "Telangana",
+      "bookingCount": 8,
+      "totalAmount": 28484,
+      "avgFare": 3560.5
+    },
+    {
+      "key": "West Bengal",
+      "label": "West Bengal",
+      "bookingCount": 5,
+      "totalAmount": 27929,
+      "avgFare": 5585.8
+    },
+    {
+      "key": "Chandigarh-Patna",
+      "label": "Chandigarh-Patna",
+      "bookingCount": 4,
+      "totalAmount": 27730,
+      "avgFare": 6932.5
+    },
+    {
+      "key": "New Delhi-Darbhanga",
+      "label": "New Delhi-Darbhanga",
+      "bookingCount": 4,
+      "totalAmount": 27242,
+      "avgFare": 6810.5
+    },
+    {
+      "key": "Kolkata-Bangalore",
+      "label": "Kolkata-Bangalore",
+      "bookingCount": 3,
+      "totalAmount": 26510,
+      "avgFare": 8836.666666666666
+    },
+    {
+      "key": "Bangalore-Navi Mumbai",
+      "label": "Bangalore-Navi Mumbai",
+      "bookingCount": 4,
+      "totalAmount": 25724,
+      "avgFare": 6431
+    },
+    {
+      "key": "Mumbai-Bhopal",
+      "label": "Mumbai-Bhopal",
+      "bookingCount": 4,
+      "totalAmount": 24789,
+      "avgFare": 6197.25
+    },
+    {
+      "key": "New Delhi-Ahmedabad/Ahmedabad-Diu",
+      "label": "New Delhi-Ahmedabad/Ahmedabad-Diu",
+      "bookingCount": 2,
+      "totalAmount": 23310,
+      "avgFare": 11655
+    },
+    {
+      "key": "Chandigarh-Bangalore/Bangalore-Chennai",
+      "label": "Chandigarh-Bangalore/Bangalore-Chennai",
+      "bookingCount": 2,
+      "totalAmount": 22819,
+      "avgFare": 11409.5
+    },
+    {
+      "key": "Mangalore-New Delhi",
+      "label": "Mangalore-New Delhi",
+      "bookingCount": 2,
+      "totalAmount": 22453,
+      "avgFare": 11226.5
+    },
+    {
+      "key": "Rajasthan",
+      "label": "Rajasthan",
+      "bookingCount": 4,
+      "totalAmount": 22242,
+      "avgFare": 5560.5
+    },
+    {
+      "key": "Hyderabad-New Delhi",
+      "label": "Hyderabad-New Delhi",
+      "bookingCount": 2,
+      "totalAmount": 21945,
+      "avgFare": 10972.5
+    },
+    {
+      "key": "Mangalore-Mumbai",
+      "label": "Mangalore-Mumbai",
+      "bookingCount": 3,
+      "totalAmount": 20801,
+      "avgFare": 6933.666666666667
+    },
+    {
+      "key": "Chennai-New Delhi/New Delhi-Chandigarh",
+      "label": "Chennai-New Delhi/New Delhi-Chandigarh",
+      "bookingCount": 2,
+      "totalAmount": 20272,
+      "avgFare": 10136
+    },
+    {
+      "key": "Indore-New Delhi",
+      "label": "Indore-New Delhi",
+      "bookingCount": 3,
+      "totalAmount": 20188,
+      "avgFare": 6729.333333333333
+    },
+    {
+      "key": "Vishakhapatanam-Hyderabad/Hyderabad-Mumbai",
+      "label": "Vishakhapatanam-Hyderabad/Hyderabad-Mumbai",
+      "bookingCount": 2,
+      "totalAmount": 20087,
+      "avgFare": 10043.5
+    },
+    {
+      "key": "New Delhi-Chennai/Chennai-Tuticorin",
+      "label": "New Delhi-Chennai/Chennai-Tuticorin",
+      "bookingCount": 1,
+      "totalAmount": 19383,
+      "avgFare": 19383
+    },
+    {
+      "key": "Navi Mumbai-Bangalore",
+      "label": "Navi Mumbai-Bangalore",
+      "bookingCount": 3,
+      "totalAmount": 19366,
+      "avgFare": 6455.333333333333
+    },
+    {
+      "key": "Mumbai-Hyderabad/Hyderabad-Vishakhapatanam",
+      "label": "Mumbai-Hyderabad/Hyderabad-Vishakhapatanam",
+      "bookingCount": 2,
+      "totalAmount": 19327,
+      "avgFare": 9663.5
+    },
+    {
+      "key": "Vishakhapatanam-Chennai",
+      "label": "Vishakhapatanam-Chennai",
+      "bookingCount": 3,
+      "totalAmount": 19316,
+      "avgFare": 6438.666666666667
+    },
+    {
+      "key": "Bhubaneswar-New Delhi",
+      "label": "Bhubaneswar-New Delhi",
+      "bookingCount": 2,
+      "totalAmount": 19021,
+      "avgFare": 9510.5
+    },
+    {
+      "key": "Patna-Bhubaneswar/Bhubaneswar-Raipur",
+      "label": "Patna-Bhubaneswar/Bhubaneswar-Raipur",
+      "bookingCount": 2,
+      "totalAmount": 19021,
+      "avgFare": 9510.5
+    },
+    {
+      "key": "Prayagraj-New Delhi",
+      "label": "Prayagraj-New Delhi",
+      "bookingCount": 3,
+      "totalAmount": 18950,
+      "avgFare": 6316.666666666667
+    },
+    {
+      "key": "New Delhi-Bhopal",
+      "label": "New Delhi-Bhopal",
+      "bookingCount": 4,
+      "totalAmount": 18851,
+      "avgFare": 4712.75
+    },
+    {
+      "key": "Ahmedabad-Patna",
+      "label": "Ahmedabad-Patna",
+      "bookingCount": 2,
+      "totalAmount": 18743,
+      "avgFare": 9371.5
+    },
+    {
+      "key": "Purnea-New Delhi",
+      "label": "Purnea-New Delhi",
+      "bookingCount": 2,
+      "totalAmount": 18196,
+      "avgFare": 9098
+    },
+    {
+      "key": "New Delhi-Hyderabad",
+      "label": "New Delhi-Hyderabad",
+      "bookingCount": 2,
+      "totalAmount": 18077,
+      "avgFare": 9038.5
+    },
+    {
+      "key": "New Delhi-Purnea",
+      "label": "New Delhi-Purnea",
+      "bookingCount": 2,
+      "totalAmount": 17994,
+      "avgFare": 8997
+    },
+    {
+      "key": "Tuticorin-Chennai/Chennai-New Delhi",
+      "label": "Tuticorin-Chennai/Chennai-New Delhi",
+      "bookingCount": 1,
+      "totalAmount": 17945,
+      "avgFare": 17945
+    },
+    {
+      "key": "Mumbai-Patna",
+      "label": "Mumbai-Patna",
+      "bookingCount": 2,
+      "totalAmount": 17809,
+      "avgFare": 8904.5
+    },
+    {
+      "key": "Diu-Ahmedabad/Ahmedabad-New Delhi",
+      "label": "Diu-Ahmedabad/Ahmedabad-New Delhi",
+      "bookingCount": 2,
+      "totalAmount": 17789,
+      "avgFare": 8894.5
+    },
+    {
+      "key": "Raipur-New Delhi/New Delhi-Patna",
+      "label": "Raipur-New Delhi/New Delhi-Patna",
+      "bookingCount": 1,
+      "totalAmount": 16867,
+      "avgFare": 16867
+    },
+    {
+      "key": "Gaya-New Delhi",
+      "label": "Gaya-New Delhi",
+      "bookingCount": 3,
+      "totalAmount": 16827,
+      "avgFare": 5609
+    },
+    {
+      "key": "Bhopal-New Delhi",
+      "label": "Bhopal-New Delhi",
+      "bookingCount": 4,
+      "totalAmount": 16614,
+      "avgFare": 4153.5
+    },
+    {
+      "key": "Lucknow-New Delhi",
+      "label": "Lucknow-New Delhi",
+      "bookingCount": 4,
+      "totalAmount": 16129,
+      "avgFare": 4032.25
+    },
+    {
+      "key": "Bangalore-Patna",
+      "label": "Bangalore-Patna",
+      "bookingCount": 1,
+      "totalAmount": 16085,
+      "avgFare": 16085
+    },
+    {
+      "key": "New Delhi-Gaya",
+      "label": "New Delhi-Gaya",
+      "bookingCount": 2,
+      "totalAmount": 16056,
+      "avgFare": 8028
+    },
+    {
+      "key": "Mumbai-Kolkata/Kolkata-Aizawl",
+      "label": "Mumbai-Kolkata/Kolkata-Aizawl",
+      "bookingCount": 1,
+      "totalAmount": 15996,
+      "avgFare": 15996
+    },
+    {
+      "key": "Raipur-Ahmedabad",
+      "label": "Raipur-Ahmedabad",
+      "bookingCount": 2,
+      "totalAmount": 15829,
+      "avgFare": 7914.5
+    },
+    {
+      "key": "Ahmedabad-New Delhi",
+      "label": "Ahmedabad-New Delhi",
+      "bookingCount": 2,
+      "totalAmount": 15463,
+      "avgFare": 7731.5
+    },
+    {
+      "key": "Patna-Ranchi/Ranchi-Pune",
+      "label": "Patna-Ranchi/Ranchi-Pune",
+      "bookingCount": 1,
+      "totalAmount": 14626,
+      "avgFare": 14626
+    },
+    {
+      "key": "Navi Mumbai-Mangalore",
+      "label": "Navi Mumbai-Mangalore",
+      "bookingCount": 1,
+      "totalAmount": 14320,
+      "avgFare": 14320
+    },
+    {
+      "key": "New Delhi-Mangalore",
+      "label": "New Delhi-Mangalore",
+      "bookingCount": 1,
+      "totalAmount": 13019,
+      "avgFare": 13019
+    },
+    {
+      "key": "New Delhi-Indore",
+      "label": "New Delhi-Indore",
+      "bookingCount": 2,
+      "totalAmount": 12994,
+      "avgFare": 6497
+    },
+    {
+      "key": "Kolkata-Aizawl",
+      "label": "Kolkata-Aizawl",
+      "bookingCount": 2,
+      "totalAmount": 12478,
+      "avgFare": 6239
+    },
+    {
+      "key": "Mumbai-Bangalore/Bangalore-Vijayawada",
+      "label": "Mumbai-Bangalore/Bangalore-Vijayawada",
+      "bookingCount": 1,
+      "totalAmount": 12470,
+      "avgFare": 12470
+    },
+    {
+      "key": "Patna-Bangalore",
+      "label": "Patna-Bangalore",
+      "bookingCount": 1,
+      "totalAmount": 12368,
+      "avgFare": 12368
+    },
+    {
+      "key": "Ranchi-Kolkata",
+      "label": "Ranchi-Kolkata",
+      "bookingCount": 2,
+      "totalAmount": 12363,
+      "avgFare": 6181.5
+    },
+    {
+      "key": "Varanasi-New Delhi",
+      "label": "Varanasi-New Delhi",
+      "bookingCount": 2,
+      "totalAmount": 12340,
+      "avgFare": 6170
+    },
+    {
+      "key": "Chandigarh-New Delhi",
+      "label": "Chandigarh-New Delhi",
+      "bookingCount": 3,
+      "totalAmount": 11903,
+      "avgFare": 3967.6666666666665
+    },
+    {
+      "key": "New Delhi-Ahmedabad",
+      "label": "New Delhi-Ahmedabad",
+      "bookingCount": 2,
+      "totalAmount": 11829,
+      "avgFare": 5914.5
+    },
+    {
+      "key": "Chennai-Vishakhapatanam",
+      "label": "Chennai-Vishakhapatanam",
+      "bookingCount": 2,
+      "totalAmount": 11632,
+      "avgFare": 5816
+    },
+    {
+      "key": "Vijayawada-Bangalore",
+      "label": "Vijayawada-Bangalore",
+      "bookingCount": 2,
+      "totalAmount": 11348,
+      "avgFare": 5674
+    },
+    {
+      "key": "Jodhpur-New Delhi",
+      "label": "Jodhpur-New Delhi",
+      "bookingCount": 2,
+      "totalAmount": 10779,
+      "avgFare": 5389.5
+    },
+    {
+      "key": "Chandigarh-Chennai",
+      "label": "Chandigarh-Chennai",
+      "bookingCount": 1,
+      "totalAmount": 10760,
+      "avgFare": 10760
+    },
+    {
+      "key": "Hubli-Pune",
+      "label": "Hubli-Pune",
+      "bookingCount": 2,
+      "totalAmount": 10731,
+      "avgFare": 5365.5
+    },
+    {
+      "key": "Tuticorin-Bangalore",
+      "label": "Tuticorin-Bangalore",
+      "bookingCount": 1,
+      "totalAmount": 10522,
+      "avgFare": 10522
+    },
+    {
+      "key": "Jharsuguda-Kolkata",
+      "label": "Jharsuguda-Kolkata",
+      "bookingCount": 3,
+      "totalAmount": 10468,
+      "avgFare": 3489.3333333333335
+    },
+    {
+      "key": "Hyderabad-Bangalore",
+      "label": "Hyderabad-Bangalore",
+      "bookingCount": 2,
+      "totalAmount": 10401,
+      "avgFare": 5200.5
+    },
+    {
+      "key": "Pune-Bangalore",
+      "label": "Pune-Bangalore",
+      "bookingCount": 2,
+      "totalAmount": 10393,
+      "avgFare": 5196.5
+    },
+    {
+      "key": "Hyderabad-Kolkata",
+      "label": "Hyderabad-Kolkata",
+      "bookingCount": 1,
+      "totalAmount": 10247,
+      "avgFare": 10247
+    },
+    {
+      "key": "Patna-Ahmedabad",
+      "label": "Patna-Ahmedabad",
+      "bookingCount": 1,
+      "totalAmount": 10152,
+      "avgFare": 10152
+    },
+    {
+      "key": "Chandigarh-Mumbai",
+      "label": "Chandigarh-Mumbai",
+      "bookingCount": 1,
+      "totalAmount": 10017,
+      "avgFare": 10017
+    },
+    {
+      "key": "Mangalore-Mumbai/Mumbai-New Delhi",
+      "label": "Mangalore-Mumbai/Mumbai-New Delhi",
+      "bookingCount": 1,
+      "totalAmount": 9951,
+      "avgFare": 9951
+    },
+    {
+      "key": "Bangalore-Kozhikode",
+      "label": "Bangalore-Kozhikode",
+      "bookingCount": 1,
+      "totalAmount": 9751,
+      "avgFare": 9751
+    },
+    {
+      "key": "New Delhi-Navi Mumbai",
+      "label": "New Delhi-Navi Mumbai",
+      "bookingCount": 1,
+      "totalAmount": 9192,
+      "avgFare": 9192
+    },
+    {
+      "key": "Ghaziabad-Bangalore",
+      "label": "Ghaziabad-Bangalore",
+      "bookingCount": 1,
+      "totalAmount": 9154,
+      "avgFare": 9154
+    },
+    {
+      "key": "Vijayawada-Mumbai/Mumbai-Ahmedabad",
+      "label": "Vijayawada-Mumbai/Mumbai-Ahmedabad",
+      "bookingCount": 1,
+      "totalAmount": 9154,
+      "avgFare": 9154
+    },
+    {
+      "key": "New Delhi-Lucknow",
+      "label": "New Delhi-Lucknow",
+      "bookingCount": 2,
+      "totalAmount": 9151,
+      "avgFare": 4575.5
+    },
+    {
+      "key": "Tuticorin-Chennai/Chennai-Mumbai",
+      "label": "Tuticorin-Chennai/Chennai-Mumbai",
+      "bookingCount": 1,
+      "totalAmount": 9133,
+      "avgFare": 9133
+    },
+    {
+      "key": "New Delhi-Aizawl",
+      "label": "New Delhi-Aizawl",
+      "bookingCount": 1,
+      "totalAmount": 9079,
+      "avgFare": 9079
+    },
+    {
+      "key": "New Delhi-Bhubaneswar",
+      "label": "New Delhi-Bhubaneswar",
+      "bookingCount": 1,
+      "totalAmount": 9062,
+      "avgFare": 9062
+    },
+    {
+      "key": "Bangalore-Mangalore",
+      "label": "Bangalore-Mangalore",
+      "bookingCount": 2,
+      "totalAmount": 9016,
+      "avgFare": 4508
+    },
+    {
+      "key": "Navi Mumbai-New Delhi",
+      "label": "Navi Mumbai-New Delhi",
+      "bookingCount": 1,
+      "totalAmount": 8897,
+      "avgFare": 8897
+    },
+    {
+      "key": "Navi Mumbai-Patna",
+      "label": "Navi Mumbai-Patna",
+      "bookingCount": 1,
+      "totalAmount": 8873,
+      "avgFare": 8873
+    },
+    {
+      "key": "Vijayawada-Hyderabad/Hyderabad-Mumbai",
+      "label": "Vijayawada-Hyderabad/Hyderabad-Mumbai",
+      "bookingCount": 1,
+      "totalAmount": 8705,
+      "avgFare": 8705
+    },
+    {
+      "key": "Mizoram",
+      "label": "Mizoram",
+      "bookingCount": 1,
+      "totalAmount": 8700,
+      "avgFare": 8700
+    },
+    {
+      "key": "Mumbai-Hyderabad/Hyderabad-Vijayawada",
+      "label": "Mumbai-Hyderabad/Hyderabad-Vijayawada",
+      "bookingCount": 1,
+      "totalAmount": 8634,
+      "avgFare": 8634
+    },
+    {
+      "key": "Chennai-Bangalore/Bangalore-Vishakhapatanam",
+      "label": "Chennai-Bangalore/Bangalore-Vishakhapatanam",
+      "bookingCount": 1,
+      "totalAmount": 8589,
+      "avgFare": 8589
+    },
+    {
+      "key": "Tuticorin-Chennai",
+      "label": "Tuticorin-Chennai",
+      "bookingCount": 1,
+      "totalAmount": 8429,
+      "avgFare": 8429
+    },
+    {
+      "key": "New Delhi-Vadodara",
+      "label": "New Delhi-Vadodara",
+      "bookingCount": 1,
+      "totalAmount": 8318,
+      "avgFare": 8318
+    },
+    {
+      "key": "Surat-New Delhi",
+      "label": "Surat-New Delhi",
+      "bookingCount": 1,
+      "totalAmount": 8261,
+      "avgFare": 8261
+    },
+    {
+      "key": "Punjab",
+      "label": "Punjab",
+      "bookingCount": 2,
+      "totalAmount": 8242,
+      "avgFare": 4121
+    },
+    {
+      "key": "Pune-Kolkata",
+      "label": "Pune-Kolkata",
+      "bookingCount": 1,
+      "totalAmount": 8080,
+      "avgFare": 8080
+    },
+    {
+      "key": "Bangalore-Raipur",
+      "label": "Bangalore-Raipur",
+      "bookingCount": 1,
+      "totalAmount": 8054,
+      "avgFare": 8054
+    },
+    {
+      "key": "Raipur-Bangalore",
+      "label": "Raipur-Bangalore",
+      "bookingCount": 1,
+      "totalAmount": 7797,
+      "avgFare": 7797
+    },
+    {
+      "key": "Raipur-Indore",
+      "label": "Raipur-Indore",
+      "bookingCount": 1,
+      "totalAmount": 7782,
+      "avgFare": 7782
+    },
+    {
+      "key": "Mumbai-Mangalore",
+      "label": "Mumbai-Mangalore",
+      "bookingCount": 1,
+      "totalAmount": 7681,
+      "avgFare": 7681
+    },
+    {
+      "key": "Kolkata-Hyderabad",
+      "label": "Kolkata-Hyderabad",
+      "bookingCount": 1,
+      "totalAmount": 7542,
+      "avgFare": 7542
+    },
+    {
+      "key": "Indore-Mumbai",
+      "label": "Indore-Mumbai",
+      "bookingCount": 1,
+      "totalAmount": 7517,
+      "avgFare": 7517
+    },
+    {
+      "key": "Kolkata-Ranchi",
+      "label": "Kolkata-Ranchi",
+      "bookingCount": 2,
+      "totalAmount": 7485,
+      "avgFare": 3742.5
+    },
+    {
+      "key": "Navi Mumbai-Raipur",
+      "label": "Navi Mumbai-Raipur",
+      "bookingCount": 1,
+      "totalAmount": 7433,
+      "avgFare": 7433
+    },
+    {
+      "key": "Patna-New Delhi",
+      "label": "Patna-New Delhi",
+      "bookingCount": 1,
+      "totalAmount": 7145,
+      "avgFare": 7145
+    },
+    {
+      "key": "Gwalior-Mumbai",
+      "label": "Gwalior-Mumbai",
+      "bookingCount": 1,
+      "totalAmount": 7130,
+      "avgFare": 7130
+    },
+    {
+      "key": "New Delhi-Surat",
+      "label": "New Delhi-Surat",
+      "bookingCount": 1,
+      "totalAmount": 7075,
+      "avgFare": 7075
+    },
+    {
+      "key": "Chennai-Mumbai",
+      "label": "Chennai-Mumbai",
+      "bookingCount": 1,
+      "totalAmount": 7060,
+      "avgFare": 7060
+    },
+    {
+      "key": "Hirasar-Mumbai/Mumbai-New Delhi",
+      "label": "Hirasar-Mumbai/Mumbai-New Delhi",
+      "bookingCount": 1,
+      "totalAmount": 7002,
+      "avgFare": 7002
+    },
+    {
+      "key": "New Delhi-Patna",
+      "label": "New Delhi-Patna",
+      "bookingCount": 1,
+      "totalAmount": 6985,
+      "avgFare": 6985
+    },
+    {
+      "key": "Kozhikode-Bangalore",
+      "label": "Kozhikode-Bangalore",
+      "bookingCount": 1,
+      "totalAmount": 6979,
+      "avgFare": 6979
+    },
+    {
+      "key": "Kerala",
+      "label": "Kerala",
+      "bookingCount": 1,
+      "totalAmount": 6937,
+      "avgFare": 6937
+    },
+    {
+      "key": "Bangalore-Darbhanga",
+      "label": "Bangalore-Darbhanga",
+      "bookingCount": 1,
+      "totalAmount": 6921,
+      "avgFare": 6921
+    },
+    {
+      "key": "Hubli-Bangalore",
+      "label": "Hubli-Bangalore",
+      "bookingCount": 1,
+      "totalAmount": 6892,
+      "avgFare": 6892
+    },
+    {
+      "key": "Himachal Pradesh",
+      "label": "Himachal Pradesh",
+      "bookingCount": 2,
+      "totalAmount": 6615,
+      "avgFare": 3307.5
+    },
+    {
+      "key": "Jaipur-Mumbai",
+      "label": "Jaipur-Mumbai",
+      "bookingCount": 1,
+      "totalAmount": 6567,
+      "avgFare": 6567
+    },
+    {
+      "key": "Raipur-Mumbai/Mumbai-Hirasar",
+      "label": "Raipur-Mumbai/Mumbai-Hirasar",
+      "bookingCount": 1,
+      "totalAmount": 6462,
+      "avgFare": 6462
+    },
+    {
+      "key": "Darbhanga-Kolkata",
+      "label": "Darbhanga-Kolkata",
+      "bookingCount": 1,
+      "totalAmount": 6410,
+      "avgFare": 6410
+    },
+    {
+      "key": "Mumbai-Indore",
+      "label": "Mumbai-Indore",
+      "bookingCount": 1,
+      "totalAmount": 6265,
+      "avgFare": 6265
+    },
+    {
+      "key": "Bikaner-New Delhi",
+      "label": "Bikaner-New Delhi",
+      "bookingCount": 1,
+      "totalAmount": 6203,
+      "avgFare": 6203
+    },
+    {
+      "key": "North Goa-New Delhi",
+      "label": "North Goa-New Delhi",
+      "bookingCount": 1,
+      "totalAmount": 6039,
+      "avgFare": 6039
+    },
+    {
+      "key": "New Delhi-Jodhpur",
+      "label": "New Delhi-Jodhpur",
+      "bookingCount": 2,
+      "totalAmount": 5400,
+      "avgFare": 2700
+    },
+    {
+      "key": "Bangalore-Vijayawada",
+      "label": "Bangalore-Vijayawada",
+      "bookingCount": 1,
+      "totalAmount": 5200,
+      "avgFare": 5200
+    },
+    {
+      "key": "Chennai-Bangalore",
+      "label": "Chennai-Bangalore",
+      "bookingCount": 1,
+      "totalAmount": 5105,
+      "avgFare": 5105
+    },
+    {
+      "key": "Bangalore-Nagpur",
+      "label": "Bangalore-Nagpur",
+      "bookingCount": 1,
+      "totalAmount": 4945,
+      "avgFare": 4945
+    },
+    {
+      "key": "Bangalore-Hyderabad",
+      "label": "Bangalore-Hyderabad",
+      "bookingCount": 1,
+      "totalAmount": 4874,
+      "avgFare": 4874
+    },
+    {
+      "key": "Nagpur-Bangalore",
+      "label": "Nagpur-Bangalore",
+      "bookingCount": 1,
+      "totalAmount": 4834,
+      "avgFare": 4834
+    },
+    {
+      "key": "Goa",
+      "label": "Goa",
+      "bookingCount": 1,
+      "totalAmount": 4160,
+      "avgFare": 4160
+    },
+    {
+      "key": "Hyderabad(Telangana) - Visakhapatnam(Andhra Pradesh)",
+      "label": "Hyderabad(Telangana) - Visakhapatnam(Andhra Pradesh)",
+      "bookingCount": 2,
+      "totalAmount": 4071,
+      "avgFare": 2035.5
+    },
+    {
+      "key": "Mangalore-Bangalore",
+      "label": "Mangalore-Bangalore",
+      "bookingCount": 1,
+      "totalAmount": 3890,
+      "avgFare": 3890
+    },
+    {
+      "key": "New Delhi-Amritsar",
+      "label": "New Delhi-Amritsar",
+      "bookingCount": 1,
+      "totalAmount": 3769,
+      "avgFare": 3769
+    },
+    {
+      "key": "MUMBAI CENTRAL- BCT-RAJKOT JN- RJT",
+      "label": "MUMBAI CENTRAL- BCT-RAJKOT JN- RJT",
+      "bookingCount": 2,
+      "totalAmount": 3768,
+      "avgFare": 1884
+    },
+    {
+      "key": "VARANASI JN- BSB-NEW DELHI- NDLS",
+      "label": "VARANASI JN- BSB-NEW DELHI- NDLS",
+      "bookingCount": 2,
+      "totalAmount": 3762,
+      "avgFare": 1881
+    },
+    {
+      "key": "Hyderabad-Vijayawada",
+      "label": "Hyderabad-Vijayawada",
+      "bookingCount": 1,
+      "totalAmount": 3432,
+      "avgFare": 3432
+    },
+    {
+      "key": "MUMBAI CENTRAL- BCT-AHMEDABAD JN- ADI",
+      "label": "MUMBAI CENTRAL- BCT-AHMEDABAD JN- ADI",
+      "bookingCount": 2,
+      "totalAmount": 3129,
+      "avgFare": 1564.5
+    },
+    {
+      "key": "VISHAKAPATNAM- VSKP-WARANGAL- WL",
+      "label": "VISHAKAPATNAM- VSKP-WARANGAL- WL",
+      "bookingCount": 3,
+      "totalAmount": 2890,
+      "avgFare": 963.3333333333334
+    },
+    {
+      "key": "AHMEDABAD JN- ADI-BORIVALI- BVI",
+      "label": "AHMEDABAD JN- ADI-BORIVALI- BVI",
+      "bookingCount": 2,
+      "totalAmount": 2706,
+      "avgFare": 1353
+    },
+    {
+      "key": "Visakhapatnam(Andhra Pradesh) - Secunderabad(Telangana)",
+      "label": "Visakhapatnam(Andhra Pradesh) - Secunderabad(Telangana)",
+      "bookingCount": 1,
+      "totalAmount": 2625,
+      "avgFare": 2625
+    },
+    {
+      "key": "BILASPUR JN- BSP-BHOPAL  JN- BPL",
+      "label": "BILASPUR JN- BSP-BHOPAL  JN- BPL",
+      "bookingCount": 1,
+      "totalAmount": 2450,
+      "avgFare": 2450
+    },
+    {
+      "key": "Jammu and Kashmir",
+      "label": "Jammu and Kashmir",
+      "bookingCount": 1,
+      "totalAmount": 2448,
+      "avgFare": 2448
+    },
+    {
+      "key": "V LAKSHMIBAI - VGLJ-H NIZAMUDDIN- NZM",
+      "label": "V LAKSHMIBAI - VGLJ-H NIZAMUDDIN- NZM",
+      "bookingCount": 2,
+      "totalAmount": 2355,
+      "avgFare": 1177.5
+    },
+    {
+      "key": "VISHAKAPATNAM- VSKP-SECUNDERABAD JN- SC",
+      "label": "VISHAKAPATNAM- VSKP-SECUNDERABAD JN- SC",
+      "bookingCount": 2,
+      "totalAmount": 2338,
+      "avgFare": 1169
+    },
+    {
+      "key": "AHMEDABAD JN- ADI-SURAT- ST",
+      "label": "AHMEDABAD JN- ADI-SURAT- ST",
+      "bookingCount": 2,
+      "totalAmount": 2328,
+      "avgFare": 1164
+    },
+    {
+      "key": "INDORE JN BG- INDB-MUMBAI CENTRAL- BCT",
+      "label": "INDORE JN BG- INDB-MUMBAI CENTRAL- BCT",
+      "bookingCount": 1,
+      "totalAmount": 2327,
+      "avgFare": 2327
+    },
+    {
+      "key": "RAJKOT JN- RJT-AHMEDABAD JN- ADI",
+      "label": "RAJKOT JN- RJT-AHMEDABAD JN- ADI",
+      "bookingCount": 2,
+      "totalAmount": 2056,
+      "avgFare": 1028
+    },
+    {
+      "key": "DEHRADUN- DDN-NEW DELHI- NDLS",
+      "label": "DEHRADUN- DDN-NEW DELHI- NDLS",
+      "bookingCount": 2,
+      "totalAmount": 1933,
+      "avgFare": 966.5
+    },
+    {
+      "key": "SURAT- ST-MUMBAI CENTRAL- BCT",
+      "label": "SURAT- ST-MUMBAI CENTRAL- BCT",
+      "bookingCount": 2,
+      "totalAmount": 1894,
+      "avgFare": 947
+    },
+    {
+      "key": "NEW DELHI- NDLS-BHOPAL JN- BPL",
+      "label": "NEW DELHI- NDLS-BHOPAL JN- BPL",
+      "bookingCount": 1,
+      "totalAmount": 1804,
+      "avgFare": 1804
+    },
+    {
+      "key": "SAMALKOT JN- SLO-VISHAKAPATNAM- VSKP",
+      "label": "SAMALKOT JN- SLO-VISHAKAPATNAM- VSKP",
+      "bookingCount": 2,
+      "totalAmount": 1779,
+      "avgFare": 889.5
+    },
+    {
+      "key": "BHOPAL JN- BPL-NEW DELHI- NDLS",
+      "label": "BHOPAL JN- BPL-NEW DELHI- NDLS",
+      "bookingCount": 1,
+      "totalAmount": 1768,
+      "avgFare": 1768
+    },
+    {
+      "key": "NEW DELHI- NDLS-DEHRADUN- DDN",
+      "label": "NEW DELHI- NDLS-DEHRADUN- DDN",
+      "bookingCount": 2,
+      "totalAmount": 1733,
+      "avgFare": 866.5
+    },
+    {
+      "key": "KHAMMAM- KMT-VISHAKAPATNAM- VSKP",
+      "label": "KHAMMAM- KMT-VISHAKAPATNAM- VSKP",
+      "bookingCount": 2,
+      "totalAmount": 1678,
+      "avgFare": 839
+    },
+    {
+      "key": "BORIVALI- BVI-AHMEDABAD JN- ADI",
+      "label": "BORIVALI- BVI-AHMEDABAD JN- ADI",
+      "bookingCount": 1,
+      "totalAmount": 1622,
+      "avgFare": 1622
+    },
+    {
+      "key": "Ahmedabad(Gujarat) - Bhopal(Madhya Pradesh)",
+      "label": "Ahmedabad(Gujarat) - Bhopal(Madhya Pradesh)",
+      "bookingCount": 3,
+      "totalAmount": 1498,
+      "avgFare": 499.3333333333333
+    },
+    {
+      "key": "RANCHI- RNC-PURI- PURI",
+      "label": "RANCHI- RNC-PURI- PURI",
+      "bookingCount": 1,
+      "totalAmount": 1461,
+      "avgFare": 1461
+    },
+    {
+      "key": "JAIPUR- JP-PALANPUR JN- PNU",
+      "label": "JAIPUR- JP-PALANPUR JN- PNU",
+      "bookingCount": 1,
+      "totalAmount": 1435,
+      "avgFare": 1435
+    },
+    {
+      "key": "RANCHI- RNC-BHUBANESWAR- BBS",
+      "label": "RANCHI- RNC-BHUBANESWAR- BBS",
+      "bookingCount": 1,
+      "totalAmount": 1386,
+      "avgFare": 1386
+    },
+    {
+      "key": "ALWAR- AWR-UDAIPUR CITY- UDZ",
+      "label": "ALWAR- AWR-UDAIPUR CITY- UDZ",
+      "bookingCount": 1,
+      "totalAmount": 1379,
+      "avgFare": 1379
+    },
+    {
+      "key": "Palanpur(Gujarat) - Borivali East(Maharashtra)",
+      "label": "Palanpur(Gujarat) - Borivali East(Maharashtra)",
+      "bookingCount": 1,
+      "totalAmount": 1364,
+      "avgFare": 1364
+    },
+    {
+      "key": "VISHAKAPATNAM- VSKP-TATANAGAR JN- TATA",
+      "label": "VISHAKAPATNAM- VSKP-TATANAGAR JN- TATA",
+      "bookingCount": 1,
+      "totalAmount": 1345,
+      "avgFare": 1345
+    },
+    {
+      "key": "TATANAGAR JN- TATA-VISHAKAPATNAM- VSKP",
+      "label": "TATANAGAR JN- TATA-VISHAKAPATNAM- VSKP",
+      "bookingCount": 1,
+      "totalAmount": 1280,
+      "avgFare": 1280
+    },
+    {
+      "key": "Bhopal(MadhyaPradesh)-Ahmedabad(Gujarat)",
+      "label": "Bhopal(MadhyaPradesh)-Ahmedabad(Gujarat)",
+      "bookingCount": 1,
+      "totalAmount": 1259,
+      "avgFare": 1259
+    },
+    {
+      "key": "DELHI- DLI-ALWAR- AWR",
+      "label": "DELHI- DLI-ALWAR- AWR",
+      "bookingCount": 1,
+      "totalAmount": 1254,
+      "avgFare": 1254
+    },
+    {
+      "key": "VISHAKAPATNAM- VSKP-SAMALKOT JN- SLO",
+      "label": "VISHAKAPATNAM- VSKP-SAMALKOT JN- SLO",
+      "bookingCount": 2,
+      "totalAmount": 1224,
+      "avgFare": 612
+    },
+    {
+      "key": "SECUNDERABAD JN- SC-KHAMMAM- KMT",
+      "label": "SECUNDERABAD JN- SC-KHAMMAM- KMT",
+      "bookingCount": 2,
+      "totalAmount": 1216,
+      "avgFare": 608
+    },
+    {
+      "key": "JAIPUR- JP-KOTA JN- KOTA",
+      "label": "JAIPUR- JP-KOTA JN- KOTA",
+      "bookingCount": 1,
+      "totalAmount": 1209,
+      "avgFare": 1209
+    },
+    {
+      "key": "BHIMAVARAM TOWN- BVRT-VISHAKAPATNAM- VSKP",
+      "label": "BHIMAVARAM TOWN- BVRT-VISHAKAPATNAM- VSKP",
+      "bookingCount": 1,
+      "totalAmount": 1179,
+      "avgFare": 1179
+    },
+    {
+      "key": "Ahmedabad(Gujarat)-Bikaner(Rajasthan)",
+      "label": "Ahmedabad(Gujarat)-Bikaner(Rajasthan)",
+      "bookingCount": 1,
+      "totalAmount": 1160,
+      "avgFare": 1160
+    },
+    {
+      "key": "RANCHI- RNC-GAYA JN- GAYA",
+      "label": "RANCHI- RNC-GAYA JN- GAYA",
+      "bookingCount": 1,
+      "totalAmount": 1139,
+      "avgFare": 1139
+    },
+    {
+      "key": "AHMEDABAD JN- ADI-BHOPAL JN- BPL",
+      "label": "AHMEDABAD JN- ADI-BHOPAL JN- BPL",
+      "bookingCount": 1,
+      "totalAmount": 1103,
+      "avgFare": 1103
+    },
+    {
+      "key": "Bhopal(Madhya Pradesh) - Ahmedabad(Gujarat)",
+      "label": "Bhopal(Madhya Pradesh) - Ahmedabad(Gujarat)",
+      "bookingCount": 1,
+      "totalAmount": 1080,
+      "avgFare": 1080
+    },
+    {
+      "key": "RAJAMUNDRY- RJY-BHIMAVARAM TOWN- BVRT",
+      "label": "RAJAMUNDRY- RJY-BHIMAVARAM TOWN- BVRT",
+      "bookingCount": 1,
+      "totalAmount": 1072,
+      "avgFare": 1072
+    },
+    {
+      "key": "AHMEDABAD JN- ADI-JAIPUR- JP",
+      "label": "AHMEDABAD JN- ADI-JAIPUR- JP",
+      "bookingCount": 1,
+      "totalAmount": 1068,
+      "avgFare": 1068
+    },
+    {
+      "key": "BHOPAL JN- BPL-AHMEDABAD JN- ADI",
+      "label": "BHOPAL JN- BPL-AHMEDABAD JN- ADI",
+      "bookingCount": 1,
+      "totalAmount": 1068,
+      "avgFare": 1068
+    },
+    {
+      "key": "BELGAUM- BGM-BANGALORE CY JN- SBC",
+      "label": "BELGAUM- BGM-BANGALORE CY JN- SBC",
+      "bookingCount": 1,
+      "totalAmount": 1058,
+      "avgFare": 1058
+    },
+    {
+      "key": "VISHAKAPATNAM- VSKP-BHIMAVARAM TOWN- BVRT",
+      "label": "VISHAKAPATNAM- VSKP-BHIMAVARAM TOWN- BVRT",
+      "bookingCount": 1,
+      "totalAmount": 1014,
+      "avgFare": 1014
+    },
+    {
+      "key": "HOWRAH JN- HWH-SAMBALPUR- SBP",
+      "label": "HOWRAH JN- HWH-SAMBALPUR- SBP",
+      "bookingCount": 1,
+      "totalAmount": 1002,
+      "avgFare": 1002
+    },
+    {
+      "key": "BANGALORE CY JN- SBC-DAVANGERE- DVG",
+      "label": "BANGALORE CY JN- SBC-DAVANGERE- DVG",
+      "bookingCount": 1,
+      "totalAmount": 977,
+      "avgFare": 977
+    },
+    {
+      "key": "DELHI- DLI-CHANDIGARH- CDG",
+      "label": "DELHI- DLI-CHANDIGARH- CDG",
+      "bookingCount": 1,
+      "totalAmount": 937,
+      "avgFare": 937
+    },
+    {
+      "key": "CHANDIGARH- CDG-GURGAON- GGN",
+      "label": "CHANDIGARH- CDG-GURGAON- GGN",
+      "bookingCount": 1,
+      "totalAmount": 912,
+      "avgFare": 912
+    },
+    {
+      "key": "DAVANGERE- DVG-HUBBALLI JN- UBL",
+      "label": "DAVANGERE- DVG-HUBBALLI JN- UBL",
+      "bookingCount": 1,
+      "totalAmount": 882,
+      "avgFare": 882
+    },
+    {
+      "key": "BHOPAL JN- BPL-GWALIOR- GWL",
+      "label": "BHOPAL JN- BPL-GWALIOR- GWL",
+      "bookingCount": 1,
+      "totalAmount": 801,
+      "avgFare": 801
+    },
+    {
+      "key": "CUTTACK- CTC-HOWRAH JN- HWH",
+      "label": "CUTTACK- CTC-HOWRAH JN- HWH",
+      "bookingCount": 1,
+      "totalAmount": 781,
+      "avgFare": 781
+    },
+    {
+      "key": "VADODARA JN- BRC-AHMEDABAD JN- ADI",
+      "label": "VADODARA JN- BRC-AHMEDABAD JN- ADI",
+      "bookingCount": 1,
+      "totalAmount": 735,
+      "avgFare": 735
+    },
+    {
+      "key": "ALWAR- AWR-JAIPUR- JP",
+      "label": "ALWAR- AWR-JAIPUR- JP",
+      "bookingCount": 1,
+      "totalAmount": 645,
+      "avgFare": 645
+    },
+    {
+      "key": "INDORE JN BG- INDB-BHOPAL JN- BPL",
+      "label": "INDORE JN BG- INDB-BHOPAL JN- BPL",
+      "bookingCount": 1,
+      "totalAmount": 645,
+      "avgFare": 645
+    },
+    {
+      "key": "HUBBALLI JN- UBL-BELGAUM- BGM",
+      "label": "HUBBALLI JN- UBL-BELGAUM- BGM",
+      "bookingCount": 1,
+      "totalAmount": 599,
+      "avgFare": 599
+    },
+    {
+      "key": "AHMEDABAD JN- ADI-VADODARA JN- BRC",
+      "label": "AHMEDABAD JN- ADI-VADODARA JN- BRC",
+      "bookingCount": 1,
+      "totalAmount": 575,
+      "avgFare": 575
+    },
+    {
+      "key": "DADAR- DR-PUNE JN- PUNE",
+      "label": "DADAR- DR-PUNE JN- PUNE",
+      "bookingCount": 1,
+      "totalAmount": 270,
+      "avgFare": 270
+    },
+    {
+      "key": "THANE- TNA-PUNE JN- PUNE",
+      "label": "THANE- TNA-PUNE JN- PUNE",
+      "bookingCount": 1,
+      "totalAmount": 125,
+      "avgFare": 125
+    },
+    {
+      "key": "Mumbai-Chennai",
+      "label": "Mumbai-Chennai",
+      "bookingCount": 1,
+      "totalAmount": 103,
+      "avgFare": 103
+    }
+  ],
+  "byExpenseType": [
+    {
+      "key": "Air",
+      "label": "Air",
+      "bookingCount": 695,
+      "totalAmount": 5473999,
+      "avgFare": 7876.257553956834
+    },
+    {
+      "key": "Hotel",
+      "label": "Hotel",
+      "bookingCount": 225,
+      "totalAmount": 1380355,
+      "avgFare": 6134.9111111111115
+    },
+    {
+      "key": "Rail",
+      "label": "Rail",
+      "bookingCount": 68,
+      "totalAmount": 76096,
+      "avgFare": 1119.0588235294117
+    },
+    {
+      "key": "Bus",
+      "label": "Bus",
+      "bookingCount": 10,
+      "totalAmount": 13057,
+      "avgFare": 1305.7
+    }
+  ],
+  "byTravelMode": [
+    {
+      "key": "Air",
+      "label": "Air",
+      "bookingCount": 695,
+      "totalAmount": 5473999,
+      "avgFare": 7876.257553956834
+    },
+    {
+      "key": "Hotel",
+      "label": "Hotel",
+      "bookingCount": 225,
+      "totalAmount": 1380355,
+      "avgFare": 6134.9111111111115
+    },
+    {
+      "key": "Rail",
+      "label": "Rail",
+      "bookingCount": 68,
+      "totalAmount": 76096,
+      "avgFare": 1119.0588235294117
+    },
+    {
+      "key": "Bus",
+      "label": "Bus",
+      "bookingCount": 10,
+      "totalAmount": 13057,
+      "avgFare": 1305.7
+    }
+  ]
+}

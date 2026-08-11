@@ -1,0 +1,319 @@
+{
+  "generatedAt": "2026-08-11T12:54:33.524Z",
+  "byDepartment": [
+    {
+      "department": "Operations",
+      "claimedTotal": 1310179.029999999,
+      "approvedTotal": 1309182.029999999,
+      "claimCount": 822
+    },
+    {
+      "department": "University BD",
+      "claimedTotal": 727428.9899999998,
+      "approvedTotal": 719340.07,
+      "claimCount": 1048
+    },
+    {
+      "department": "University Sales",
+      "claimedTotal": 604998.3500000001,
+      "approvedTotal": 589496.3500000001,
+      "claimCount": 517
+    },
+    {
+      "department": "Technology",
+      "claimedTotal": 551672.61,
+      "approvedTotal": 551672.61,
+      "claimCount": 46
+    },
+    {
+      "department": "Premier Institutes",
+      "claimedTotal": 319540.56000000006,
+      "approvedTotal": 315241.1,
+      "claimCount": 127
+    },
+    {
+      "department": "DSO",
+      "claimedTotal": 322305.17,
+      "approvedTotal": 311996.17,
+      "claimCount": 345
+    },
+    {
+      "department": "Enterprise",
+      "claimedTotal": 278235.14,
+      "approvedTotal": 278235.14,
+      "claimCount": 259
+    },
+    {
+      "department": "Premier BD",
+      "claimedTotal": 219879,
+      "approvedTotal": 219879,
+      "claimCount": 86
+    },
+    {
+      "department": "Leadership",
+      "claimedTotal": 199745,
+      "approvedTotal": 199745,
+      "claimCount": 79
+    },
+    {
+      "department": "University B2C",
+      "claimedTotal": 203886.57,
+      "approvedTotal": 192602.57,
+      "claimCount": 174
+    },
+    {
+      "department": "Edtech Corporate",
+      "claimedTotal": 171819,
+      "approvedTotal": 171819,
+      "claimCount": 8
+    },
+    {
+      "department": "TLG",
+      "claimedTotal": 154106.34,
+      "approvedTotal": 154006.34,
+      "claimCount": 332
+    },
+    {
+      "department": "Impact",
+      "claimedTotal": 96290.28,
+      "approvedTotal": 96290.28,
+      "claimCount": 20
+    },
+    {
+      "department": "Administration",
+      "claimedTotal": 92774,
+      "approvedTotal": 92774,
+      "claimCount": 10
+    },
+    {
+      "department": "Human Resources",
+      "claimedTotal": 65419.64,
+      "approvedTotal": 65419.64,
+      "claimCount": 58
+    },
+    {
+      "department": "Finance",
+      "claimedTotal": 58277.009999999995,
+      "approvedTotal": 58277.009999999995,
+      "claimCount": 17
+    },
+    {
+      "department": "Marketing",
+      "claimedTotal": 50896.94,
+      "approvedTotal": 50896.94,
+      "claimCount": 19
+    },
+    {
+      "department": "DA Operations",
+      "claimedTotal": 15297.86,
+      "approvedTotal": 15125,
+      "claimCount": 20
+    },
+    {
+      "department": "Premier B2C",
+      "claimedTotal": 13238.33,
+      "approvedTotal": 13238.33,
+      "claimCount": 10
+    },
+    {
+      "department": "Impact Projects",
+      "claimedTotal": 6340,
+      "approvedTotal": 6340,
+      "claimCount": 2
+    }
+  ],
+  "byBU": [
+    {
+      "bu": "USE",
+      "totalAmount": 1320371,
+      "bookingCount": 237,
+      "avgAmount": 5571.185654008439
+    },
+    {
+      "bu": "SSS",
+      "totalAmount": 1057742,
+      "bookingCount": 147,
+      "avgAmount": 7195.523809523809
+    },
+    {
+      "bu": "PBD",
+      "totalAmount": 1033356,
+      "bookingCount": 137,
+      "avgAmount": 7542.744525547445
+    },
+    {
+      "bu": "LED",
+      "totalAmount": 830291,
+      "bookingCount": 111,
+      "avgAmount": 7480.0990990990995
+    },
+    {
+      "bu": "ENS",
+      "totalAmount": 328742,
+      "bookingCount": 34,
+      "avgAmount": 9668.882352941177
+    },
+    {
+      "bu": "ELO",
+      "totalAmount": 293166,
+      "bookingCount": 38,
+      "avgAmount": 7714.894736842105
+    },
+    {
+      "bu": "CSS",
+      "totalAmount": 238024,
+      "bookingCount": 30,
+      "avgAmount": 7934.133333333333
+    },
+    {
+      "bu": "CSO",
+      "totalAmount": 231770,
+      "bookingCount": 35,
+      "avgAmount": 6622
+    },
+    {
+      "bu": "SSO",
+      "totalAmount": 227550,
+      "bookingCount": 29,
+      "avgAmount": 7846.551724137931
+    },
+    {
+      "bu": "CEP",
+      "totalAmount": 150675,
+      "bookingCount": 18,
+      "avgAmount": 8370.833333333334
+    },
+    {
+      "bu": "USP",
+      "totalAmount": 147546,
+      "bookingCount": 39,
+      "avgAmount": 3783.230769230769
+    },
+    {
+      "bu": "PBP",
+      "totalAmount": 134989,
+      "bookingCount": 22,
+      "avgAmount": 6135.863636363636
+    },
+    {
+      "bu": "MKT",
+      "totalAmount": 120517,
+      "bookingCount": 15,
+      "avgAmount": 8034.466666666666
+    },
+    {
+      "bu": "HRD",
+      "totalAmount": 112637,
+      "bookingCount": 13,
+      "avgAmount": 8664.384615384615
+    },
+    {
+      "bu": "CPS",
+      "totalAmount": 102265,
+      "bookingCount": 13,
+      "avgAmount": 7866.538461538462
+    },
+    {
+      "bu": "EPO",
+      "totalAmount": 78986,
+      "bookingCount": 9,
+      "avgAmount": 8776.222222222223
+    },
+    {
+      "bu": "ASO",
+      "totalAmount": 76053,
+      "bookingCount": 10,
+      "avgAmount": 7605.3
+    },
+    {
+      "bu": "PLC",
+      "totalAmount": 67689,
+      "bookingCount": 8,
+      "avgAmount": 8461.125
+    },
+    {
+      "bu": "USU",
+      "totalAmount": 52399,
+      "bookingCount": 7,
+      "avgAmount": 7485.571428571428
+    },
+    {
+      "bu": "PBS",
+      "totalAmount": 44087,
+      "bookingCount": 4,
+      "avgAmount": 11021.75
+    },
+    {
+      "bu": "DAS",
+      "totalAmount": 43177,
+      "bookingCount": 6,
+      "avgAmount": 7196.166666666667
+    },
+    {
+      "bu": "Unassigned",
+      "totalAmount": 43069,
+      "bookingCount": 8,
+      "avgAmount": 5383.625
+    },
+    {
+      "bu": "18",
+      "totalAmount": 34018,
+      "bookingCount": 4,
+      "avgAmount": 8504.5
+    },
+    {
+      "bu": "PMO",
+      "totalAmount": 27355,
+      "bookingCount": 3,
+      "avgAmount": 9118.333333333334
+    },
+    {
+      "bu": "HBC",
+      "totalAmount": 26326,
+      "bookingCount": 5,
+      "avgAmount": 5265.2
+    },
+    {
+      "bu": "EPS",
+      "totalAmount": 25346,
+      "bookingCount": 2,
+      "avgAmount": 12673
+    },
+    {
+      "bu": "11",
+      "totalAmount": 25017,
+      "bookingCount": 3,
+      "avgAmount": 8339
+    },
+    {
+      "bu": "FIN",
+      "totalAmount": 23364,
+      "bookingCount": 3,
+      "avgAmount": 7788
+    },
+    {
+      "bu": "DAO",
+      "totalAmount": 21859,
+      "bookingCount": 3,
+      "avgAmount": 7286.333333333333
+    },
+    {
+      "bu": "EIO",
+      "totalAmount": 20589,
+      "bookingCount": 2,
+      "avgAmount": 10294.5
+    },
+    {
+      "bu": "ADM",
+      "totalAmount": 2559,
+      "bookingCount": 2,
+      "avgAmount": 1279.5
+    },
+    {
+      "bu": "0",
+      "totalAmount": 1973,
+      "bookingCount": 1,
+      "avgAmount": 1973
+    }
+  ]
+}

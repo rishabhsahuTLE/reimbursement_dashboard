@@ -1,0 +1,5851 @@
+{
+  "generatedAt": "2026-08-11T12:54:33.545Z",
+  "top10": [
+    {
+      "empCode": "SG0040",
+      "name": "Maniraj Nadar",
+      "department": "Technology",
+      "designation": "SeniorManager-ITCloudInfra",
+      "claimCount": 5,
+      "totalClaimed": 285983,
+      "totalApproved": 285983,
+      "byClaimType": [
+        {
+          "claimType": "Repair and Maintenance",
+          "count": 5,
+          "totalApproved": 285983
+        }
+      ],
+      "claims": [
+        {
+          "claimId": "192666",
+          "claimDate": "2026-06-12",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 105679,
+          "actionAmount": 105679,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192602",
+          "claimDate": "2026-06-11",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 36993,
+          "actionAmount": 36993,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190226",
+          "claimDate": "2026-05-13",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 89397,
+          "actionAmount": 89397,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190227",
+          "claimDate": "2026-05-13",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 40748,
+          "actionAmount": 40748,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "185773",
+          "claimDate": "2026-03-13",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 13166,
+          "actionAmount": 13166,
+          "claimStatus": "Sent for Payment Processing"
+        }
+      ]
+    },
+    {
+      "empCode": "T15280",
+      "name": "Pooja Bhushan",
+      "department": "Operations",
+      "designation": "Head - Content and Trainer Portal",
+      "claimCount": 1,
+      "totalClaimed": 245408,
+      "totalApproved": 245408,
+      "byClaimType": [
+        {
+          "claimType": "Repair and Maintenance",
+          "count": 1,
+          "totalApproved": 245408
+        }
+      ],
+      "claims": [
+        {
+          "claimId": "189048",
+          "claimDate": "2026-03-10",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 245408,
+          "actionAmount": 245408,
+          "claimStatus": "Sent for Payment Processing"
+        }
+      ]
+    },
+    {
+      "empCode": "T13872",
+      "name": "Shashwat Sagar Dubey",
+      "department": "Premier BD",
+      "designation": "Senior Manager",
+      "claimCount": 74,
+      "totalClaimed": 240245,
+      "totalApproved": 240245,
+      "byClaimType": [
+        {
+          "claimType": "Conveyance",
+          "count": 55,
+          "totalApproved": 157240
+        },
+        {
+          "claimType": "Domestic Travel",
+          "count": 19,
+          "totalApproved": 83005
+        }
+      ],
+      "claims": [
+        {
+          "claimId": "194207",
+          "claimDate": "2026-03-19",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 5400,
+          "actionAmount": 5400,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "194207",
+          "claimDate": "2026-03-16",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 5400,
+          "actionAmount": 5400,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "194186",
+          "claimDate": "2026-03-03",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 5500,
+          "actionAmount": 5500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "194186",
+          "claimDate": "2026-03-02",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 5400,
+          "actionAmount": 5400,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191559",
+          "claimDate": "2026-02-18",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 3500,
+          "actionAmount": 3500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191559",
+          "claimDate": "2026-02-18",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191559",
+          "claimDate": "2026-02-17",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191559",
+          "claimDate": "2026-02-17",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 3560,
+          "actionAmount": 3560,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191553",
+          "claimDate": "2026-02-13",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 5400,
+          "actionAmount": 5400,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191551",
+          "claimDate": "2026-02-13",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 3500,
+          "actionAmount": 3500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191551",
+          "claimDate": "2026-02-13",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191551",
+          "claimDate": "2026-02-12",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191551",
+          "claimDate": "2026-02-12",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 3400,
+          "actionAmount": 3400,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191548",
+          "claimDate": "2026-02-11",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 3200,
+          "actionAmount": 3200,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191548",
+          "claimDate": "2026-02-11",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 1450,
+          "actionAmount": 1450,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191548",
+          "claimDate": "2026-02-10",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191548",
+          "claimDate": "2026-02-10",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 3200,
+          "actionAmount": 3200,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191553",
+          "claimDate": "2026-02-09",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 5200,
+          "actionAmount": 5200,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191526",
+          "claimDate": "2026-02-07",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 5500,
+          "actionAmount": 5500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191539",
+          "claimDate": "2026-02-06",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 6400,
+          "actionAmount": 6400,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191542",
+          "claimDate": "2026-02-05",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 3000,
+          "actionAmount": 3000,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191531",
+          "claimDate": "2026-02-04",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 6900,
+          "actionAmount": 6900,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191529",
+          "claimDate": "2026-02-03",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 3530,
+          "actionAmount": 3530,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191526",
+          "claimDate": "2026-02-02",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 5200,
+          "actionAmount": 5200,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189399",
+          "claimDate": "2026-01-29",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 5400,
+          "actionAmount": 5400,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189399",
+          "claimDate": "2026-01-29",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 2600,
+          "actionAmount": 2600,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189400",
+          "claimDate": "2026-01-28",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 1250,
+          "actionAmount": 1250,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189398",
+          "claimDate": "2026-01-28",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 2800,
+          "actionAmount": 2800,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189398",
+          "claimDate": "2026-01-27",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 2600,
+          "actionAmount": 2600,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189397",
+          "claimDate": "2026-01-27",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 5400,
+          "actionAmount": 5400,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189397",
+          "claimDate": "2026-01-23",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 4800,
+          "actionAmount": 4800,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189398",
+          "claimDate": "2026-01-22",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 1400,
+          "actionAmount": 1400,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189398",
+          "claimDate": "2026-01-22",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 3200,
+          "actionAmount": 3200,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189396",
+          "claimDate": "2026-01-21",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 2600,
+          "actionAmount": 2600,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189396",
+          "claimDate": "2026-01-20",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 2800,
+          "actionAmount": 2800,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189396",
+          "claimDate": "2026-01-15",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 2800,
+          "actionAmount": 2800,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189396",
+          "claimDate": "2026-01-15",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 1600,
+          "actionAmount": 1600,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189394",
+          "claimDate": "2026-01-14",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 1600,
+          "actionAmount": 1600,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189394",
+          "claimDate": "2026-01-14",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 3400,
+          "actionAmount": 3400,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189394",
+          "claimDate": "2026-01-13",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 4800,
+          "actionAmount": 4800,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189392",
+          "claimDate": "2026-01-12",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 2800,
+          "actionAmount": 2800,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189392",
+          "claimDate": "2026-01-09",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 2400,
+          "actionAmount": 2400,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189392",
+          "claimDate": "2026-01-08",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 2500,
+          "actionAmount": 2500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189392",
+          "claimDate": "2026-01-07",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189391",
+          "claimDate": "2026-01-07",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 3600,
+          "actionAmount": 3600,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189391",
+          "claimDate": "2026-01-06",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 1600,
+          "actionAmount": 1600,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189391",
+          "claimDate": "2026-01-06",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 3400,
+          "actionAmount": 3400,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189389",
+          "claimDate": "2026-01-05",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 3500,
+          "actionAmount": 3500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189389",
+          "claimDate": "2026-01-05",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189389",
+          "claimDate": "2026-01-02",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 3200,
+          "actionAmount": 3200,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189389",
+          "claimDate": "2026-01-02",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 1600,
+          "actionAmount": 1600,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187498",
+          "claimDate": "2025-12-24",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 3200,
+          "actionAmount": 3200,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187498",
+          "claimDate": "2025-12-24",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 5200,
+          "actionAmount": 5200,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187498",
+          "claimDate": "2025-12-23",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 2800,
+          "actionAmount": 2800,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187498",
+          "claimDate": "2025-12-22",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 4800,
+          "actionAmount": 4800,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187484",
+          "claimDate": "2025-12-19",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 3500,
+          "actionAmount": 3500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187471",
+          "claimDate": "2025-12-19",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 500,
+          "actionAmount": 500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187482",
+          "claimDate": "2025-12-18",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 2800,
+          "actionAmount": 2800,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187471",
+          "claimDate": "2025-12-18",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 372,
+          "actionAmount": 372,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187496",
+          "claimDate": "2025-12-12",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 2600,
+          "actionAmount": 2600,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187496",
+          "claimDate": "2025-12-11",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 3800,
+          "actionAmount": 3800,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187496",
+          "claimDate": "2025-12-10",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 3500,
+          "actionAmount": 3500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187495",
+          "claimDate": "2025-12-08",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 5600,
+          "actionAmount": 5600,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187482",
+          "claimDate": "2025-12-05",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 3200,
+          "actionAmount": 3200,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187477",
+          "claimDate": "2025-12-05",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187495",
+          "claimDate": "2025-12-05",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 5200,
+          "actionAmount": 5200,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187482",
+          "claimDate": "2025-12-04",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 2800,
+          "actionAmount": 2800,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187471",
+          "claimDate": "2025-12-03",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 225,
+          "actionAmount": 225,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187477",
+          "claimDate": "2025-12-03",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 3400,
+          "actionAmount": 3400,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187471",
+          "claimDate": "2025-12-02",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1758,
+          "actionAmount": 1758,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187477",
+          "claimDate": "2025-12-02",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 1450,
+          "actionAmount": 1450,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187477",
+          "claimDate": "2025-12-02",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 2800,
+          "actionAmount": 2800,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187495",
+          "claimDate": "2025-12-01",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 4800,
+          "actionAmount": 4800,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "183759",
+          "claimDate": "2025-11-05",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 5650,
+          "actionAmount": 5650,
+          "claimStatus": "Sent for Payment Processing"
+        }
+      ]
+    },
+    {
+      "empCode": "SG0014",
+      "name": "Shantanu Rooj",
+      "department": "Leadership",
+      "designation": "Founder and CEO",
+      "claimCount": 79,
+      "totalClaimed": 199745,
+      "totalApproved": 199745,
+      "byClaimType": [
+        {
+          "claimType": "Domestic Travel",
+          "count": 72,
+          "totalApproved": 148394
+        },
+        {
+          "claimType": "Repair and Maintenance",
+          "count": 6,
+          "totalApproved": 49481
+        },
+        {
+          "claimType": "Staff Welfare",
+          "count": 1,
+          "totalApproved": 1870
+        }
+      ],
+      "claims": [
+        {
+          "claimId": "194318",
+          "claimDate": "2026-06-30",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 21761,
+          "actionAmount": 21761,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193535",
+          "claimDate": "2026-06-23",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 100,
+          "actionAmount": 100,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193535",
+          "claimDate": "2026-06-23",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 127,
+          "actionAmount": 127,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193535",
+          "claimDate": "2026-06-23",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 97,
+          "actionAmount": 97,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193535",
+          "claimDate": "2026-06-23",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 915,
+          "actionAmount": 915,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193535",
+          "claimDate": "2026-06-23",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 450,
+          "actionAmount": 450,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193535",
+          "claimDate": "2026-06-22",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1294,
+          "actionAmount": 1294,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193535",
+          "claimDate": "2026-06-22",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 531,
+          "actionAmount": 531,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193535",
+          "claimDate": "2026-06-22",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 386,
+          "actionAmount": 386,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193112",
+          "claimDate": "2026-06-17",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 11123,
+          "actionAmount": 11123,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192178",
+          "claimDate": "2026-06-05",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 977,
+          "actionAmount": 977,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192178",
+          "claimDate": "2026-06-05",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 310,
+          "actionAmount": 310,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192178",
+          "claimDate": "2026-06-05",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 150,
+          "actionAmount": 150,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192178",
+          "claimDate": "2026-06-04",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 335,
+          "actionAmount": 335,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192178",
+          "claimDate": "2026-06-04",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 600,
+          "actionAmount": 600,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191921",
+          "claimDate": "2026-06-03",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 3958,
+          "actionAmount": 3958,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191921",
+          "claimDate": "2026-06-02",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 8357,
+          "actionAmount": 8357,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191921",
+          "claimDate": "2026-06-02",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 18880,
+          "actionAmount": 18880,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191921",
+          "claimDate": "2026-06-02",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 5062,
+          "actionAmount": 5062,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191921",
+          "claimDate": "2026-06-02",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 18880,
+          "actionAmount": 18880,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191921",
+          "claimDate": "2026-06-02",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 18880,
+          "actionAmount": 18880,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191921",
+          "claimDate": "2026-06-02",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 18880,
+          "actionAmount": 18880,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191729",
+          "claimDate": "2026-05-28",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1867,
+          "actionAmount": 1867,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191727",
+          "claimDate": "2026-05-27",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 449,
+          "actionAmount": 449,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191727",
+          "claimDate": "2026-05-27",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1066,
+          "actionAmount": 1066,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191729",
+          "claimDate": "2026-05-27",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 204,
+          "actionAmount": 204,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191729",
+          "claimDate": "2026-05-27",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 987,
+          "actionAmount": 987,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191729",
+          "claimDate": "2026-05-27",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 844,
+          "actionAmount": 844,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191729",
+          "claimDate": "2026-05-27",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 333,
+          "actionAmount": 333,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190504",
+          "claimDate": "2026-05-14",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 2464,
+          "actionAmount": 2464,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190504",
+          "claimDate": "2026-05-14",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 730,
+          "actionAmount": 730,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190504",
+          "claimDate": "2026-05-14",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Others",
+          "billAmount": 800,
+          "actionAmount": 800,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190504",
+          "claimDate": "2026-05-13",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 422,
+          "actionAmount": 422,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190504",
+          "claimDate": "2026-05-13",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 737,
+          "actionAmount": 737,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190504",
+          "claimDate": "2026-05-13",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 972,
+          "actionAmount": 972,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190504",
+          "claimDate": "2026-05-12",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 84,
+          "actionAmount": 84,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190504",
+          "claimDate": "2026-05-11",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1558,
+          "actionAmount": 1558,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190525",
+          "claimDate": "2026-05-08",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Others",
+          "billAmount": 200,
+          "actionAmount": 200,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189050",
+          "claimDate": "2026-04-22",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 200,
+          "actionAmount": 200,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189050",
+          "claimDate": "2026-04-20",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1213,
+          "actionAmount": 1213,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189050",
+          "claimDate": "2026-04-20",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 885,
+          "actionAmount": 885,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189050",
+          "claimDate": "2026-04-20",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 388,
+          "actionAmount": 388,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189050",
+          "claimDate": "2026-04-20",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 320,
+          "actionAmount": 320,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189050",
+          "claimDate": "2026-04-20",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 515,
+          "actionAmount": 515,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189050",
+          "claimDate": "2026-04-20",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 3635,
+          "actionAmount": 3635,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189053",
+          "claimDate": "2026-04-09",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 250,
+          "actionAmount": 250,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189053",
+          "claimDate": "2026-04-08",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 4000,
+          "actionAmount": 4000,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189053",
+          "claimDate": "2026-04-08",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 2034,
+          "actionAmount": 2034,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189053",
+          "claimDate": "2026-04-08",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 141,
+          "actionAmount": 141,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189053",
+          "claimDate": "2026-04-08",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 245,
+          "actionAmount": 245,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187662",
+          "claimDate": "2026-04-02",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 200,
+          "actionAmount": 200,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188261",
+          "claimDate": "2026-04-02",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 400,
+          "actionAmount": 400,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189054",
+          "claimDate": "2026-04-02",
+          "claimType": "Staff Welfare",
+          "claimSubType": "Team Lunch and Late Night Claim",
+          "billAmount": 1870,
+          "actionAmount": 1870,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187662",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 546,
+          "actionAmount": 546,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187662",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187662",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 264,
+          "actionAmount": 264,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187662",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 982,
+          "actionAmount": 982,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187662",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 389,
+          "actionAmount": 389,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187662",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 50,
+          "actionAmount": 50,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187662",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1339,
+          "actionAmount": 1339,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187662",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 4776,
+          "actionAmount": 4776,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187662",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 90,
+          "actionAmount": 90,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187662",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 303,
+          "actionAmount": 303,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187662",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 302,
+          "actionAmount": 302,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188261",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 90,
+          "actionAmount": 90,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188261",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 546,
+          "actionAmount": 546,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188261",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188261",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 4776,
+          "actionAmount": 4776,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188261",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 50,
+          "actionAmount": 50,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188260",
+          "claimDate": "2026-04-01",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 7499,
+          "actionAmount": 7499,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188260",
+          "claimDate": "2026-04-01",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 799,
+          "actionAmount": 799,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188261",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 264,
+          "actionAmount": 264,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188261",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 302,
+          "actionAmount": 302,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188261",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 303,
+          "actionAmount": 303,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188261",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 389,
+          "actionAmount": 389,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188261",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 982,
+          "actionAmount": 982,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188261",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1339,
+          "actionAmount": 1339,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189055",
+          "claimDate": "2026-04-01",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 7500,
+          "actionAmount": 7500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189055",
+          "claimDate": "2026-04-01",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 799,
+          "actionAmount": 799,
+          "claimStatus": "Sent for Payment Processing"
+        }
+      ]
+    },
+    {
+      "empCode": "T16783",
+      "name": "Swen Deepak Pegado",
+      "department": "Technology",
+      "designation": "Executive-ITCloudInfrastructure",
+      "claimCount": 30,
+      "totalClaimed": 180109.69999999995,
+      "totalApproved": 180109.69999999995,
+      "byClaimType": [
+        {
+          "claimType": "Repair and Maintenance",
+          "count": 30,
+          "totalApproved": 180109.69999999995
+        }
+      ],
+      "claims": [
+        {
+          "claimId": "195031",
+          "claimDate": "2026-06-26",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 24810.53,
+          "actionAmount": 24810.53,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193670",
+          "claimDate": "2026-06-22",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 9555.08,
+          "actionAmount": 9555.08,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193335",
+          "claimDate": "2026-06-17",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 9500,
+          "actionAmount": 9500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192985",
+          "claimDate": "2026-06-16",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 3234,
+          "actionAmount": 3234,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193339",
+          "claimDate": "2026-06-13",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 11798.74,
+          "actionAmount": 11798.74,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192809",
+          "claimDate": "2026-06-12",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 2547,
+          "actionAmount": 2547,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192137",
+          "claimDate": "2026-06-08",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 599,
+          "actionAmount": 599,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191706",
+          "claimDate": "2026-06-02",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 1049.25,
+          "actionAmount": 1049.25,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191597",
+          "claimDate": "2026-06-01",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 895.62,
+          "actionAmount": 895.62,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191037",
+          "claimDate": "2026-05-23",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 5057,
+          "actionAmount": 5057,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191284",
+          "claimDate": "2026-05-22",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 9682.79,
+          "actionAmount": 9682.79,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190255",
+          "claimDate": "2026-05-13",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 1950,
+          "actionAmount": 1950,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189308",
+          "claimDate": "2026-04-23",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 2833.79,
+          "actionAmount": 2833.79,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188986",
+          "claimDate": "2026-04-22",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 3499,
+          "actionAmount": 3499,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189476",
+          "claimDate": "2026-04-22",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 9473,
+          "actionAmount": 9473,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189309",
+          "claimDate": "2026-04-21",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 2266.89,
+          "actionAmount": 2266.89,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189754",
+          "claimDate": "2026-04-21",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 5816.18,
+          "actionAmount": 5816.18,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189310",
+          "claimDate": "2026-04-11",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 5506.29,
+          "actionAmount": 5506.29,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189340",
+          "claimDate": "2026-04-10",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 2189.27,
+          "actionAmount": 2189.27,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187543",
+          "claimDate": "2026-04-01",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 13851.72,
+          "actionAmount": 13851.72,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189304",
+          "claimDate": "2026-04-01",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 1977.71,
+          "actionAmount": 1977.71,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189311",
+          "claimDate": "2026-04-01",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 4615.68,
+          "actionAmount": 4615.68,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "186975",
+          "claimDate": "2026-03-30",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 7228.21,
+          "actionAmount": 7228.21,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "186964",
+          "claimDate": "2026-03-23",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 2833.05,
+          "actionAmount": 2833.05,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "186776",
+          "claimDate": "2026-03-22",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 9534.89,
+          "actionAmount": 9534.89,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "186967",
+          "claimDate": "2026-03-21",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 1756.28,
+          "actionAmount": 1756.28,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "186968",
+          "claimDate": "2026-03-18",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 2234.74,
+          "actionAmount": 2234.74,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "184784",
+          "claimDate": "2026-03-13",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 599,
+          "actionAmount": 599,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "186982",
+          "claimDate": "2026-03-13",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 9470.35,
+          "actionAmount": 9470.35,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190615",
+          "claimDate": "2026-03-12",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Misc Expense",
+          "billAmount": 13744.64,
+          "actionAmount": 13744.64,
+          "claimStatus": "Sent for Payment Processing"
+        }
+      ]
+    },
+    {
+      "empCode": "T12988",
+      "name": "Vikash Sharma",
+      "department": "Premier BD",
+      "designation": "Senior Manager",
+      "claimCount": 86,
+      "totalClaimed": 179012,
+      "totalApproved": 179012,
+      "byClaimType": [
+        {
+          "claimType": "Domestic Travel",
+          "count": 70,
+          "totalApproved": 144877
+        },
+        {
+          "claimType": "Conveyance",
+          "count": 16,
+          "totalApproved": 34135
+        }
+      ],
+      "claims": [
+        {
+          "claimId": "192856",
+          "claimDate": "2026-06-12",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 1092,
+          "actionAmount": 1092,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192855",
+          "claimDate": "2026-06-12",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 4800,
+          "actionAmount": 4800,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192856",
+          "claimDate": "2026-06-11",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 2800,
+          "actionAmount": 2800,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192855",
+          "claimDate": "2026-06-10",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1669,
+          "actionAmount": 1669,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192856",
+          "claimDate": "2026-06-09",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 3600,
+          "actionAmount": 3600,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192855",
+          "claimDate": "2026-06-09",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 2097,
+          "actionAmount": 2097,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192855",
+          "claimDate": "2026-06-09",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Diem Allowances",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192856",
+          "claimDate": "2026-06-08",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 243,
+          "actionAmount": 243,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192855",
+          "claimDate": "2026-06-08",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1531,
+          "actionAmount": 1531,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192978",
+          "claimDate": "2026-05-27",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 1100,
+          "actionAmount": 1100,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192978",
+          "claimDate": "2026-05-27",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 849,
+          "actionAmount": 849,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192978",
+          "claimDate": "2026-05-26",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 827,
+          "actionAmount": 827,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192976",
+          "claimDate": "2026-05-26",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 4300,
+          "actionAmount": 4300,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192976",
+          "claimDate": "2026-05-26",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Diem Allowances",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188971",
+          "claimDate": "2026-04-19",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 579,
+          "actionAmount": 579,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188970",
+          "claimDate": "2026-04-19",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Train",
+          "billAmount": 3358,
+          "actionAmount": 3358,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188971",
+          "claimDate": "2026-04-17",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 1900,
+          "actionAmount": 1900,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188970",
+          "claimDate": "2026-04-17",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Diem Allowances",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188970",
+          "claimDate": "2026-04-17",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 486,
+          "actionAmount": 486,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188970",
+          "claimDate": "2026-04-17",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Train",
+          "billAmount": 1228,
+          "actionAmount": 1228,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188971",
+          "claimDate": "2026-04-16",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 2200,
+          "actionAmount": 2200,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188970",
+          "claimDate": "2026-04-16",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1600,
+          "actionAmount": 1600,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188970",
+          "claimDate": "2026-04-16",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Train",
+          "billAmount": 2208,
+          "actionAmount": 2208,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188971",
+          "claimDate": "2026-04-15",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 4400,
+          "actionAmount": 4400,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188970",
+          "claimDate": "2026-04-15",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Train",
+          "billAmount": 1548,
+          "actionAmount": 1548,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188970",
+          "claimDate": "2026-04-15",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1302,
+          "actionAmount": 1302,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188970",
+          "claimDate": "2026-04-14",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 2100,
+          "actionAmount": 2100,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188970",
+          "claimDate": "2026-04-14",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 2100,
+          "actionAmount": 2100,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188970",
+          "claimDate": "2026-04-14",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 609,
+          "actionAmount": 609,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188970",
+          "claimDate": "2026-04-14",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 502,
+          "actionAmount": 502,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188971",
+          "claimDate": "2026-04-13",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 127,
+          "actionAmount": 127,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188971",
+          "claimDate": "2026-04-13",
+          "claimType": "Conveyance",
+          "claimSubType": "Public Transport",
+          "billAmount": 178,
+          "actionAmount": 178,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188970",
+          "claimDate": "2026-04-13",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 2625,
+          "actionAmount": 2625,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188970",
+          "claimDate": "2026-04-12",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188970",
+          "claimDate": "2026-04-12",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 2940,
+          "actionAmount": 2940,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192915",
+          "claimDate": "2026-04-06",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 2550,
+          "actionAmount": 2550,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192911",
+          "claimDate": "2026-03-26",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 5740,
+          "actionAmount": 5740,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "185891",
+          "claimDate": "2026-03-24",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Others",
+          "billAmount": 9400,
+          "actionAmount": 9400,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192934",
+          "claimDate": "2026-03-21",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1850,
+          "actionAmount": 1850,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192934",
+          "claimDate": "2026-03-19",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 2415,
+          "actionAmount": 2415,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192934",
+          "claimDate": "2026-03-18",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1731,
+          "actionAmount": 1731,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192934",
+          "claimDate": "2026-03-18",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 2250,
+          "actionAmount": 2250,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192934",
+          "claimDate": "2026-03-18",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 2315,
+          "actionAmount": 2315,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192934",
+          "claimDate": "2026-03-17",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Diem Allowances",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192934",
+          "claimDate": "2026-03-16",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 2360,
+          "actionAmount": 2360,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "184646",
+          "claimDate": "2026-03-08",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 3720,
+          "actionAmount": 3720,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "184646",
+          "claimDate": "2026-03-02",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Diem Allowances",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "184646",
+          "claimDate": "2026-03-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 3020,
+          "actionAmount": 3020,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188848",
+          "claimDate": "2026-02-20",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1005,
+          "actionAmount": 1005,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188848",
+          "claimDate": "2026-02-19",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 4900,
+          "actionAmount": 4900,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188848",
+          "claimDate": "2026-02-19",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 420,
+          "actionAmount": 420,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188848",
+          "claimDate": "2026-02-18",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 176,
+          "actionAmount": 176,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188849",
+          "claimDate": "2026-02-18",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 5950,
+          "actionAmount": 5950,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191549",
+          "claimDate": "2026-02-12",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 1260,
+          "actionAmount": 1260,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191549",
+          "claimDate": "2026-02-12",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1700,
+          "actionAmount": 1700,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191549",
+          "claimDate": "2026-02-11",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Diem Allowances",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191549",
+          "claimDate": "2026-02-10",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 477,
+          "actionAmount": 477,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191549",
+          "claimDate": "2026-02-10",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1700,
+          "actionAmount": 1700,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191549",
+          "claimDate": "2026-02-09",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Diem Allowances",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191549",
+          "claimDate": "2026-02-08",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 3560,
+          "actionAmount": 3560,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189532",
+          "claimDate": "2026-01-27",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 3140,
+          "actionAmount": 3140,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189532",
+          "claimDate": "2026-01-26",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Diem Allowances",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189532",
+          "claimDate": "2026-01-23",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Train",
+          "billAmount": 893,
+          "actionAmount": 893,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189532",
+          "claimDate": "2026-01-23",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189532",
+          "claimDate": "2026-01-23",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 430,
+          "actionAmount": 430,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189532",
+          "claimDate": "2026-01-22",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 3800,
+          "actionAmount": 3800,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189532",
+          "claimDate": "2026-01-22",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1660,
+          "actionAmount": 1660,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189532",
+          "claimDate": "2026-01-21",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1162,
+          "actionAmount": 1162,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189532",
+          "claimDate": "2026-01-20",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 2800,
+          "actionAmount": 2800,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189532",
+          "claimDate": "2026-01-20",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 2100,
+          "actionAmount": 2100,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189532",
+          "claimDate": "2026-01-19",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1470,
+          "actionAmount": 1470,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189532",
+          "claimDate": "2026-01-19",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 318,
+          "actionAmount": 318,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189532",
+          "claimDate": "2026-01-16",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 3380,
+          "actionAmount": 3380,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "183780",
+          "claimDate": "2025-11-28",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Train",
+          "billAmount": 1535,
+          "actionAmount": 1535,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "183780",
+          "claimDate": "2025-11-28",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 6300,
+          "actionAmount": 6300,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "183780",
+          "claimDate": "2025-11-28",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1696,
+          "actionAmount": 1696,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "183780",
+          "claimDate": "2025-11-27",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 2500,
+          "actionAmount": 2500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "183780",
+          "claimDate": "2025-11-27",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 299,
+          "actionAmount": 299,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "183780",
+          "claimDate": "2025-11-27",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1276,
+          "actionAmount": 1276,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "183780",
+          "claimDate": "2025-11-26",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 173,
+          "actionAmount": 173,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "183780",
+          "claimDate": "2025-11-25",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 3100,
+          "actionAmount": 3100,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "183780",
+          "claimDate": "2025-11-25",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Train",
+          "billAmount": 1623,
+          "actionAmount": 1623,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "183780",
+          "claimDate": "2025-11-25",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 3780,
+          "actionAmount": 3780,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "183780",
+          "claimDate": "2025-11-25",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 280,
+          "actionAmount": 280,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "183780",
+          "claimDate": "2025-11-24",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 4000,
+          "actionAmount": 4000,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "183780",
+          "claimDate": "2025-11-24",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 900,
+          "actionAmount": 900,
+          "claimStatus": "Sent for Payment Processing"
+        }
+      ]
+    },
+    {
+      "empCode": "T12553",
+      "name": "Jaideep Prem Kewalramani",
+      "department": "Edtech Corporate",
+      "designation": "Chief Operations Officer",
+      "claimCount": 8,
+      "totalClaimed": 171819,
+      "totalApproved": 171819,
+      "byClaimType": [
+        {
+          "claimType": "Domestic Travel",
+          "count": 8,
+          "totalApproved": 171819
+        }
+      ],
+      "claims": [
+        {
+          "claimId": "188417",
+          "claimDate": "2026-04-10",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Flight",
+          "billAmount": 1914,
+          "actionAmount": 1914,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188417",
+          "claimDate": "2026-04-07",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Flight",
+          "billAmount": 15176,
+          "actionAmount": 15176,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188417",
+          "claimDate": "2026-04-06",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Flight",
+          "billAmount": 1319,
+          "actionAmount": 1319,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188417",
+          "claimDate": "2026-04-06",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Flight",
+          "billAmount": 175,
+          "actionAmount": 175,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188417",
+          "claimDate": "2026-04-03",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Flight",
+          "billAmount": 4145,
+          "actionAmount": 4145,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188417",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Flight",
+          "billAmount": 9269,
+          "actionAmount": 9269,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188417",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Flight",
+          "billAmount": 5365,
+          "actionAmount": 5365,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188417",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Flight",
+          "billAmount": 134456,
+          "actionAmount": 134456,
+          "claimStatus": "Sent for Payment Processing"
+        }
+      ]
+    },
+    {
+      "empCode": "T15046",
+      "name": "Purushotham R",
+      "department": "DSO",
+      "designation": "Manager",
+      "claimCount": 83,
+      "totalClaimed": 192183,
+      "totalApproved": 158760,
+      "byClaimType": [
+        {
+          "claimType": "Domestic Travel",
+          "count": 60,
+          "totalApproved": 141038
+        },
+        {
+          "claimType": "Conveyance",
+          "count": 21,
+          "totalApproved": 17310
+        },
+        {
+          "claimType": "Printing Stationary and courier",
+          "count": 2,
+          "totalApproved": 412
+        }
+      ],
+      "claims": [
+        {
+          "claimId": "193684",
+          "claimDate": "2026-06-29",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Others",
+          "billAmount": 562,
+          "actionAmount": 562,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193616",
+          "claimDate": "2026-06-20",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Others",
+          "billAmount": 2200,
+          "actionAmount": 2200,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193616",
+          "claimDate": "2026-06-18",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 11218,
+          "actionAmount": 8500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193616",
+          "claimDate": "2026-06-18",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1600,
+          "actionAmount": 1600,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193616",
+          "claimDate": "2026-06-16",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 2564,
+          "actionAmount": 2564,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193684",
+          "claimDate": "2026-06-16",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 3500,
+          "actionAmount": 3500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193616",
+          "claimDate": "2026-06-15",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 11218,
+          "actionAmount": 2720,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193616",
+          "claimDate": "2026-06-14",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1700,
+          "actionAmount": 1700,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193092",
+          "claimDate": "2026-06-13",
+          "claimType": "Printing Stationary and courier",
+          "claimSubType": "Courier Charges",
+          "billAmount": 150,
+          "actionAmount": 150,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193098",
+          "claimDate": "2026-06-13",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 665,
+          "actionAmount": 665,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193098",
+          "claimDate": "2026-06-13",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1600,
+          "actionAmount": 1600,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193098",
+          "claimDate": "2026-06-12",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 340,
+          "actionAmount": 340,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193098",
+          "claimDate": "2026-06-12",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193092",
+          "claimDate": "2026-06-04",
+          "claimType": "Printing Stationary and courier",
+          "claimSubType": "Courier Charges",
+          "billAmount": 262,
+          "actionAmount": 262,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193100",
+          "claimDate": "2026-06-02",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 2920,
+          "actionAmount": 2920,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192218",
+          "claimDate": "2026-05-30",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Others",
+          "billAmount": 2600,
+          "actionAmount": 2600,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191889",
+          "claimDate": "2026-05-28",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 800,
+          "actionAmount": 800,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193090",
+          "claimDate": "2026-05-28",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 8000,
+          "actionAmount": 8000,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193090",
+          "claimDate": "2026-05-28",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1600,
+          "actionAmount": 1600,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193090",
+          "claimDate": "2026-05-28",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 3427,
+          "actionAmount": 3427,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192218",
+          "claimDate": "2026-05-26",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 7676,
+          "actionAmount": 2676,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192218",
+          "claimDate": "2026-05-26",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 7676,
+          "actionAmount": 5000,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193090",
+          "claimDate": "2026-05-26",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1080,
+          "actionAmount": 1080,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192218",
+          "claimDate": "2026-05-24",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1700,
+          "actionAmount": 1700,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191889",
+          "claimDate": "2026-05-22",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 1060,
+          "actionAmount": 1060,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191889",
+          "claimDate": "2026-05-21",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 1080,
+          "actionAmount": 1080,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191889",
+          "claimDate": "2026-05-20",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 1080,
+          "actionAmount": 1080,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191889",
+          "claimDate": "2026-05-19",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191889",
+          "claimDate": "2026-05-18",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 200,
+          "actionAmount": 200,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190825",
+          "claimDate": "2026-05-16",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 1620,
+          "actionAmount": 1620,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191889",
+          "claimDate": "2026-05-15",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 420,
+          "actionAmount": 420,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191889",
+          "claimDate": "2026-05-13",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 200,
+          "actionAmount": 200,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191889",
+          "claimDate": "2026-05-13",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 580,
+          "actionAmount": 580,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191889",
+          "claimDate": "2026-05-12",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 130,
+          "actionAmount": 130,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189929",
+          "claimDate": "2026-05-02",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Others",
+          "billAmount": 2250,
+          "actionAmount": 2250,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189946",
+          "claimDate": "2026-04-30",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 2033,
+          "actionAmount": 2033,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189946",
+          "claimDate": "2026-04-30",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1787,
+          "actionAmount": 1787,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189929",
+          "claimDate": "2026-04-30",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1800,
+          "actionAmount": 1800,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190825",
+          "claimDate": "2026-04-30",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 640,
+          "actionAmount": 640,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189946",
+          "claimDate": "2026-04-29",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1808,
+          "actionAmount": 1808,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189946",
+          "claimDate": "2026-04-28",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 4944,
+          "actionAmount": 1444,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189929",
+          "claimDate": "2026-04-28",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1150,
+          "actionAmount": 1150,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189929",
+          "claimDate": "2026-04-28",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 4944,
+          "actionAmount": 3500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189929",
+          "claimDate": "2026-04-26",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1700,
+          "actionAmount": 1700,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189929",
+          "claimDate": "2026-04-25",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 6165,
+          "actionAmount": 6165,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190825",
+          "claimDate": "2026-04-24",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 200,
+          "actionAmount": 200,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189038",
+          "claimDate": "2026-04-20",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Others",
+          "billAmount": 1650,
+          "actionAmount": 1650,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190825",
+          "claimDate": "2026-04-20",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 540,
+          "actionAmount": 540,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189038",
+          "claimDate": "2026-04-18",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 2078,
+          "actionAmount": 2078,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189038",
+          "claimDate": "2026-04-18",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1600,
+          "actionAmount": 1600,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189038",
+          "claimDate": "2026-04-17",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 2458,
+          "actionAmount": 2458,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189038",
+          "claimDate": "2026-04-17",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1100,
+          "actionAmount": 1100,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190825",
+          "claimDate": "2026-04-17",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 580,
+          "actionAmount": 580,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188560",
+          "claimDate": "2026-04-16",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 2006,
+          "actionAmount": 2006,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188560",
+          "claimDate": "2026-04-16",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Others",
+          "billAmount": 1550,
+          "actionAmount": 1550,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188560",
+          "claimDate": "2026-04-15",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1300,
+          "actionAmount": 1300,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188560",
+          "claimDate": "2026-04-15",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 2184,
+          "actionAmount": 2184,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189038",
+          "claimDate": "2026-04-15",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 2933,
+          "actionAmount": 2933,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189038",
+          "claimDate": "2026-04-14",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 6408,
+          "actionAmount": 6408,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190825",
+          "claimDate": "2026-04-14",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 320,
+          "actionAmount": 320,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188560",
+          "claimDate": "2026-04-13",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 6831,
+          "actionAmount": 6831,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188560",
+          "claimDate": "2026-04-08",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 2100,
+          "actionAmount": 2100,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190825",
+          "claimDate": "2026-04-06",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 920,
+          "actionAmount": 920,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190825",
+          "claimDate": "2026-04-03",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 600,
+          "actionAmount": 600,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190825",
+          "claimDate": "2026-04-02",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 420,
+          "actionAmount": 420,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190825",
+          "claimDate": "2026-04-01",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188052",
+          "claimDate": "2026-03-14",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Others",
+          "billAmount": 1800,
+          "actionAmount": 1800,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188052",
+          "claimDate": "2026-03-13",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 3045,
+          "actionAmount": 3045,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188052",
+          "claimDate": "2026-03-13",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1750,
+          "actionAmount": 1750,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188052",
+          "claimDate": "2026-03-13",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 709,
+          "actionAmount": 709,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188052",
+          "claimDate": "2026-03-13",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 665,
+          "actionAmount": 665,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188052",
+          "claimDate": "2026-03-12",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 420,
+          "actionAmount": 420,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188052",
+          "claimDate": "2026-03-12",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 4869,
+          "actionAmount": 3500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188052",
+          "claimDate": "2026-03-12",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1369,
+          "actionAmount": 1369,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188052",
+          "claimDate": "2026-03-11",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 378,
+          "actionAmount": 378,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188052",
+          "claimDate": "2026-03-10",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1650,
+          "actionAmount": 1650,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "186414",
+          "claimDate": "2026-02-13",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Others",
+          "billAmount": 1800,
+          "actionAmount": 1800,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "186414",
+          "claimDate": "2026-02-12",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 8218,
+          "actionAmount": 6000,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "186414",
+          "claimDate": "2026-02-12",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "186414",
+          "claimDate": "2026-02-12",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 8218,
+          "actionAmount": 2218,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "186414",
+          "claimDate": "2026-02-12",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 665,
+          "actionAmount": 665,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "186414",
+          "claimDate": "2026-02-12",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 600,
+          "actionAmount": 600,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "186414",
+          "claimDate": "2026-02-09",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1600,
+          "actionAmount": 1600,
+          "claimStatus": "Sent for Payment Processing"
+        }
+      ]
+    },
+    {
+      "empCode": "T17010",
+      "name": "Ashutosh Dubey",
+      "department": "University BD",
+      "designation": "Senior Manager",
+      "claimCount": 169,
+      "totalClaimed": 137637.47000000003,
+      "totalApproved": 137637.47000000003,
+      "byClaimType": [
+        {
+          "claimType": "Domestic Travel",
+          "count": 164,
+          "totalApproved": 121802.47
+        },
+        {
+          "claimType": "Conveyance",
+          "count": 5,
+          "totalApproved": 15835
+        }
+      ],
+      "claims": [
+        {
+          "claimId": "194985",
+          "claimDate": "2026-06-23",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 328,
+          "actionAmount": 328,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "194985",
+          "claimDate": "2026-06-23",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Train",
+          "billAmount": 1160.85,
+          "actionAmount": 1160.85,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "194985",
+          "claimDate": "2026-06-23",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 530,
+          "actionAmount": 530,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "194985",
+          "claimDate": "2026-06-23",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 320,
+          "actionAmount": 320,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "194985",
+          "claimDate": "2026-06-22",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 531,
+          "actionAmount": 531,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "194985",
+          "claimDate": "2026-06-22",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Train",
+          "billAmount": 2995.4,
+          "actionAmount": 2995.4,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "194578",
+          "claimDate": "2026-06-20",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1284,
+          "actionAmount": 1284,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "194578",
+          "claimDate": "2026-06-20",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 579,
+          "actionAmount": 579,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "194578",
+          "claimDate": "2026-06-19",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 950,
+          "actionAmount": 950,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "194578",
+          "claimDate": "2026-06-19",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 480,
+          "actionAmount": 480,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "194578",
+          "claimDate": "2026-06-19",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 620,
+          "actionAmount": 620,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "194578",
+          "claimDate": "2026-06-18",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 609,
+          "actionAmount": 609,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "194578",
+          "claimDate": "2026-06-18",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1153.95,
+          "actionAmount": 1153.95,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "194578",
+          "claimDate": "2026-06-18",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 280,
+          "actionAmount": 280,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "194578",
+          "claimDate": "2026-06-18",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 830,
+          "actionAmount": 830,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "194578",
+          "claimDate": "2026-06-18",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 300,
+          "actionAmount": 300,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "194439",
+          "claimDate": "2026-06-12",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 710,
+          "actionAmount": 710,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "194439",
+          "claimDate": "2026-06-12",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Train",
+          "billAmount": 603,
+          "actionAmount": 603,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "194439",
+          "claimDate": "2026-06-12",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 380,
+          "actionAmount": 380,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "194439",
+          "claimDate": "2026-06-12",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 410,
+          "actionAmount": 410,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "194439",
+          "claimDate": "2026-06-12",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1800,
+          "actionAmount": 1800,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "194439",
+          "claimDate": "2026-06-11",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 570,
+          "actionAmount": 570,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "194439",
+          "claimDate": "2026-06-11",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Train",
+          "billAmount": 630.85,
+          "actionAmount": 630.85,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "194439",
+          "claimDate": "2026-06-11",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "194439",
+          "claimDate": "2026-06-11",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 580,
+          "actionAmount": 580,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192811",
+          "claimDate": "2026-06-09",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 4460,
+          "actionAmount": 4460,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192811",
+          "claimDate": "2026-06-08",
+          "claimType": "Conveyance",
+          "claimSubType": "Parking or Toll Expenses",
+          "billAmount": 1810,
+          "actionAmount": 1810,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192811",
+          "claimDate": "2026-06-08",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 4560,
+          "actionAmount": 4560,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193615",
+          "claimDate": "2026-06-08",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 250,
+          "actionAmount": 250,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193615",
+          "claimDate": "2026-06-08",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 253.79,
+          "actionAmount": 253.79,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193615",
+          "claimDate": "2026-06-08",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 463.83,
+          "actionAmount": 463.83,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192794",
+          "claimDate": "2026-05-28",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 593,
+          "actionAmount": 593,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192794",
+          "claimDate": "2026-05-27",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 467,
+          "actionAmount": 467,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192794",
+          "claimDate": "2026-05-27",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 490,
+          "actionAmount": 490,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192794",
+          "claimDate": "2026-05-27",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 516.6,
+          "actionAmount": 516.6,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192794",
+          "claimDate": "2026-05-27",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 350,
+          "actionAmount": 350,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192794",
+          "claimDate": "2026-05-27",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 480,
+          "actionAmount": 480,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192794",
+          "claimDate": "2026-05-27",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 249.9,
+          "actionAmount": 249.9,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192794",
+          "claimDate": "2026-05-27",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 600,
+          "actionAmount": 600,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192794",
+          "claimDate": "2026-05-26",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 390,
+          "actionAmount": 390,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192794",
+          "claimDate": "2026-05-26",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 494,
+          "actionAmount": 494,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192794",
+          "claimDate": "2026-05-26",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 350,
+          "actionAmount": 350,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192794",
+          "claimDate": "2026-05-26",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 900,
+          "actionAmount": 900,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192794",
+          "claimDate": "2026-05-25",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1153.95,
+          "actionAmount": 1153.95,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192794",
+          "claimDate": "2026-05-25",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 310,
+          "actionAmount": 310,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192794",
+          "claimDate": "2026-05-25",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 585,
+          "actionAmount": 585,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191334",
+          "claimDate": "2026-05-19",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Train",
+          "billAmount": 1800,
+          "actionAmount": 1800,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191334",
+          "claimDate": "2026-05-19",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 590,
+          "actionAmount": 590,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191334",
+          "claimDate": "2026-05-19",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 857,
+          "actionAmount": 857,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191334",
+          "claimDate": "2026-05-19",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 380,
+          "actionAmount": 380,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191334",
+          "claimDate": "2026-05-19",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 550,
+          "actionAmount": 550,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191334",
+          "claimDate": "2026-05-18",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Train",
+          "billAmount": 630.85,
+          "actionAmount": 630.85,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191334",
+          "claimDate": "2026-05-18",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 534,
+          "actionAmount": 534,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191334",
+          "claimDate": "2026-05-18",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 125,
+          "actionAmount": 125,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191334",
+          "claimDate": "2026-05-18",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 508,
+          "actionAmount": 508,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191334",
+          "claimDate": "2026-05-18",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191334",
+          "claimDate": "2026-05-18",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 380,
+          "actionAmount": 380,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191334",
+          "claimDate": "2026-05-18",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 250,
+          "actionAmount": 250,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190997",
+          "claimDate": "2026-05-14",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 603,
+          "actionAmount": 603,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190997",
+          "claimDate": "2026-05-13",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 670,
+          "actionAmount": 670,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190997",
+          "claimDate": "2026-05-13",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 816.05,
+          "actionAmount": 816.05,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190997",
+          "claimDate": "2026-05-13",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 277,
+          "actionAmount": 277,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190997",
+          "claimDate": "2026-05-13",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 200,
+          "actionAmount": 200,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190997",
+          "claimDate": "2026-05-13",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 240,
+          "actionAmount": 240,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190997",
+          "claimDate": "2026-05-13",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 900,
+          "actionAmount": 900,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190997",
+          "claimDate": "2026-05-12",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 480,
+          "actionAmount": 480,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190997",
+          "claimDate": "2026-05-12",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 850,
+          "actionAmount": 850,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190997",
+          "claimDate": "2026-05-12",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 540,
+          "actionAmount": 540,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190997",
+          "claimDate": "2026-05-11",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 590,
+          "actionAmount": 590,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190997",
+          "claimDate": "2026-05-11",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 634,
+          "actionAmount": 634,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190997",
+          "claimDate": "2026-05-11",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1027.95,
+          "actionAmount": 1027.95,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190315",
+          "claimDate": "2026-05-07",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 550,
+          "actionAmount": 550,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190315",
+          "claimDate": "2026-05-06",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 2500,
+          "actionAmount": 2500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190315",
+          "claimDate": "2026-05-06",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 380,
+          "actionAmount": 380,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190315",
+          "claimDate": "2026-05-06",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 550,
+          "actionAmount": 550,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190315",
+          "claimDate": "2026-05-05",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190315",
+          "claimDate": "2026-05-05",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 400,
+          "actionAmount": 400,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190315",
+          "claimDate": "2026-05-05",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 520,
+          "actionAmount": 520,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190315",
+          "claimDate": "2026-05-04",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Train",
+          "billAmount": 1110.85,
+          "actionAmount": 1110.85,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190315",
+          "claimDate": "2026-05-04",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 300,
+          "actionAmount": 300,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190315",
+          "claimDate": "2026-05-04",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 180,
+          "actionAmount": 180,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190315",
+          "claimDate": "2026-05-04",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 180,
+          "actionAmount": 180,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190315",
+          "claimDate": "2026-05-04",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 466,
+          "actionAmount": 466,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190315",
+          "claimDate": "2026-05-04",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 100,
+          "actionAmount": 100,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190301",
+          "claimDate": "2026-05-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Train",
+          "billAmount": 670.85,
+          "actionAmount": 670.85,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190301",
+          "claimDate": "2026-05-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 253,
+          "actionAmount": 253,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190301",
+          "claimDate": "2026-05-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 290,
+          "actionAmount": 290,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190301",
+          "claimDate": "2026-05-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 240,
+          "actionAmount": 240,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190301",
+          "claimDate": "2026-05-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 180,
+          "actionAmount": 180,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190301",
+          "claimDate": "2026-05-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Train",
+          "billAmount": 805.85,
+          "actionAmount": 805.85,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190301",
+          "claimDate": "2026-05-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1680,
+          "actionAmount": 1680,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190301",
+          "claimDate": "2026-04-30",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 600,
+          "actionAmount": 600,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190301",
+          "claimDate": "2026-04-30",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 150,
+          "actionAmount": 150,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190301",
+          "claimDate": "2026-04-30",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 310,
+          "actionAmount": 310,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190301",
+          "claimDate": "2026-04-30",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 260,
+          "actionAmount": 260,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190301",
+          "claimDate": "2026-04-30",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Train",
+          "billAmount": 705.85,
+          "actionAmount": 705.85,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190301",
+          "claimDate": "2026-04-30",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 180,
+          "actionAmount": 180,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190301",
+          "claimDate": "2026-04-30",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 310,
+          "actionAmount": 310,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190301",
+          "claimDate": "2026-04-29",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 150,
+          "actionAmount": 150,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190301",
+          "claimDate": "2026-04-29",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 754,
+          "actionAmount": 754,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190301",
+          "claimDate": "2026-04-29",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 240,
+          "actionAmount": 240,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190301",
+          "claimDate": "2026-04-29",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 380,
+          "actionAmount": 380,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190301",
+          "claimDate": "2026-04-28",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Train",
+          "billAmount": 3135.4,
+          "actionAmount": 3135.4,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190301",
+          "claimDate": "2026-04-28",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 570,
+          "actionAmount": 570,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189786",
+          "claimDate": "2026-04-27",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 4380,
+          "actionAmount": 4380,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189786",
+          "claimDate": "2026-04-27",
+          "claimType": "Conveyance",
+          "claimSubType": "Parking or Toll Expenses",
+          "billAmount": 625,
+          "actionAmount": 625,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189286",
+          "claimDate": "2026-04-24",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 561,
+          "actionAmount": 561,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189286",
+          "claimDate": "2026-04-23",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 150,
+          "actionAmount": 150,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189286",
+          "claimDate": "2026-04-23",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 2449,
+          "actionAmount": 2449,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189286",
+          "claimDate": "2026-04-23",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 480,
+          "actionAmount": 480,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189286",
+          "claimDate": "2026-04-22",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 640,
+          "actionAmount": 640,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189286",
+          "claimDate": "2026-04-22",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 509,
+          "actionAmount": 509,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189286",
+          "claimDate": "2026-04-22",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 200,
+          "actionAmount": 200,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189286",
+          "claimDate": "2026-04-22",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 278,
+          "actionAmount": 278,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189286",
+          "claimDate": "2026-04-22",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 662,
+          "actionAmount": 662,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189286",
+          "claimDate": "2026-04-21",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 561,
+          "actionAmount": 561,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189286",
+          "claimDate": "2026-04-21",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 2037,
+          "actionAmount": 2037,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189284",
+          "claimDate": "2026-04-20",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 218,
+          "actionAmount": 218,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189284",
+          "claimDate": "2026-04-20",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1740,
+          "actionAmount": 1740,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189284",
+          "claimDate": "2026-04-20",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 550,
+          "actionAmount": 550,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189284",
+          "claimDate": "2026-04-20",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 360,
+          "actionAmount": 360,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189284",
+          "claimDate": "2026-04-20",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 2700,
+          "actionAmount": 2700,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189284",
+          "claimDate": "2026-04-20",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 310,
+          "actionAmount": 310,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189284",
+          "claimDate": "2026-04-20",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 525,
+          "actionAmount": 525,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189284",
+          "claimDate": "2026-04-20",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Train",
+          "billAmount": 4076.3,
+          "actionAmount": 4076.3,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189272",
+          "claimDate": "2026-04-10",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Train",
+          "billAmount": 930.85,
+          "actionAmount": 930.85,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189272",
+          "claimDate": "2026-04-10",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 663,
+          "actionAmount": 663,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189272",
+          "claimDate": "2026-04-09",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 211,
+          "actionAmount": 211,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189272",
+          "claimDate": "2026-04-09",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 195,
+          "actionAmount": 195,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189272",
+          "claimDate": "2026-04-09",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189272",
+          "claimDate": "2026-04-08",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 388,
+          "actionAmount": 388,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189272",
+          "claimDate": "2026-04-08",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 336,
+          "actionAmount": 336,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189272",
+          "claimDate": "2026-04-08",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1100,
+          "actionAmount": 1100,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189272",
+          "claimDate": "2026-04-08",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 210,
+          "actionAmount": 210,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189272",
+          "claimDate": "2026-04-07",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Train",
+          "billAmount": 935.85,
+          "actionAmount": 935.85,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189272",
+          "claimDate": "2026-04-07",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 200,
+          "actionAmount": 200,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189272",
+          "claimDate": "2026-04-07",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 414,
+          "actionAmount": 414,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189272",
+          "claimDate": "2026-04-07",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 522,
+          "actionAmount": 522,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189272",
+          "claimDate": "2026-04-07",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1757,
+          "actionAmount": 1757,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189272",
+          "claimDate": "2026-04-07",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 380,
+          "actionAmount": 380,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188039",
+          "claimDate": "2026-04-06",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 960,
+          "actionAmount": 960,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188037",
+          "claimDate": "2026-04-04",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 380,
+          "actionAmount": 380,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188037",
+          "claimDate": "2026-04-04",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 522,
+          "actionAmount": 522,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188037",
+          "claimDate": "2026-04-03",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 300,
+          "actionAmount": 300,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188037",
+          "claimDate": "2026-04-03",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Train",
+          "billAmount": 620.85,
+          "actionAmount": 620.85,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188037",
+          "claimDate": "2026-04-03",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Train",
+          "billAmount": 3655.85,
+          "actionAmount": 3655.85,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188037",
+          "claimDate": "2026-04-03",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 400,
+          "actionAmount": 400,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188037",
+          "claimDate": "2026-04-03",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 980,
+          "actionAmount": 980,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188037",
+          "claimDate": "2026-04-02",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1150,
+          "actionAmount": 1150,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188037",
+          "claimDate": "2026-04-02",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 500,
+          "actionAmount": 500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188037",
+          "claimDate": "2026-04-02",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 980,
+          "actionAmount": 980,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188037",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 250,
+          "actionAmount": 250,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188037",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Train",
+          "billAmount": 742,
+          "actionAmount": 742,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188037",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 200,
+          "actionAmount": 200,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188037",
+          "claimDate": "2026-04-01",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1150,
+          "actionAmount": 1150,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188036",
+          "claimDate": "2026-03-31",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 250,
+          "actionAmount": 250,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188036",
+          "claimDate": "2026-03-31",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 282,
+          "actionAmount": 282,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188036",
+          "claimDate": "2026-03-31",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 300,
+          "actionAmount": 300,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188036",
+          "claimDate": "2026-03-31",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1050,
+          "actionAmount": 1050,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188036",
+          "claimDate": "2026-03-30",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 442,
+          "actionAmount": 442,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188036",
+          "claimDate": "2026-03-30",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Train",
+          "billAmount": 2639,
+          "actionAmount": 2639,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188036",
+          "claimDate": "2026-03-30",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 650,
+          "actionAmount": 650,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188036",
+          "claimDate": "2026-03-30",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 410,
+          "actionAmount": 410,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188034",
+          "claimDate": "2026-03-29",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1100,
+          "actionAmount": 1100,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188034",
+          "claimDate": "2026-03-26",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 100,
+          "actionAmount": 100,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188034",
+          "claimDate": "2026-03-25",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 960,
+          "actionAmount": 960,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188034",
+          "claimDate": "2026-03-24",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 5200,
+          "actionAmount": 5200,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188034",
+          "claimDate": "2026-03-24",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1197,
+          "actionAmount": 1197,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188034",
+          "claimDate": "2026-03-24",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 116,
+          "actionAmount": 116,
+          "claimStatus": "Sent for Payment Processing"
+        }
+      ]
+    },
+    {
+      "empCode": "SG0091",
+      "name": "Iyaz Ahmed",
+      "department": "DSO",
+      "designation": "Manager",
+      "claimCount": 89,
+      "totalClaimed": 136098,
+      "totalApproved": 136098,
+      "byClaimType": [
+        {
+          "claimType": "Domestic Travel",
+          "count": 38,
+          "totalApproved": 72279
+        },
+        {
+          "claimType": "Conveyance",
+          "count": 46,
+          "totalApproved": 61919
+        },
+        {
+          "claimType": "Repair and Maintenance",
+          "count": 3,
+          "totalApproved": 1500
+        },
+        {
+          "claimType": "Printing Stationary and courier",
+          "count": 2,
+          "totalApproved": 400
+        }
+      ],
+      "claims": [
+        {
+          "claimId": "193590",
+          "claimDate": "2026-06-26",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 400,
+          "actionAmount": 400,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193590",
+          "claimDate": "2026-06-25",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 1460,
+          "actionAmount": 1460,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193590",
+          "claimDate": "2026-06-24",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 2260,
+          "actionAmount": 2260,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193590",
+          "claimDate": "2026-06-23",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 320,
+          "actionAmount": 320,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193101",
+          "claimDate": "2026-06-18",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 6750,
+          "actionAmount": 6750,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193101",
+          "claimDate": "2026-06-18",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1731,
+          "actionAmount": 1731,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193101",
+          "claimDate": "2026-06-18",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1433,
+          "actionAmount": 1433,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193095",
+          "claimDate": "2026-06-17",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1493,
+          "actionAmount": 1493,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193094",
+          "claimDate": "2026-06-16",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1561,
+          "actionAmount": 1561,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193022",
+          "claimDate": "2026-06-15",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 4020,
+          "actionAmount": 4020,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193091",
+          "claimDate": "2026-06-15",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1617,
+          "actionAmount": 1617,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193093",
+          "claimDate": "2026-06-15",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1731,
+          "actionAmount": 1731,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192573",
+          "claimDate": "2026-06-13",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 220,
+          "actionAmount": 220,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193022",
+          "claimDate": "2026-06-11",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192777",
+          "claimDate": "2026-06-10",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1425,
+          "actionAmount": 1425,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192573",
+          "claimDate": "2026-06-10",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192573",
+          "claimDate": "2026-06-09",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 280,
+          "actionAmount": 280,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192573",
+          "claimDate": "2026-06-08",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 360,
+          "actionAmount": 360,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192482",
+          "claimDate": "2026-06-04",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 3000,
+          "actionAmount": 3000,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192572",
+          "claimDate": "2026-06-04",
+          "claimType": "Conveyance",
+          "claimSubType": "Parking or Toll Expenses",
+          "billAmount": 818,
+          "actionAmount": 818,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192568",
+          "claimDate": "2026-06-04",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1299,
+          "actionAmount": 1299,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192482",
+          "claimDate": "2026-06-03",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 400,
+          "actionAmount": 400,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "192481",
+          "claimDate": "2026-06-02",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Computer Hire Charge",
+          "billAmount": 500,
+          "actionAmount": 500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "193102",
+          "claimDate": "2026-06-02",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 2260,
+          "actionAmount": 2260,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191627",
+          "claimDate": "2026-06-01",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 320,
+          "actionAmount": 320,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "191628",
+          "claimDate": "2026-06-01",
+          "claimType": "Printing Stationary and courier",
+          "claimSubType": "Courier Charges",
+          "billAmount": 150,
+          "actionAmount": 150,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190912",
+          "claimDate": "2026-05-22",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 460,
+          "actionAmount": 460,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190911",
+          "claimDate": "2026-05-22",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 3780,
+          "actionAmount": 3780,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190820",
+          "claimDate": "2026-05-21",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 250,
+          "actionAmount": 250,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190820",
+          "claimDate": "2026-05-20",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 1640,
+          "actionAmount": 1640,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190820",
+          "claimDate": "2026-05-20",
+          "claimType": "Conveyance",
+          "claimSubType": "Parking or Toll Expenses",
+          "billAmount": 288,
+          "actionAmount": 288,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190821",
+          "claimDate": "2026-05-20",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1375,
+          "actionAmount": 1375,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190654",
+          "claimDate": "2026-05-18",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 1300,
+          "actionAmount": 1300,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190417",
+          "claimDate": "2026-05-15",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 4020,
+          "actionAmount": 4020,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190631",
+          "claimDate": "2026-05-15",
+          "claimType": "Conveyance",
+          "claimSubType": "Parking or Toll Expenses",
+          "billAmount": 818,
+          "actionAmount": 818,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190642",
+          "claimDate": "2026-05-15",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 850,
+          "actionAmount": 850,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190417",
+          "claimDate": "2026-05-13",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 680,
+          "actionAmount": 680,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190417",
+          "claimDate": "2026-05-12",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "190642",
+          "claimDate": "2026-05-12",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1425,
+          "actionAmount": 1425,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189966",
+          "claimDate": "2026-05-08",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1179,
+          "actionAmount": 1179,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189962",
+          "claimDate": "2026-05-08",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 2950,
+          "actionAmount": 2950,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189963",
+          "claimDate": "2026-05-07",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1147,
+          "actionAmount": 1147,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189962",
+          "claimDate": "2026-05-07",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 2260,
+          "actionAmount": 2260,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189962",
+          "claimDate": "2026-05-06",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 520,
+          "actionAmount": 520,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189551",
+          "claimDate": "2026-04-30",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1551,
+          "actionAmount": 1551,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189551",
+          "claimDate": "2026-04-30",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 6750,
+          "actionAmount": 6750,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189551",
+          "claimDate": "2026-04-30",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 835,
+          "actionAmount": 835,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189549",
+          "claimDate": "2026-04-29",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 130,
+          "actionAmount": 130,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189549",
+          "claimDate": "2026-04-29",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189838",
+          "claimDate": "2026-04-29",
+          "claimType": "Printing Stationary and courier",
+          "claimSubType": "Courier Charges",
+          "billAmount": 250,
+          "actionAmount": 250,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189548",
+          "claimDate": "2026-04-28",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1670,
+          "actionAmount": 1670,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189548",
+          "claimDate": "2026-04-28",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 80,
+          "actionAmount": 80,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189322",
+          "claimDate": "2026-04-27",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 2900,
+          "actionAmount": 2900,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189323",
+          "claimDate": "2026-04-27",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1747,
+          "actionAmount": 1747,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189837",
+          "claimDate": "2026-04-27",
+          "claimType": "Conveyance",
+          "claimSubType": "Parking or Toll Expenses",
+          "billAmount": 818,
+          "actionAmount": 818,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189544",
+          "claimDate": "2026-04-27",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1631,
+          "actionAmount": 1631,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189322",
+          "claimDate": "2026-04-24",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 1450,
+          "actionAmount": 1450,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189322",
+          "claimDate": "2026-04-24",
+          "claimType": "Conveyance",
+          "claimSubType": "Parking or Toll Expenses",
+          "billAmount": 436,
+          "actionAmount": 436,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189323",
+          "claimDate": "2026-04-24",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1391,
+          "actionAmount": 1391,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189322",
+          "claimDate": "2026-04-23",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 390,
+          "actionAmount": 390,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188558",
+          "claimDate": "2026-04-16",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 250,
+          "actionAmount": 250,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188558",
+          "claimDate": "2026-04-15",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 500,
+          "actionAmount": 500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188558",
+          "claimDate": "2026-04-14",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 400,
+          "actionAmount": 400,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188558",
+          "claimDate": "2026-04-13",
+          "claimType": "Conveyance",
+          "claimSubType": "Parking or Toll Expenses",
+          "billAmount": 468,
+          "actionAmount": 468,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188558",
+          "claimDate": "2026-04-13",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 4020,
+          "actionAmount": 4020,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "189323",
+          "claimDate": "2026-04-13",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 151,
+          "actionAmount": 151,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188044",
+          "claimDate": "2026-04-09",
+          "claimType": "Conveyance",
+          "claimSubType": "Parking or Toll Expenses",
+          "billAmount": 185,
+          "actionAmount": 185,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188044",
+          "claimDate": "2026-04-09",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 1800,
+          "actionAmount": 1800,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "188043",
+          "claimDate": "2026-04-09",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1251,
+          "actionAmount": 1251,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187980",
+          "claimDate": "2026-04-08",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 775,
+          "actionAmount": 775,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187981",
+          "claimDate": "2026-04-08",
+          "claimType": "Conveyance",
+          "claimSubType": "Parking or Toll Expenses",
+          "billAmount": 248,
+          "actionAmount": 248,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187981",
+          "claimDate": "2026-04-08",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 1900,
+          "actionAmount": 1900,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187983",
+          "claimDate": "2026-04-07",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 400,
+          "actionAmount": 400,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187843",
+          "claimDate": "2026-04-06",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 550,
+          "actionAmount": 550,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187843",
+          "claimDate": "2026-04-03",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 4180,
+          "actionAmount": 4180,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187843",
+          "claimDate": "2026-04-02",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 1500,
+          "actionAmount": 1500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187828",
+          "claimDate": "2026-04-02",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1400,
+          "actionAmount": 1400,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187829",
+          "claimDate": "2026-04-02",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Computer Hire Charge",
+          "billAmount": 500,
+          "actionAmount": 500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187982",
+          "claimDate": "2026-03-30",
+          "claimType": "Conveyance",
+          "claimSubType": "Personal Vehicle",
+          "billAmount": 400,
+          "actionAmount": 400,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187569",
+          "claimDate": "2026-03-27",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Accommodation",
+          "billAmount": 13500,
+          "actionAmount": 13500,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187569",
+          "claimDate": "2026-03-27",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1910,
+          "actionAmount": 1910,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187569",
+          "claimDate": "2026-03-27",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1035,
+          "actionAmount": 1035,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187568",
+          "claimDate": "2026-03-26",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1462,
+          "actionAmount": 1462,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187567",
+          "claimDate": "2026-03-25",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1510,
+          "actionAmount": 1510,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187566",
+          "claimDate": "2026-03-24",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1477,
+          "actionAmount": 1477,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187565",
+          "claimDate": "2026-03-23",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1534,
+          "actionAmount": 1534,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187564",
+          "claimDate": "2026-03-22",
+          "claimType": "Domestic Travel",
+          "claimSubType": "By Road",
+          "billAmount": 1880,
+          "actionAmount": 1880,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187564",
+          "claimDate": "2026-03-22",
+          "claimType": "Domestic Travel",
+          "claimSubType": "Food Expense",
+          "billAmount": 1633,
+          "actionAmount": 1633,
+          "claimStatus": "Sent for Payment Processing"
+        },
+        {
+          "claimId": "187817",
+          "claimDate": "2026-03-04",
+          "claimType": "Repair and Maintenance",
+          "claimSubType": "Computer Hire Charge",
+          "billAmount": 500,
+          "actionAmount": 500,
+          "claimStatus": "Sent for Payment Processing"
+        }
+      ]
+    }
+  ]
+}
