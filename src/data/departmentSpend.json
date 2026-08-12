@@ -1,125 +1,185 @@
 {
-  "generatedAt": "2026-08-11T12:54:33.524Z",
+  "generatedAt": "2026-08-12T05:53:13.408Z",
   "byDepartment": [
     {
       "department": "Operations",
       "claimedTotal": 1310179.029999999,
       "approvedTotal": 1309182.029999999,
-      "claimCount": 822
+      "claimCount": 822,
+      "travelAllocated": 1427248,
+      "actualTotal": 2736430,
+      "budget": 3108286
     },
     {
       "department": "University BD",
       "claimedTotal": 727428.9899999998,
       "approvedTotal": 719340.07,
-      "claimCount": 1048
+      "claimCount": 1048,
+      "travelAllocated": 1819654,
+      "actualTotal": 2538994,
+      "budget": 2346756
     },
     {
       "department": "University Sales",
       "claimedTotal": 604998.3500000001,
       "approvedTotal": 589496.3500000001,
-      "claimCount": 517
-    },
-    {
-      "department": "Technology",
-      "claimedTotal": 551672.61,
-      "approvedTotal": 551672.61,
-      "claimCount": 46
-    },
-    {
-      "department": "Premier Institutes",
-      "claimedTotal": 319540.56000000006,
-      "approvedTotal": 315241.1,
-      "claimCount": 127
+      "claimCount": 517,
+      "travelAllocated": 897673,
+      "actualTotal": 1487169,
+      "budget": 1859310
     },
     {
       "department": "DSO",
       "claimedTotal": 322305.17,
       "approvedTotal": 311996.17,
-      "claimCount": 345
-    },
-    {
-      "department": "Enterprise",
-      "claimedTotal": 278235.14,
-      "approvedTotal": 278235.14,
-      "claimCount": 259
-    },
-    {
-      "department": "Premier BD",
-      "claimedTotal": 219879,
-      "approvedTotal": 219879,
-      "claimCount": 86
-    },
-    {
-      "department": "Leadership",
-      "claimedTotal": 199745,
-      "approvedTotal": 199745,
-      "claimCount": 79
-    },
-    {
-      "department": "University B2C",
-      "claimedTotal": 203886.57,
-      "approvedTotal": 192602.57,
-      "claimCount": 174
-    },
-    {
-      "department": "Edtech Corporate",
-      "claimedTotal": 171819,
-      "approvedTotal": 171819,
-      "claimCount": 8
+      "claimCount": 345,
+      "travelAllocated": 599027,
+      "actualTotal": 911023,
+      "budget": 1101675
     },
     {
       "department": "TLG",
       "claimedTotal": 154106.34,
       "approvedTotal": 154006.34,
-      "claimCount": 332
+      "claimCount": 332,
+      "travelAllocated": 576455,
+      "actualTotal": 730462,
+      "budget": 897180
     },
     {
-      "department": "Impact",
-      "claimedTotal": 96290.28,
-      "approvedTotal": 96290.28,
-      "claimCount": 20
+      "department": "Enterprise",
+      "claimedTotal": 278235.14,
+      "approvedTotal": 278235.14,
+      "claimCount": 259,
+      "travelAllocated": 449705,
+      "actualTotal": 727940,
+      "budget": 899896
     },
     {
-      "department": "Administration",
-      "claimedTotal": 92774,
-      "approvedTotal": 92774,
-      "claimCount": 10
+      "department": "Technology",
+      "claimedTotal": 551672.61,
+      "approvedTotal": 551672.61,
+      "claimCount": 46,
+      "travelAllocated": 79870,
+      "actualTotal": 631543,
+      "budget": 693235
+    },
+    {
+      "department": "Premier Institutes",
+      "claimedTotal": 319540.56000000006,
+      "approvedTotal": 315241.1,
+      "claimCount": 127,
+      "travelAllocated": 220511,
+      "actualTotal": 535753,
+      "budget": 627835
+    },
+    {
+      "department": "University B2C",
+      "claimedTotal": 203886.57,
+      "approvedTotal": 192602.57,
+      "claimCount": 174,
+      "travelAllocated": 302118,
+      "actualTotal": 494721,
+      "budget": 446564
+    },
+    {
+      "department": "Premier BD",
+      "claimedTotal": 219879,
+      "approvedTotal": 219879,
+      "claimCount": 86,
+      "travelAllocated": 149323,
+      "actualTotal": 369202,
+      "budget": 349438
+    },
+    {
+      "department": "Leadership",
+      "claimedTotal": 199745,
+      "approvedTotal": 199745,
+      "claimCount": 79,
+      "travelAllocated": 137169,
+      "actualTotal": 336914,
+      "budget": 305050
+    },
+    {
+      "department": "Edtech Corporate",
+      "claimedTotal": 171819,
+      "approvedTotal": 171819,
+      "claimCount": 8,
+      "travelAllocated": 13890,
+      "actualTotal": 185709,
+      "budget": 208405
     },
     {
       "department": "Human Resources",
       "claimedTotal": 65419.64,
       "approvedTotal": 65419.64,
-      "claimCount": 58
+      "claimCount": 58,
+      "travelAllocated": 100706,
+      "actualTotal": 166126,
+      "budget": 221598
+    },
+    {
+      "department": "Impact",
+      "claimedTotal": 96290.28,
+      "approvedTotal": 96290.28,
+      "claimCount": 20,
+      "travelAllocated": 34726,
+      "actualTotal": 131016,
+      "budget": 161337
+    },
+    {
+      "department": "Administration",
+      "claimedTotal": 92774,
+      "approvedTotal": 92774,
+      "claimCount": 10,
+      "travelAllocated": 17363,
+      "actualTotal": 110137,
+      "budget": 121121
     },
     {
       "department": "Finance",
       "claimedTotal": 58277.009999999995,
       "approvedTotal": 58277.009999999995,
-      "claimCount": 17
+      "claimCount": 17,
+      "travelAllocated": 29517,
+      "actualTotal": 87794,
+      "budget": 99098
     },
     {
       "department": "Marketing",
       "claimedTotal": 50896.94,
       "approvedTotal": 50896.94,
-      "claimCount": 19
+      "claimCount": 19,
+      "travelAllocated": 32990,
+      "actualTotal": 83887,
+      "budget": 108116
     },
     {
       "department": "DA Operations",
       "claimedTotal": 15297.86,
       "approvedTotal": 15125,
-      "claimCount": 20
+      "claimCount": 20,
+      "travelAllocated": 34726,
+      "actualTotal": 49851,
+      "budget": 61054
     },
     {
       "department": "Premier B2C",
       "claimedTotal": 13238.33,
       "approvedTotal": 13238.33,
-      "claimCount": 10
+      "claimCount": 10,
+      "travelAllocated": 17363,
+      "actualTotal": 30601,
+      "budget": 35060
     },
     {
       "department": "Impact Projects",
       "claimedTotal": 6340,
       "approvedTotal": 6340,
-      "claimCount": 2
+      "claimCount": 2,
+      "travelAllocated": 3473,
+      "actualTotal": 9813,
+      "budget": 13084
     }
   ],
   "byBU": [
@@ -127,193 +187,289 @@
       "bu": "USE",
       "totalAmount": 1320371,
       "bookingCount": 237,
-      "avgAmount": 5571.185654008439
+      "avgAmount": 5571.185654008439,
+      "zingAllocated": 1285114,
+      "actualTotal": 2605485,
+      "budget": 3031343
     },
     {
       "bu": "SSS",
       "totalAmount": 1057742,
       "bookingCount": 147,
-      "avgAmount": 7195.523809523809
+      "avgAmount": 7195.523809523809,
+      "zingAllocated": 797096,
+      "actualTotal": 1854838,
+      "budget": 2151844
     },
     {
       "bu": "PBD",
       "totalAmount": 1033356,
       "bookingCount": 137,
-      "avgAmount": 7542.744525547445
+      "avgAmount": 7542.744525547445,
+      "zingAllocated": 742872,
+      "actualTotal": 1776228,
+      "budget": 1562712
     },
     {
       "bu": "LED",
       "totalAmount": 830291,
       "bookingCount": 111,
-      "avgAmount": 7480.0990990990995
+      "avgAmount": 7480.0990990990995,
+      "zingAllocated": 601889,
+      "actualTotal": 1432180,
+      "budget": 1340144
     },
     {
       "bu": "ENS",
       "totalAmount": 328742,
       "bookingCount": 34,
-      "avgAmount": 9668.882352941177
+      "avgAmount": 9668.882352941177,
+      "zingAllocated": 184362,
+      "actualTotal": 513104,
+      "budget": 677450
     },
     {
       "bu": "ELO",
       "totalAmount": 293166,
       "bookingCount": 38,
-      "avgAmount": 7714.894736842105
-    },
-    {
-      "bu": "CSS",
-      "totalAmount": 238024,
-      "bookingCount": 30,
-      "avgAmount": 7934.133333333333
+      "avgAmount": 7714.894736842105,
+      "zingAllocated": 206052,
+      "actualTotal": 499218,
+      "budget": 614080
     },
     {
       "bu": "CSO",
       "totalAmount": 231770,
       "bookingCount": 35,
-      "avgAmount": 6622
+      "avgAmount": 6622,
+      "zingAllocated": 189785,
+      "actualTotal": 421555,
+      "budget": 405486
+    },
+    {
+      "bu": "CSS",
+      "totalAmount": 238024,
+      "bookingCount": 30,
+      "avgAmount": 7934.133333333333,
+      "zingAllocated": 162673,
+      "actualTotal": 400697,
+      "budget": 473487
     },
     {
       "bu": "SSO",
       "totalAmount": 227550,
       "bookingCount": 29,
-      "avgAmount": 7846.551724137931
-    },
-    {
-      "bu": "CEP",
-      "totalAmount": 150675,
-      "bookingCount": 18,
-      "avgAmount": 8370.833333333334
+      "avgAmount": 7846.551724137931,
+      "zingAllocated": 157250,
+      "actualTotal": 384800,
+      "budget": 473383
     },
     {
       "bu": "USP",
       "totalAmount": 147546,
       "bookingCount": 39,
-      "avgAmount": 3783.230769230769
+      "avgAmount": 3783.230769230769,
+      "zingAllocated": 211474,
+      "actualTotal": 359020,
+      "budget": 438828
     },
     {
       "bu": "PBP",
       "totalAmount": 134989,
       "bookingCount": 22,
-      "avgAmount": 6135.863636363636
+      "avgAmount": 6135.863636363636,
+      "zingAllocated": 119293,
+      "actualTotal": 254282,
+      "budget": 238650
+    },
+    {
+      "bu": "CEP",
+      "totalAmount": 150675,
+      "bookingCount": 18,
+      "avgAmount": 8370.833333333334,
+      "zingAllocated": 97604,
+      "actualTotal": 248279,
+      "budget": 324564
     },
     {
       "bu": "MKT",
       "totalAmount": 120517,
       "bookingCount": 15,
-      "avgAmount": 8034.466666666666
+      "avgAmount": 8034.466666666666,
+      "zingAllocated": 81336,
+      "actualTotal": 201853,
+      "budget": 182948
     },
     {
       "bu": "HRD",
       "totalAmount": 112637,
       "bookingCount": 13,
-      "avgAmount": 8664.384615384615
+      "avgAmount": 8664.384615384615,
+      "zingAllocated": 70491,
+      "actualTotal": 183128,
+      "budget": 237053
     },
     {
       "bu": "CPS",
       "totalAmount": 102265,
       "bookingCount": 13,
-      "avgAmount": 7866.538461538462
-    },
-    {
-      "bu": "EPO",
-      "totalAmount": 78986,
-      "bookingCount": 9,
-      "avgAmount": 8776.222222222223
+      "avgAmount": 7866.538461538462,
+      "zingAllocated": 70491,
+      "actualTotal": 172756,
+      "budget": 215899
     },
     {
       "bu": "ASO",
       "totalAmount": 76053,
       "bookingCount": 10,
-      "avgAmount": 7605.3
+      "avgAmount": 7605.3,
+      "zingAllocated": 54224,
+      "actualTotal": 130277,
+      "budget": 161136
+    },
+    {
+      "bu": "EPO",
+      "totalAmount": 78986,
+      "bookingCount": 9,
+      "avgAmount": 8776.222222222223,
+      "zingAllocated": 48802,
+      "actualTotal": 127788,
+      "budget": 143285
     },
     {
       "bu": "PLC",
       "totalAmount": 67689,
       "bookingCount": 8,
-      "avgAmount": 8461.125
+      "avgAmount": 8461.125,
+      "zingAllocated": 43379,
+      "actualTotal": 111068,
+      "budget": 104280
     },
     {
       "bu": "USU",
       "totalAmount": 52399,
       "bookingCount": 7,
-      "avgAmount": 7485.571428571428
-    },
-    {
-      "bu": "PBS",
-      "totalAmount": 44087,
-      "bookingCount": 4,
-      "avgAmount": 11021.75
-    },
-    {
-      "bu": "DAS",
-      "totalAmount": 43177,
-      "bookingCount": 6,
-      "avgAmount": 7196.166666666667
+      "avgAmount": 7485.571428571428,
+      "zingAllocated": 37957,
+      "actualTotal": 90356,
+      "budget": 119072
     },
     {
       "bu": "Unassigned",
       "totalAmount": 43069,
       "bookingCount": 8,
-      "avgAmount": 5383.625
+      "avgAmount": 5383.625,
+      "zingAllocated": 43379,
+      "actualTotal": 86448,
+      "budget": 102585
+    },
+    {
+      "bu": "DAS",
+      "totalAmount": 43177,
+      "bookingCount": 6,
+      "avgAmount": 7196.166666666667,
+      "zingAllocated": 32535,
+      "actualTotal": 75712,
+      "budget": 91760
+    },
+    {
+      "bu": "PBS",
+      "totalAmount": 44087,
+      "bookingCount": 4,
+      "avgAmount": 11021.75,
+      "zingAllocated": 21690,
+      "actualTotal": 65777,
+      "budget": 74302
     },
     {
       "bu": "18",
       "totalAmount": 34018,
       "bookingCount": 4,
-      "avgAmount": 8504.5
-    },
-    {
-      "bu": "PMO",
-      "totalAmount": 27355,
-      "bookingCount": 3,
-      "avgAmount": 9118.333333333334
+      "avgAmount": 8504.5,
+      "zingAllocated": 21690,
+      "actualTotal": 55708,
+      "budget": 66172
     },
     {
       "bu": "HBC",
       "totalAmount": 26326,
       "bookingCount": 5,
-      "avgAmount": 5265.2
+      "avgAmount": 5265.2,
+      "zingAllocated": 27112,
+      "actualTotal": 53438,
+      "budget": 58317
     },
     {
-      "bu": "EPS",
-      "totalAmount": 25346,
-      "bookingCount": 2,
-      "avgAmount": 12673
+      "bu": "PMO",
+      "totalAmount": 27355,
+      "bookingCount": 3,
+      "avgAmount": 9118.333333333334,
+      "zingAllocated": 16267,
+      "actualTotal": 43622,
+      "budget": 50121
     },
     {
       "bu": "11",
       "totalAmount": 25017,
       "bookingCount": 3,
-      "avgAmount": 8339
+      "avgAmount": 8339,
+      "zingAllocated": 16267,
+      "actualTotal": 41284,
+      "budget": 39628
     },
     {
       "bu": "FIN",
       "totalAmount": 23364,
       "bookingCount": 3,
-      "avgAmount": 7788
+      "avgAmount": 7788,
+      "zingAllocated": 16267,
+      "actualTotal": 39631,
+      "budget": 45524
     },
     {
       "bu": "DAO",
       "totalAmount": 21859,
       "bookingCount": 3,
-      "avgAmount": 7286.333333333333
+      "avgAmount": 7286.333333333333,
+      "zingAllocated": 16267,
+      "actualTotal": 38126,
+      "budget": 49357
+    },
+    {
+      "bu": "EPS",
+      "totalAmount": 25346,
+      "bookingCount": 2,
+      "avgAmount": 12673,
+      "zingAllocated": 10845,
+      "actualTotal": 36191,
+      "budget": 48761
     },
     {
       "bu": "EIO",
       "totalAmount": 20589,
       "bookingCount": 2,
-      "avgAmount": 10294.5
+      "avgAmount": 10294.5,
+      "zingAllocated": 10845,
+      "actualTotal": 31434,
+      "budget": 41912
     },
     {
       "bu": "ADM",
       "totalAmount": 2559,
       "bookingCount": 2,
-      "avgAmount": 1279.5
+      "avgAmount": 1279.5,
+      "zingAllocated": 10845,
+      "actualTotal": 13404,
+      "budget": 14715
     },
     {
       "bu": "0",
       "totalAmount": 1973,
       "bookingCount": 1,
-      "avgAmount": 1973
+      "avgAmount": 1973,
+      "zingAllocated": 5422,
+      "actualTotal": 7395,
+      "budget": 8493
     }
   ]
 }

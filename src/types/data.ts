@@ -3,8 +3,24 @@
 
 export interface DepartmentSpendJson {
   generatedAt: string;
-  byDepartment: { department: string; claimedTotal: number; approvedTotal: number; claimCount: number }[];
-  byBU: { bu: string; totalAmount: number; bookingCount: number; avgAmount: number }[];
+  byDepartment: {
+    department: string;
+    claimedTotal: number;
+    approvedTotal: number;
+    claimCount: number;
+    travelAllocated: number;
+    actualTotal: number;
+    budget: number;
+  }[];
+  byBU: {
+    bu: string;
+    totalAmount: number;
+    bookingCount: number;
+    avgAmount: number;
+    zingAllocated: number;
+    actualTotal: number;
+    budget: number;
+  }[];
 }
 
 export interface TopSpenderClaim {

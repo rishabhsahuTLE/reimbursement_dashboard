@@ -23,7 +23,10 @@ Keep this file updated via the `repo-guardian` agent whenever structure/scripts/
 
 - **Zing**: employee reimbursement claims. Key fields: `EmpCode`, `Employee Name`, `Department`, `BU Head` (identical to Department in this sheet), `Designation`, `Claim Type`/`Claim Sub Type`, `Claim Date`, `Bill Amount` (claimed), `Action Amount` (approved/paid — the "actual" figure everywhere).
 - **Quest2travel**: travel vendor bookings. Key fields: `Emp ID`, `Name of Passenger`, `Travel Month`, `Location` (route), `Nature of Transaction` (Airways/Railways/Bus/Hotel ± Debit/Credit), `Amounts` (fare), `BU` (32 short codes, distinct from Zing's Department/BU Head naming).
-- No budget figures exist anywhere — "budget vs actual" is deliberately reframed as **Claimed vs Approved**.
+- No *real* budget figures exist anywhere. Every widget except `DepartmentSpendChart` reframes
+  "budget vs actual" as **Claimed vs Approved**. `DepartmentSpendChart` is the one exception —
+  at explicit user request it shows a mocked/illustrative budget vs. a cross-allocated actual
+  (see widgets table + `data-prep/transforms/departmentSpend.ts`).
 - Dates mix Excel serials and `DD-MM-YYYY`/`DD.MM.YYYY` text in both sheets — handled by one parser: `data-prep/lib/dateUtils.ts#parseFlexibleDate`.
 - Credit-note rows (`Hotel Credit`, `Bus Credit`) store the refund as a **positive** number in the source — negated during aggregation (`normalize.ts#signedAmount`) so refunds reduce spend rather than inflate it.
 - Quest2travel has no genuine "travel mode" field distinct from expense type (`Nature of Ticket` is a messy duplicate) — `byTravelMode` in `travelAnalytics.json` is deliberately aliased to `byExpenseType`.
@@ -50,7 +53,7 @@ output shape, update both `data-prep/lib/types.ts` and `src/types/data.ts`.
 
 | Component | Data file | Notes |
 |---|---|---|
-| `DepartmentSpendChart` | `departmentSpend.json` | Toggle: Department (Zing, Claimed vs Approved) / BU (Quest2travel, top 15 + "Other") |
+| `DepartmentSpendChart` | `departmentSpend.json` | Toggle: Department / BU (top 15 + "Other"). Grouped bars: mocked illustrative **budget** (seeded PRNG per category, ~80% under/~20% over) vs. a stacked **actual** = the sheet's own real total for that category + the *other* sheet's grand total allocated pro-rata onto it (by claim-count share for departments, by booking-count share for BUs — Zing Department and Quest2travel BU aren't a joinable key). Grand totals reconcile to real sheet totals; only the per-category split + budget are estimated. Colored by entity (Zing/Quest2travel/Budget), not stack position. |
 | `TopSpendersWidget` + `EmployeeDetailModal` | `topSpenders.json` | Top 10 by approved amount; click row → modal |
 | `HighVolumeCarousel` | `highVolumeClaims.json` | Auto-rotating "ticket" tiles, top 5 claim types by count |
 | `ExpenseSummaryLineChart` | `expenseTimeline.json` | Dropdowns: department/employee-wise × monthly/yearly; search-to-add entities, capped at 8 series |
