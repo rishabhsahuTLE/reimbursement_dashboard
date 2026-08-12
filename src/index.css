@@ -457,11 +457,23 @@ a {
 }
 
 /* ---------- Ticket / carousel motif (High-Volume Reimbursements) ---------- */
+.ticket-carousel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
 .ticket {
   position: relative;
   border-radius: var(--radius-sm);
   background: var(--surface-2);
   padding: 16px 18px 14px;
+  flex: 1;
+  min-width: 0;
+}
+
+.ticket-nav-side {
+  flex-shrink: 0;
 }
 
 .ticket-perforation {
