@@ -326,6 +326,11 @@ a {
   color: var(--text-secondary);
 }
 
+.chip-active {
+  border-color: var(--series-1);
+  color: var(--text-primary);
+}
+
 .chip button {
   background: none;
   border: none;

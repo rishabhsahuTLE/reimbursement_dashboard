@@ -33,6 +33,7 @@ export function ExpenseSummaryLineChart() {
   const [granularity, setGranularity] = useState<Granularity>('monthly');
   const [selected, setSelected] = useState<string[] | null>(null); // null = use default
   const [query, setQuery] = useState('');
+  const [isolatedKey, setIsolatedKey] = useState<string | null>(null);
 
   const bucket = expenseTimeline[granularity];
 
@@ -66,10 +67,12 @@ export function ExpenseSummaryLineChart() {
 
   const activeKeys = selected ?? defaultKeys;
   const activeEntities = entities.filter((e) => activeKeys.includes(e.key));
+  const isolatedEntity = isolatedKey ? entities.find((e) => e.key === isolatedKey) ?? null : null;
+  const displayEntities = isolatedEntity ? [isolatedEntity] : activeEntities;
 
   const chartData = bucket.periods.map((period, i) => {
     const row: Record<string, string | number> = { period: periodLabel(period, granularity) };
-    activeEntities.forEach((e) => {
+    displayEntities.forEach((e) => {
       row[e.key] = e.series[i];
     });
     return row;
@@ -88,12 +91,14 @@ export function ExpenseSummaryLineChart() {
 
   function removeEntity(key: string) {
     setSelected(activeKeys.filter((k) => k !== key));
+    if (isolatedKey === key) setIsolatedKey(null);
   }
 
   function switchGroupBy(next: GroupBy) {
     setGroupBy(next);
     setSelected(null);
     setQuery('');
+    setIsolatedKey(null);
   }
 
   return (
@@ -166,7 +171,13 @@ export function ExpenseSummaryLineChart() {
 
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginBottom: 12 }}>
         {activeEntities.map((e) => (
-          <span className="chip" key={e.key}>
+          <span
+            className={`chip${isolatedKey === e.key ? ' chip-active' : ''}`}
+            key={e.key}
+            onClick={() => setIsolatedKey(e.key)}
+            title={`Show only ${e.label}`}
+            style={{ cursor: 'pointer' }}
+          >
             <span
               style={{
                 width: 8,
@@ -177,13 +188,41 @@ export function ExpenseSummaryLineChart() {
               }}
             />
             {e.label}
-            <button type="button" aria-label={`Remove ${e.label}`} onClick={() => removeEntity(e.key)}>
+            <button
+              type="button"
+              aria-label={`Remove ${e.label}`}
+              onClick={(ev) => {
+                ev.stopPropagation();
+                removeEntity(e.key);
+              }}
+            >
               ×
             </button>
           </span>
         ))}
         {activeKeys.length >= MAX_SERIES && <span className="caption">Max {MAX_SERIES} series — remove one to add another</span>}
       </div>
+
+      {isolatedEntity && (
+        <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 12 }}>
+          <span className="caption">Showing only:</span>
+          <span className="chip">
+            <span
+              style={{
+                width: 8,
+                height: 8,
+                borderRadius: 2,
+                background: colorByKey.get(isolatedEntity.key),
+                display: 'inline-block',
+              }}
+            />
+            {isolatedEntity.label}
+            <button type="button" aria-label="Close isolated view" onClick={() => setIsolatedKey(null)}>
+              ×
+            </button>
+          </span>
+        </div>
+      )}
 
       <ResponsiveContainer width="100%" height={280}>
         <LineChart data={chartData} margin={{ top: 4, right: 8, bottom: 0, left: 0 }}>
@@ -194,13 +233,13 @@ export function ExpenseSummaryLineChart() {
             content={<ChartTooltip valueFormatter={(v) => formatINRCompact(v)} />}
             cursor={{ stroke: 'var(--axis-line)' }}
           />
-          {activeEntities.length > 1 && (
+          {displayEntities.length > 1 && (
             <Legend verticalAlign="top" align="right" height={28} wrapperStyle={{ fontSize: 11.5 }} />
           )}
-          {activeEntities.map((e) => (
+          {displayEntities.map((e) => (
             <Line
               key={e.key}
-              type="monotone"
+              type="linear"
               dataKey={e.key}
               name={e.label}
               stroke={colorByKey.get(e.key)}
