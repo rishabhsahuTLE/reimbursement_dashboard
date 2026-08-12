@@ -55,24 +55,26 @@ export function HighVolumeCarousel() {
 
           <hr className="ticket-perforation" />
 
-          <table className="data-table">
-            <thead>
-              <tr>
-                <th>Sub-type</th>
-                <th className="num">Count</th>
-                <th className="num">Amount</th>
-              </tr>
-            </thead>
-            <tbody>
-              {tile.subTypes.slice(0, 5).map((s) => (
-                <tr key={s.claimSubType}>
-                  <td>{s.claimSubType}</td>
-                  <td className="num">{s.count}</td>
-                  <td className="num">{formatINRCompact(s.totalAmount)}</td>
+          <div className="ticket-subtypes">
+            <table className="data-table">
+              <thead>
+                <tr>
+                  <th>Sub-type</th>
+                  <th className="num">Count</th>
+                  <th className="num">Amount</th>
                 </tr>
-              ))}
-            </tbody>
-          </table>
+              </thead>
+              <tbody>
+                {tile.subTypes.slice(0, 5).map((s) => (
+                  <tr key={s.claimSubType}>
+                    <td>{s.claimSubType}</td>
+                    <td className="num">{s.count}</td>
+                    <td className="num">{formatINRCompact(s.totalAmount)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
 
           <div className="ticket-dots" role="tablist" aria-label="Select claim type">
             {tiles.map((t, i) => (

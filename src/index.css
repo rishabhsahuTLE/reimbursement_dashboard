@@ -481,6 +481,11 @@ a {
   flex-shrink: 0;
 }
 
+.ticket-subtypes {
+  height: 195px;
+  overflow-y: auto;
+}
+
 .ticket-perforation {
   border: 0;
   border-top: 1px dashed var(--border-strong);
