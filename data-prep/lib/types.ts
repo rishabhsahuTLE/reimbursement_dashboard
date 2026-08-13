@@ -19,6 +19,9 @@ export interface RawZingRow {
   'Claim Status Description': string | null;
   Grade: string | null;
   'Is Violation': string | null;
+  'Bill No': string | number | null;
+  'Booking Status': string | null;
+  'Posting Status': string | null;
   [extra: string]: unknown;
 }
 
@@ -54,6 +57,9 @@ export interface NormalizedClaim {
   claimStatus: string;
   grade: string;
   isViolation: boolean;
+  billNo: string;
+  bookingStatus: string;
+  postingStatus: string;
 }
 
 export interface NormalizedBooking {
@@ -131,6 +137,9 @@ export interface ConsolidatedReportJson {
     actionAmount: number;
     claimStatus: string;
     isViolation: boolean;
+    billNo: string;
+    bookingStatus: string;
+    postingStatus: string;
   }[];
 }
 

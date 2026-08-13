@@ -48,6 +48,9 @@ export function normalizeZingRows(rows: RawZingRow[], report: SheetQualityReport
       claimStatus: (row['Claim Status Description'] ?? '').toString().trim(),
       grade: (row.Grade ?? 'Unspecified').toString().trim() || 'Unspecified',
       isViolation: (row['Is Violation'] ?? '').toString().trim() === 'Violated',
+      billNo: (row['Bill No'] ?? '').toString().trim(),
+      bookingStatus: (row['Booking Status'] ?? '').toString().trim() || 'Not booked',
+      postingStatus: (row['Posting Status'] ?? '').toString().trim() || 'Not set',
     });
   }
 

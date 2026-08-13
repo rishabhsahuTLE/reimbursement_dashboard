@@ -67,6 +67,9 @@ export interface ConsolidatedReportJson {
     actionAmount: number;
     claimStatus: string;
     isViolation: boolean;
+    billNo: string;
+    bookingStatus: string;
+    postingStatus: string;
   }[];
 }
 

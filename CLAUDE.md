@@ -21,7 +21,7 @@ Keep this file updated via the `repo-guardian` agent whenever structure/scripts/
 
 ## Source data (two sheets in the xlsx)
 
-- **Zing**: employee reimbursement claims. Key fields: `EmpCode`, `Employee Name`, `Department`, `BU Head` (identical to Department in this sheet), `Designation`, `Grade`, `Location`, `Claim Id`, `Claim Type`/`Claim Sub Type`, `Claim Date`, `Bill Amount` (claimed), `Claim Amount` (distinct from `Bill Amount` — differs on 16/3999 rows), `Action Amount` (approved/paid — the "actual" figure everywhere), `Claim Status Description`, `Is Violation` (`Violated`/`Not Violated`, ~2.7% violated).
+- **Zing**: employee reimbursement claims. Key fields: `EmpCode`, `Employee Name`, `Department`, `BU Head` (identical to Department in this sheet), `Designation`, `Grade`, `Location`, `Claim Id`, `Claim Type`/`Claim Sub Type`, `Claim Date`, `Bill Amount` (claimed), `Claim Amount` (distinct from `Bill Amount` — differs on 16/3999 rows), `Action Amount` (approved/paid — the "actual" figure everywhere), `Claim Status Description`, `Is Violation` (`Violated`/`Not Violated`, ~2.7% violated), `Bill No` (67% populated, mixed number/string like `"1"`/`"08DaR"`), `Booking Status` (normalized to `Booked`/`Not booked` — only 617/3999 rows are `Booked`), `Posting Status` (normalized to always `Not set` — this raw column is **100% empty** in the source; kept for UI/filter completeness anyway).
 - **Quest2travel**: travel vendor bookings. Key fields: `Emp ID`, `Name of Passenger`, `Travel Month`, `Location` (route), `Nature of Transaction` (Airways/Railways/Bus/Hotel ± Debit/Credit), `Amounts` (fare), `BU` (32 short codes, distinct from Zing's Department/BU Head naming).
 - No *real* budget figures exist anywhere. Every widget except `DepartmentSpendChart` reframes
   "budget vs actual" as **Claimed vs Approved**. `DepartmentSpendChart` is the one exception —
@@ -57,7 +57,7 @@ ExpenseSummaryLineChart, TopSpendersWidget, MonthlyTrendComboChart, TravelAnalyt
 
 | Component | Data file | Notes |
 |---|---|---|
-| `ConsolidatedReportTable` | `consolidatedReport.json` | Span 12, first widget. One row per Zing claim (3999 rows, no aggregation/cap) — Claim Id, EmpCode, Employee, Department, Location, Grade, Type, Sub Type, Month, Bill ₹, Claim ₹, Approved ₹, Status, Violation. Sortable/paginated via `DataTable`. |
+| `ConsolidatedReportTable` | `consolidatedReport.json` | Renders as three pieces, not one table: (1) a "Report overview" controls Card (span 12) — Entity dropdown (TLE/TLEF; no source data distinguishes entities so the whole dataset is treated as TLE and picking TLEF intentionally shows zero rows, with a caption explaining why), a financial-year dropdown (client-computed Apr–Mar FY from `monthKey`), a free-text search (empCode/employeeName/claimId/billNo), a "Filter" button opening `FilterDrawer`, and an "Export" button (client-side CSV download of the currently-filtered rows); (2) a 6-tile KPI row (Total claim amount, Approved amount, Approval rate, Total claims, Employees, Violations) recomputed live from the filtered rows; (3) the "Consolidated report" table Card (span 12) — one row per Zing claim (3999 rows, no aggregation/cap), fed `filteredRows`, sortable/paginated via `DataTable`. The `FilterDrawer` (slide-in-from-right, opened by the Filter button) holds 10 more dropdown filters — Employee, Claim Type, Claim Sub Type, Department, Location, Grade, Claim Status, Violation, Booking Status, Posting Status — all jointly ANDed with the entity/year/search controls above. |
 | `DepartmentSpendChart` | `departmentSpend.json` | Toggle: Department / BU (top 15 + "Other"). Grouped bars: mocked illustrative **budget** (seeded PRNG per category, ~80% under/~20% over) vs. a stacked **actual** = the sheet's own real total for that category + the *other* sheet's grand total allocated pro-rata onto it (by claim-count share for departments, by booking-count share for BUs — Zing Department and Quest2travel BU aren't a joinable key). Grand totals reconcile to real sheet totals; only the per-category split + budget are estimated. Colored by entity (Zing/Quest2travel/Budget), not stack position. |
 | `HighVolumeCarousel` | `departmentSpend.json` | "Budget utilization alerts" — repurposed from claim-type volume to departments/BUs at ≥90% of (mocked) budget utilization. Department/BU `ToggleGroup` (mirrors `DepartmentSpendChart`'s); same `.ticket*` carousel shell + `useAutoRotate`, tile now shows utilization %, budget, actual, Zing/Quest2travel breakdown. |
 | `ClaimTypeDonutChart` | `claimTypeDistribution.json` | Span 5, "By Claim Type". All 8 Zing claim types + a synthetic 9th category (`Quest2travel (travel bookings)`, total travel spend as one more expense head, broken down by expense type). Top-5/Top-10 dropdown, always folds down to ≤7 individual slices + one neutral "Other" to stay within the 8-color categorical palette; Quest2travel pinned to `var(--series-3)`. |
@@ -69,6 +69,10 @@ ExpenseSummaryLineChart, TopSpendersWidget, MonthlyTrendComboChart, TravelAnalyt
 `src/components/common/DataTable.tsx` — shared generic sortable (click column header, toggles asc/desc)
 + paginated (rows-per-page dropdown + prev/next) table, used by `ConsolidatedReportTable` and
 `TopSpendersWidget`. `TopSpendersJson.employees` (was `.top10`) holds all employees now, not just top 10.
+
+`src/components/common/FilterDrawer.tsx` — shared generic slide-in-from-right drawer (Escape-to-close,
+backdrop-click-to-close; same interaction pattern as `Modal.tsx` but a side panel, not a centered dialog).
+Currently only used by `ConsolidatedReportTable`'s "Filter" button.
 
 ## Design conventions
 

@@ -18,6 +18,9 @@ export function buildConsolidatedReport(claims: NormalizedClaim[]): Consolidated
       actionAmount: c.actionAmount,
       claimStatus: c.claimStatus,
       isViolation: c.isViolation,
+      billNo: c.billNo,
+      bookingStatus: c.bookingStatus,
+      postingStatus: c.postingStatus,
     }));
 
   return { generatedAt: '', rows };
