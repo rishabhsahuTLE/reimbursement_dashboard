@@ -1,0 +1,197 @@
+{
+  "generatedAt": "2026-08-12T13:19:03.960Z",
+  "categories": [
+    {
+      "key": "quest2travel",
+      "label": "Quest2travel (travel bookings)",
+      "count": 998,
+      "totalAmount": 6943507,
+      "subTypes": [
+        {
+          "label": "Air",
+          "count": 695,
+          "totalAmount": 5473999
+        },
+        {
+          "label": "Hotel",
+          "count": 225,
+          "totalAmount": 1380355
+        },
+        {
+          "label": "Rail",
+          "count": 68,
+          "totalAmount": 76096
+        },
+        {
+          "label": "Bus",
+          "count": 10,
+          "totalAmount": 13057
+        }
+      ]
+    },
+    {
+      "key": "Domestic Travel",
+      "label": "Domestic Travel",
+      "count": 2245,
+      "totalAmount": 2510325.490000001,
+      "subTypes": [
+        {
+          "label": "By Road",
+          "count": 1119,
+          "totalAmount": 986526.9399999998
+        },
+        {
+          "label": "Food Expense",
+          "count": 776,
+          "totalAmount": 623832.3500000001
+        },
+        {
+          "label": "Accommodation",
+          "count": 83,
+          "totalAmount": 381967.42000000004
+        },
+        {
+          "label": "By Flight",
+          "count": 11,
+          "totalAmount": 185734
+        },
+        {
+          "label": "By Train",
+          "count": 124,
+          "totalAmount": 135855.31000000003
+        },
+        {
+          "label": "Others",
+          "count": 102,
+          "totalAmount": 134829.47
+        },
+        {
+          "label": "Diem Allowances",
+          "count": 30,
+          "totalAmount": 61580
+        }
+      ]
+    },
+    {
+      "key": "Repair and Maintenance",
+      "label": "Repair and Maintenance",
+      "count": 227,
+      "totalAmount": 1335363.77,
+      "subTypes": [
+        {
+          "label": "Misc Expense",
+          "count": 218,
+          "totalAmount": 1329863.77
+        },
+        {
+          "label": "Computer Hire Charge",
+          "count": 9,
+          "totalAmount": 5500
+        }
+      ]
+    },
+    {
+      "key": "Conveyance",
+      "label": "Conveyance",
+      "count": 1310,
+      "totalAmount": 1048236.2599999995,
+      "subTypes": [
+        {
+          "label": "Public Transport",
+          "count": 828,
+          "totalAmount": 580706.2599999999
+        },
+        {
+          "label": "Personal Vehicle",
+          "count": 444,
+          "totalAmount": 453434
+        },
+        {
+          "label": "Parking or Toll Expenses",
+          "count": 38,
+          "totalAmount": 14096
+        }
+      ]
+    },
+    {
+      "key": "Business Promotion",
+      "label": "Business Promotion",
+      "count": 85,
+      "totalAmount": 266780.23000000004,
+      "subTypes": [
+        {
+          "label": "Business Promotion",
+          "count": 85,
+          "totalAmount": 266780.23000000004
+        }
+      ]
+    },
+    {
+      "key": "Printing Stationary and courier",
+      "label": "Printing Stationary and courier",
+      "count": 82,
+      "totalAmount": 213697.02000000002,
+      "subTypes": [
+        {
+          "label": "Stationery Purchases",
+          "count": 35,
+          "totalAmount": 174103.01
+        },
+        {
+          "label": "Photocopy Charges",
+          "count": 17,
+          "totalAmount": 20661
+        },
+        {
+          "label": "Courier Charges",
+          "count": 30,
+          "totalAmount": 18933.010000000002
+        }
+      ]
+    },
+    {
+      "key": "Staff Welfare",
+      "label": "Staff Welfare",
+      "count": 39,
+      "totalAmount": 32422.01,
+      "subTypes": [
+        {
+          "label": "Day Care",
+          "count": 29,
+          "totalAmount": 19825.01
+        },
+        {
+          "label": "Team Lunch and Late Night Claim",
+          "count": 10,
+          "totalAmount": 12597
+        }
+      ]
+    },
+    {
+      "key": "Transportation",
+      "label": "Transportation",
+      "count": 10,
+      "totalAmount": 2551.8,
+      "subTypes": [
+        {
+          "label": "Relocation Cost",
+          "count": 10,
+          "totalAmount": 2551.8
+        }
+      ]
+    },
+    {
+      "key": "Meal Allowance",
+      "label": "Meal Allowance",
+      "count": 1,
+      "totalAmount": 2200,
+      "subTypes": [
+        {
+          "label": "Meal Allowance",
+          "count": 1,
+          "totalAmount": 2200
+        }
+      ]
+    }
+  ]
+}

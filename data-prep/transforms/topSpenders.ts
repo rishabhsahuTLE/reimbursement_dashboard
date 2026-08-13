@@ -46,8 +46,7 @@ export function buildTopSpenders(claims: NormalizedClaim[]): TopSpendersJson {
           })),
       };
     })
-    .sort((a, b) => b.totalApproved - a.totalApproved)
-    .slice(0, 10);
+    .sort((a, b) => b.totalApproved - a.totalApproved);
 
-  return { generatedAt: '', top10: ranked };
+  return { generatedAt: '', employees: ranked };
 }

@@ -21,7 +21,7 @@ Keep this file updated via the `repo-guardian` agent whenever structure/scripts/
 
 ## Source data (two sheets in the xlsx)
 
-- **Zing**: employee reimbursement claims. Key fields: `EmpCode`, `Employee Name`, `Department`, `BU Head` (identical to Department in this sheet), `Designation`, `Claim Type`/`Claim Sub Type`, `Claim Date`, `Bill Amount` (claimed), `Action Amount` (approved/paid — the "actual" figure everywhere).
+- **Zing**: employee reimbursement claims. Key fields: `EmpCode`, `Employee Name`, `Department`, `BU Head` (identical to Department in this sheet), `Designation`, `Grade`, `Location`, `Claim Id`, `Claim Type`/`Claim Sub Type`, `Claim Date`, `Bill Amount` (claimed), `Claim Amount` (distinct from `Bill Amount` — differs on 16/3999 rows), `Action Amount` (approved/paid — the "actual" figure everywhere), `Claim Status Description`, `Is Violation` (`Violated`/`Not Violated`, ~2.7% violated).
 - **Quest2travel**: travel vendor bookings. Key fields: `Emp ID`, `Name of Passenger`, `Travel Month`, `Location` (route), `Nature of Transaction` (Airways/Railways/Bus/Hotel ± Debit/Credit), `Amounts` (fare), `BU` (32 short codes, distinct from Zing's Department/BU Head naming).
 - No *real* budget figures exist anywhere. Every widget except `DepartmentSpendChart` reframes
   "budget vs actual" as **Claimed vs Approved**. `DepartmentSpendChart` is the one exception —
@@ -42,8 +42,9 @@ data-prep/lib/
   normalizeRows.ts              raw rows -> NormalizedClaim[] / NormalizedBooking[], skip+log bad rows
   qualityReport.ts              accumulates skip counts -> src/data/_dataQuality.json
   types.ts                      raw row shapes + output JSON shapes (source of truth)
-data-prep/transforms/           one file per output JSON (departmentSpend, topSpenders,
-                                 highVolumeClaims, expenseTimeline, monthlyTrend, travelAnalytics)
+data-prep/transforms/           one file per output JSON (departmentSpend, consolidatedReport,
+                                 topSpenders, claimTypeDistribution, expenseTimeline, monthlyTrend,
+                                 travelAnalytics)
 ```
 
 Output JSON shapes are mirrored by hand in `src/types/data.ts` — if you change a transform's
@@ -51,14 +52,23 @@ output shape, update both `data-prep/lib/types.ts` and `src/types/data.ts`.
 
 ## Widgets (`src/components/charts/`)
 
+Order in `App.tsx`: ConsolidatedReportTable, DepartmentSpendChart, HighVolumeCarousel, ClaimTypeDonutChart,
+ExpenseSummaryLineChart, TopSpendersWidget, MonthlyTrendComboChart, TravelAnalyticsPanel.
+
 | Component | Data file | Notes |
 |---|---|---|
+| `ConsolidatedReportTable` | `consolidatedReport.json` | Span 12, first widget. One row per Zing claim (3999 rows, no aggregation/cap) — Claim Id, EmpCode, Employee, Department, Location, Grade, Type, Sub Type, Month, Bill ₹, Claim ₹, Approved ₹, Status, Violation. Sortable/paginated via `DataTable`. |
 | `DepartmentSpendChart` | `departmentSpend.json` | Toggle: Department / BU (top 15 + "Other"). Grouped bars: mocked illustrative **budget** (seeded PRNG per category, ~80% under/~20% over) vs. a stacked **actual** = the sheet's own real total for that category + the *other* sheet's grand total allocated pro-rata onto it (by claim-count share for departments, by booking-count share for BUs — Zing Department and Quest2travel BU aren't a joinable key). Grand totals reconcile to real sheet totals; only the per-category split + budget are estimated. Colored by entity (Zing/Quest2travel/Budget), not stack position. |
-| `TopSpendersWidget` + `EmployeeDetailModal` | `topSpenders.json` | Top 10 by approved amount; click row → modal |
-| `HighVolumeCarousel` | `highVolumeClaims.json` | Auto-rotating "ticket" tiles, top 5 claim types by count |
+| `HighVolumeCarousel` | `departmentSpend.json` | "Budget utilization alerts" — repurposed from claim-type volume to departments/BUs at ≥90% of (mocked) budget utilization. Department/BU `ToggleGroup` (mirrors `DepartmentSpendChart`'s); same `.ticket*` carousel shell + `useAutoRotate`, tile now shows utilization %, budget, actual, Zing/Quest2travel breakdown. |
+| `ClaimTypeDonutChart` | `claimTypeDistribution.json` | Span 5, "By Claim Type". All 8 Zing claim types + a synthetic 9th category (`Quest2travel (travel bookings)`, total travel spend as one more expense head, broken down by expense type). Top-5/Top-10 dropdown, always folds down to ≤7 individual slices + one neutral "Other" to stay within the 8-color categorical palette; Quest2travel pinned to `var(--series-3)`. |
+| `TopSpendersWidget` + `EmployeeDetailModal` | `topSpenders.json` | Span 12, "Employee-wise expense summary". All ~161 employees (no top-10 cap), sortable/paginated via `DataTable`; click row → modal (unchanged). |
 | `ExpenseSummaryLineChart` | `expenseTimeline.json` | Dropdowns: department/employee-wise × monthly/yearly; search-to-add entities, capped at 8 series |
 | `MonthlyTrendComboChart` | `monthlyTrend.json` | Two stacked single-axis charts (total spend bars + % change bars) — deliberately NOT a dual-axis chart, see dataviz anti-patterns |
 | `TravelAnalyticsPanel` | `travelAnalytics.json` | Dropdown across 5 dimensions, plots average fare |
+
+`src/components/common/DataTable.tsx` — shared generic sortable (click column header, toggles asc/desc)
++ paginated (rows-per-page dropdown + prev/next) table, used by `ConsolidatedReportTable` and
+`TopSpendersWidget`. `TopSpendersJson.employees` (was `.top10`) holds all employees now, not just top 10.
 
 ## Design conventions
 
@@ -67,7 +77,8 @@ output shape, update both `data-prep/lib/types.ts` and `src/types/data.ts`.
   legends only for 2+ series, rect legend icons for bars vs line icons for lines).
 - Currency formatting uses `Intl.NumberFormat('en-IN', ...)` (`src/utils/format.ts`) for
   Indian digit grouping and K/L/Cr compact notation — not `$`/`K`/`M`.
-- Light/dark theme via `prefers-color-scheme` only (no manual toggle built).
+- Light mode only — dark mode (`@media (prefers-color-scheme: dark)` block in `src/index.css`) was
+  removed entirely at explicit user request. `:root` light tokens are the only theme.
 - All Recharts `Bar`/`Line` elements set `isAnimationActive={false}` — deterministic
   render, no flash-of-unstyled-chart on first paint.
 

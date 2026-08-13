@@ -47,16 +47,37 @@ export interface TopSpender {
 
 export interface TopSpendersJson {
   generatedAt: string;
-  top10: TopSpender[];
+  employees: TopSpender[];
 }
 
-export interface HighVolumeClaimsJson {
+export interface ConsolidatedReportJson {
   generatedAt: string;
-  tiles: {
+  rows: {
+    claimId: string;
+    empCode: string;
+    employeeName: string;
+    department: string;
+    location: string;
+    grade: string;
     claimType: string;
-    claimCount: number;
+    claimSubType: string;
+    monthKey: string;
+    billAmount: number;
+    claimAmount: number;
+    actionAmount: number;
+    claimStatus: string;
+    isViolation: boolean;
+  }[];
+}
+
+export interface ClaimTypeDistributionJson {
+  generatedAt: string;
+  categories: {
+    key: string;
+    label: string;
+    count: number;
     totalAmount: number;
-    subTypes: { claimSubType: string; count: number; totalAmount: number }[];
+    subTypes: { label: string; count: number; totalAmount: number }[];
   }[];
 }
 

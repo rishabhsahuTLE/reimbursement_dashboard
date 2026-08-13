@@ -28,6 +28,7 @@ export function normalizeZingRows(rows: RawZingRow[], report: SheetQualityReport
     }
 
     const billAmount = typeof row['Bill Amount'] === 'number' ? row['Bill Amount'] : actionAmount;
+    const claimAmount = typeof row['Claim Amount'] === 'number' ? row['Claim Amount'] : billAmount;
 
     claims.push({
       empCode,
@@ -42,8 +43,11 @@ export function normalizeZingRows(rows: RawZingRow[], report: SheetQualityReport
       monthKey: monthKey(claimDate),
       yearKey: yearKey(claimDate),
       billAmount,
+      claimAmount,
       actionAmount,
       claimStatus: (row['Claim Status Description'] ?? '').toString().trim(),
+      grade: (row.Grade ?? 'Unspecified').toString().trim() || 'Unspecified',
+      isViolation: (row['Is Violation'] ?? '').toString().trim() === 'Violated',
     });
   }
 

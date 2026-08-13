@@ -61,7 +61,7 @@ export function ExpenseSummaryLineChart() {
 
   const defaultKeys = useMemo(() => {
     if (groupBy === 'department') return entities.slice(0, DEFAULT_DEPARTMENT_COUNT).map((e) => e.key);
-    const topSpenderCodes = new Set(topSpenders.top10.map((e) => e.empCode));
+    const topSpenderCodes = new Set(topSpenders.employees.slice(0, 10).map((e) => e.empCode));
     return entities.filter((e) => topSpenderCodes.has(e.key)).map((e) => e.key);
   }, [entities, groupBy]);
 

@@ -1,6 +1,8 @@
 import { DashboardLayout } from './components/layout/DashboardLayout';
+import { ConsolidatedReportTable } from './components/charts/ConsolidatedReportTable';
 import { DepartmentSpendChart } from './components/charts/DepartmentSpendChart';
 import { HighVolumeCarousel } from './components/charts/HighVolumeCarousel';
+import { ClaimTypeDonutChart } from './components/charts/ClaimTypeDonutChart';
 import { TopSpendersWidget } from './components/charts/TopSpendersWidget';
 import { ExpenseSummaryLineChart } from './components/charts/ExpenseSummaryLineChart';
 import { MonthlyTrendComboChart } from './components/charts/MonthlyTrendComboChart';
@@ -33,10 +35,12 @@ function App() {
       </header>
 
       <DashboardLayout>
+        <ConsolidatedReportTable />
         <DepartmentSpendChart />
         <HighVolumeCarousel />
-        <TopSpendersWidget />
+        <ClaimTypeDonutChart />
         <ExpenseSummaryLineChart />
+        <TopSpendersWidget />
         <MonthlyTrendComboChart />
         <TravelAnalyticsPanel />
       </DashboardLayout>

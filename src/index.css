@@ -37,34 +37,6 @@
   --shadow-card: 0 1px 2px rgba(11, 11, 11, 0.04), 0 8px 24px -12px rgba(11, 11, 11, 0.10);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    color-scheme: dark;
-    --page-bg: #0d0d0d;
-    --surface: #1a1a19;
-    --surface-2: #232322;
-    --text-primary: #ffffff;
-    --text-secondary: #c3c2b7;
-    --text-muted: #898781;
-    --grid-line: #2c2c2a;
-    --axis-line: #383835;
-    --border: rgba(255, 255, 255, 0.1);
-    --border-strong: rgba(255, 255, 255, 0.18);
-
-    --series-1: #3987e5;
-    --series-2: #d95926;
-    --series-3: #199e70;
-    --series-4: #c98500;
-    --series-5: #d55181;
-    --series-6: #008300;
-    --series-7: #9085e9;
-    --series-8: #e66767;
-
-    --success-text: #0ca30c;
-    --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px -12px rgba(0, 0, 0, 0.5);
-  }
-}
-
 * {
   box-sizing: border-box;
 }
@@ -116,6 +88,11 @@ a {
 
 .text-secondary {
   color: var(--text-secondary);
+}
+
+.text-critical {
+  color: var(--critical);
+  font-weight: 500;
 }
 
 .tabular {
@@ -386,6 +363,67 @@ a {
 
 .row-clickable:hover {
   background: var(--surface-2);
+}
+
+.data-table-scroll {
+  overflow-x: auto;
+}
+
+.sortable-th {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  text-transform: inherit;
+  letter-spacing: inherit;
+  cursor: pointer;
+  width: 100%;
+}
+
+.data-table th.num .sortable-th {
+  justify-content: flex-end;
+}
+
+.sort-icon {
+  font-size: 9px;
+  color: var(--text-muted);
+  opacity: 0.55;
+}
+
+.sort-icon.active {
+  color: var(--series-1);
+  opacity: 1;
+}
+
+.table-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.table-pagination-size {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.table-pagination-nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.table-pagination-nav .ticket-nav:disabled {
+  opacity: 0.35;
+  cursor: default;
 }
 
 /* ---------- Modal ---------- */

@@ -14,8 +14,11 @@ export interface RawZingRow {
   'Claim Sub Type': string | null;
   'Claim Date': string | number | null;
   'Bill Amount': number | null;
+  'Claim Amount': number | null;
   'Action Amount': number | null;
   'Claim Status Description': string | null;
+  Grade: string | null;
+  'Is Violation': string | null;
   [extra: string]: unknown;
 }
 
@@ -46,8 +49,11 @@ export interface NormalizedClaim {
   monthKey: string;
   yearKey: string;
   billAmount: number;
+  claimAmount: number;
   actionAmount: number;
   claimStatus: string;
+  grade: string;
+  isViolation: boolean;
 }
 
 export interface NormalizedBooking {
@@ -87,7 +93,7 @@ export interface DepartmentSpendJson {
 
 export interface TopSpendersJson {
   generatedAt: string;
-  top10: {
+  employees: {
     empCode: string;
     name: string;
     department: string;
@@ -108,13 +114,34 @@ export interface TopSpendersJson {
   }[];
 }
 
-export interface HighVolumeClaimsJson {
+export interface ConsolidatedReportJson {
   generatedAt: string;
-  tiles: {
+  rows: {
+    claimId: string;
+    empCode: string;
+    employeeName: string;
+    department: string;
+    location: string;
+    grade: string;
     claimType: string;
-    claimCount: number;
+    claimSubType: string;
+    monthKey: string;
+    billAmount: number;
+    claimAmount: number;
+    actionAmount: number;
+    claimStatus: string;
+    isViolation: boolean;
+  }[];
+}
+
+export interface ClaimTypeDistributionJson {
+  generatedAt: string;
+  categories: {
+    key: string;
+    label: string;
+    count: number;
     totalAmount: number;
-    subTypes: { claimSubType: string; count: number; totalAmount: number }[];
+    subTypes: { label: string; count: number; totalAmount: number }[];
   }[];
 }
 

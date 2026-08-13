@@ -7,7 +7,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-EXPECT="${1:-Top 10 spenders}"
+EXPECT="${1:-Reimbursement Analytics}"
 PORT=4173
 
 echo "==> Building..."

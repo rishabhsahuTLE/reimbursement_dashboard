@@ -7,9 +7,10 @@ import { normalizeQuestRows, normalizeZingRows } from './lib/normalizeRows';
 import { SheetQualityReport } from './lib/qualityReport';
 import type { DataQualityJson } from './lib/types';
 
+import { buildClaimTypeDistribution } from './transforms/claimTypeDistribution';
+import { buildConsolidatedReport } from './transforms/consolidatedReport';
 import { buildDepartmentSpend } from './transforms/departmentSpend';
 import { buildExpenseTimeline } from './transforms/expenseTimeline';
-import { buildHighVolumeClaims } from './transforms/highVolumeClaims';
 import { buildMonthlyTrend } from './transforms/monthlyTrend';
 import { buildTopSpenders } from './transforms/topSpenders';
 import { buildTravelAnalytics } from './transforms/travelAnalytics';
@@ -40,8 +41,9 @@ function main() {
   console.log(`Quest2travel: ${bookings.length}/${questReport.totalRows} rows usable`);
 
   writeJson('departmentSpend.json', buildDepartmentSpend(claims, bookings));
+  writeJson('consolidatedReport.json', buildConsolidatedReport(claims));
   writeJson('topSpenders.json', buildTopSpenders(claims));
-  writeJson('highVolumeClaims.json', buildHighVolumeClaims(claims));
+  writeJson('claimTypeDistribution.json', buildClaimTypeDistribution(claims, bookings));
   writeJson('expenseTimeline.json', buildExpenseTimeline(claims));
   writeJson('monthlyTrend.json', buildMonthlyTrend(claims));
   writeJson('travelAnalytics.json', buildTravelAnalytics(bookings));
