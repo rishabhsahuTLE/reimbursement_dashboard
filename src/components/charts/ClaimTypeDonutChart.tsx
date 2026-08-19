@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Cell, Legend, Pie, PieChart, ResponsiveContainer, Tooltip } from 'recharts';
 import { Card } from '../layout/Card';
 import { Dropdown } from '../common/Dropdown';
@@ -87,6 +87,12 @@ function DonutTooltip({
 
 export function ClaimTypeDonutChart() {
   const [topN, setTopN] = useState<TopN>('10');
+  const [hovered, setHovered] = useState<Slice | null>(null);
+  const containerRef = useRef<HTMLDivElement>(null);
+  // Pie's cx="38%" resolves against the plot area *after* Recharts subtracts the
+  // legend's measured width (it sits to the right), so the true pixel center isn't
+  // 38% of this div's own width — it has to be measured from the rendered legend.
+  const [centerLeft, setCenterLeft] = useState<number | null>(null);
 
   const rows: Slice[] = useMemo(() => {
     const effectiveN = Math.min(Number(topN), MAX_INDIVIDUAL_SLICES, allCategories.length);
@@ -111,6 +117,25 @@ export function ClaimTypeDonutChart() {
     return slices;
   }, [topN]);
 
+  useEffect(() => {
+    const container = containerRef.current;
+    if (!container) return;
+
+    const recomputeCenter = () => {
+      const containerWidth = container.getBoundingClientRect().width;
+      const legendEl = container.querySelector<HTMLElement>('.recharts-legend-wrapper');
+      const legendWidth = legendEl ? legendEl.getBoundingClientRect().width : 0;
+      setCenterLeft((containerWidth - legendWidth) * 0.38);
+    };
+
+    recomputeCenter();
+    const observer = new ResizeObserver(recomputeCenter);
+    observer.observe(container);
+    const legendEl = container.querySelector('.recharts-legend-wrapper');
+    if (legendEl) observer.observe(legendEl);
+    return () => observer.disconnect();
+  }, [rows]);
+
   return (
     <Card
       title="By Claim Type"
@@ -128,7 +153,7 @@ export function ClaimTypeDonutChart() {
         />
       }
     >
-      <div style={{ position: 'relative', height: 280 }}>
+      <div ref={containerRef} style={{ position: 'relative', height: 280 }}>
         <ResponsiveContainer width="100%" height={280}>
           <PieChart>
             <Pie
@@ -141,6 +166,8 @@ export function ClaimTypeDonutChart() {
               outerRadius="85%"
               paddingAngle={2}
               isAnimationActive={false}
+              onMouseEnter={(_, index) => setHovered(rows[index])}
+              onMouseLeave={() => setHovered(null)}
             >
               {rows.map((r) => (
                 <Cell key={r.key} fill={r.fill} />
@@ -160,16 +187,16 @@ export function ClaimTypeDonutChart() {
           style={{
             position: 'absolute',
             top: '50%',
-            left: '38%',
+            left: centerLeft ?? '38%',
             transform: 'translate(-50%, -50%)',
             textAlign: 'center',
             pointerEvents: 'none',
           }}
         >
           <div className="stat-value" style={{ fontSize: 15 }}>
-            {formatINRCompact(grandTotal)}
+            {formatINRCompact(hovered ? hovered.totalAmount : grandTotal)}
           </div>
-          <div className="caption">Total</div>
+          <div className="caption">{hovered ? hovered.label : 'Total'}</div>
         </div>
       </div>
       <p className="caption">
