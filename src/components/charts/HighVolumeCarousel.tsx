@@ -17,19 +17,29 @@ interface AlertTile {
   utilization: number;
   zingAmount: number;
   travelAmount: number;
+  budgetSource: 'real' | 'mock';
+  budgetPeriodLabel?: string;
 }
 
+// Real-budget departments compare against the FY26-27-YTD actual (matching the same
+// window as `budget`), not the all-time actualTotal — see departmentSpend.ts.
 const DEPARTMENT_TILES: AlertTile[] = departmentSpend.byDepartment
-  .filter((r) => r.budget > 0 && r.actualTotal / r.budget >= UTILIZATION_THRESHOLD)
-  .map((r) => ({
-    key: r.department,
-    name: r.department,
-    budget: r.budget,
-    actualTotal: r.actualTotal,
-    utilization: r.actualTotal / r.budget,
-    zingAmount: r.approvedTotal,
-    travelAmount: r.travelAllocated,
-  }))
+  .map((r) => {
+    const isReal = r.budgetSource === 'real';
+    const actualTotal = isReal ? (r.ytdActualTotal ?? 0) : r.actualTotal;
+    return {
+      key: r.department,
+      name: r.department,
+      budget: r.budget,
+      actualTotal,
+      utilization: r.budget ? actualTotal / r.budget : 0,
+      zingAmount: isReal ? (r.ytdApprovedTotal ?? 0) : r.approvedTotal,
+      travelAmount: isReal ? (r.ytdTravelAllocated ?? 0) : r.travelAllocated,
+      budgetSource: (isReal ? 'real' : 'mock') as 'real' | 'mock',
+      budgetPeriodLabel: r.budgetPeriodLabel,
+    };
+  })
+  .filter((t) => t.budget > 0 && t.utilization >= UTILIZATION_THRESHOLD)
   .sort((a, b) => b.utilization - a.utilization);
 
 const BU_TILES: AlertTile[] = departmentSpend.byBU
@@ -42,6 +52,7 @@ const BU_TILES: AlertTile[] = departmentSpend.byBU
     utilization: r.actualTotal / r.budget,
     zingAmount: r.zingAllocated,
     travelAmount: r.totalAmount,
+    budgetSource: 'mock' as const,
   }))
   .sort((a, b) => b.utilization - a.utilization);
 
@@ -60,7 +71,7 @@ export function HighVolumeCarousel() {
   return (
     <Card
       title="Budget utilization alerts"
-      subtitle={`${tiles.length} ${noun} at or over 90% of (illustrative) budget`}
+      subtitle={`${tiles.length} ${noun} at or over 90% of budget`}
       span={4}
       toolbar={
         <ToggleGroup
@@ -110,7 +121,7 @@ export function HighVolumeCarousel() {
                   {formatINRCompact(tile.budget)}
                 </div>
                 <div className="caption" style={{ marginTop: 2 }}>
-                  Budget (illustrative)
+                  {tile.budgetSource === 'real' ? `Budget (${tile.budgetPeriodLabel} YTD)` : 'Budget (illustrative)'}
                 </div>
               </div>
               <div>
@@ -118,7 +129,7 @@ export function HighVolumeCarousel() {
                   {formatINRCompact(tile.actualTotal)}
                 </div>
                 <div className="caption" style={{ marginTop: 2 }}>
-                  Actual spend
+                  {tile.budgetSource === 'real' ? `Actual (${tile.budgetPeriodLabel} YTD)` : 'Actual spend'}
                 </div>
               </div>
             </div>
@@ -165,11 +176,13 @@ export function HighVolumeCarousel() {
           </button>
         </div>
       ) : (
-        <p className="caption">No {noun} are currently at or over 90% of their (illustrative) budget.</p>
+        <p className="caption">No {noun} are currently at or over 90% of their budget.</p>
       )}
       <p className="caption" style={{ marginTop: 10 }}>
-        Budget is mocked for illustration (no real budget data exists) — see the Budget vs. Actual widget for the
-        allocation methodology behind the Zing/Quest2travel split.
+        {view === 'department'
+          ? "Budget is real (FY26-27 travel budget workbook, year-to-date) for the departments it covers; mocked/illustrative for the rest, since no real figures exist for them."
+          : "Budget is mocked for illustration — no real budget breakdown exists for Quest2travel's BU codes."}{' '}
+        See the Budget vs. Actual widget for the allocation methodology behind the Zing/Quest2travel split.
       </p>
     </Card>
   );

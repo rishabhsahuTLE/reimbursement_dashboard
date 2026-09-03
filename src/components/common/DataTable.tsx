@@ -20,7 +20,7 @@ interface DataTableProps<T> {
   defaultPageSize?: number;
 }
 
-const DEFAULT_PAGE_SIZES = [10, 25, 50, 100];
+const DEFAULT_PAGE_SIZES = [5, 10, 25, 50, 100];
 
 export function DataTable<T>({
   columns,
@@ -29,7 +29,7 @@ export function DataTable<T>({
   onRowClick,
   defaultSort,
   pageSizeOptions = DEFAULT_PAGE_SIZES,
-  defaultPageSize = 25,
+  defaultPageSize = 5,
 }: DataTableProps<T>) {
   const [sortKey, setSortKey] = useState<string | null>(defaultSort?.key ?? null);
   const [sortDirection, setSortDirection] = useState<'asc' | 'desc'>(defaultSort?.direction ?? 'asc');

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-08-13T05:06:50.416Z",
+  "generatedAt": "2026-08-21T07:32:35.010Z",
   "byDepartment": [
     {
       "department": "Operations",
@@ -8,7 +8,13 @@
       "claimCount": 822,
       "travelAllocated": 1427248,
       "actualTotal": 2736430,
-      "budget": 3108286
+      "budget": 1900000,
+      "budgetSource": "real",
+      "ytdApprovedTotal": 917348,
+      "ytdTravelAllocated": 1348373,
+      "ytdActualTotal": 2265722,
+      "budgetFYTotal": 5800000,
+      "budgetPeriodLabel": "Apr 2026 – Jul 2026"
     },
     {
       "department": "University BD",
@@ -17,7 +23,13 @@
       "claimCount": 1048,
       "travelAllocated": 1819654,
       "actualTotal": 2538994,
-      "budget": 2346756
+      "budget": 1300000,
+      "budgetSource": "real",
+      "ytdApprovedTotal": 609489,
+      "ytdTravelAllocated": 1568947,
+      "ytdActualTotal": 2178435,
+      "budgetFYTotal": 3900000,
+      "budgetPeriodLabel": "Apr 2026 – Jul 2026"
     },
     {
       "department": "University Sales",
@@ -26,7 +38,8 @@
       "claimCount": 517,
       "travelAllocated": 897673,
       "actualTotal": 1487169,
-      "budget": 1859310
+      "budget": 1859310,
+      "budgetSource": "mock"
     },
     {
       "department": "DSO",
@@ -35,7 +48,8 @@
       "claimCount": 345,
       "travelAllocated": 599027,
       "actualTotal": 911023,
-      "budget": 1101675
+      "budget": 1101675,
+      "budgetSource": "mock"
     },
     {
       "department": "TLG",
@@ -44,7 +58,8 @@
       "claimCount": 332,
       "travelAllocated": 576455,
       "actualTotal": 730462,
-      "budget": 897180
+      "budget": 897180,
+      "budgetSource": "mock"
     },
     {
       "department": "Enterprise",
@@ -53,7 +68,13 @@
       "claimCount": 259,
       "travelAllocated": 449705,
       "actualTotal": 727940,
-      "budget": 899896
+      "budget": 1000000,
+      "budgetSource": "real",
+      "ytdApprovedTotal": 254670,
+      "ytdTravelAllocated": 404704,
+      "ytdActualTotal": 659374,
+      "budgetFYTotal": 3000000,
+      "budgetPeriodLabel": "Apr 2026 – Jul 2026"
     },
     {
       "department": "Technology",
@@ -62,7 +83,8 @@
       "claimCount": 46,
       "travelAllocated": 79870,
       "actualTotal": 631543,
-      "budget": 693235
+      "budget": 693235,
+      "budgetSource": "mock"
     },
     {
       "department": "Premier Institutes",
@@ -71,7 +93,13 @@
       "claimCount": 127,
       "travelAllocated": 220511,
       "actualTotal": 535753,
-      "budget": 627835
+      "budget": 2000000,
+      "budgetSource": "real",
+      "ytdApprovedTotal": 118511,
+      "ytdTravelAllocated": 111246,
+      "ytdActualTotal": 229757,
+      "budgetFYTotal": 6000000,
+      "budgetPeriodLabel": "Apr 2026 – Jul 2026"
     },
     {
       "department": "University B2C",
@@ -80,7 +108,8 @@
       "claimCount": 174,
       "travelAllocated": 302118,
       "actualTotal": 494721,
-      "budget": 446564
+      "budget": 446564,
+      "budgetSource": "mock"
     },
     {
       "department": "Premier BD",
@@ -89,7 +118,8 @@
       "claimCount": 86,
       "travelAllocated": 149323,
       "actualTotal": 369202,
-      "budget": 349438
+      "budget": 349438,
+      "budgetSource": "mock"
     },
     {
       "department": "Leadership",
@@ -98,7 +128,8 @@
       "claimCount": 79,
       "travelAllocated": 137169,
       "actualTotal": 336914,
-      "budget": 305050
+      "budget": 305050,
+      "budgetSource": "mock"
     },
     {
       "department": "Edtech Corporate",
@@ -107,7 +138,13 @@
       "claimCount": 8,
       "travelAllocated": 13890,
       "actualTotal": 185709,
-      "budget": 208405
+      "budget": 1560000,
+      "budgetSource": "real",
+      "ytdApprovedTotal": 171819,
+      "ytdTravelAllocated": 15344,
+      "ytdActualTotal": 187163,
+      "budgetFYTotal": 4680000,
+      "budgetPeriodLabel": "Apr 2026 – Jul 2026"
     },
     {
       "department": "Human Resources",
@@ -116,7 +153,8 @@
       "claimCount": 58,
       "travelAllocated": 100706,
       "actualTotal": 166126,
-      "budget": 221598
+      "budget": 221598,
+      "budgetSource": "mock"
     },
     {
       "department": "Impact",
@@ -125,7 +163,13 @@
       "claimCount": 20,
       "travelAllocated": 34726,
       "actualTotal": 131016,
-      "budget": 161337
+      "budget": 1700000,
+      "budgetSource": "real",
+      "ytdApprovedTotal": 96290,
+      "ytdTravelAllocated": 38361,
+      "ytdActualTotal": 134651,
+      "budgetFYTotal": 6200000,
+      "budgetPeriodLabel": "Apr 2026 – Jul 2026"
     },
     {
       "department": "Administration",
@@ -134,7 +178,8 @@
       "claimCount": 10,
       "travelAllocated": 17363,
       "actualTotal": 110137,
-      "budget": 121121
+      "budget": 121121,
+      "budgetSource": "mock"
     },
     {
       "department": "Finance",
@@ -143,7 +188,8 @@
       "claimCount": 17,
       "travelAllocated": 29517,
       "actualTotal": 87794,
-      "budget": 99098
+      "budget": 99098,
+      "budgetSource": "mock"
     },
     {
       "department": "Marketing",
@@ -152,7 +198,8 @@
       "claimCount": 19,
       "travelAllocated": 32990,
       "actualTotal": 83887,
-      "budget": 108116
+      "budget": 108116,
+      "budgetSource": "mock"
     },
     {
       "department": "DA Operations",
@@ -161,7 +208,8 @@
       "claimCount": 20,
       "travelAllocated": 34726,
       "actualTotal": 49851,
-      "budget": 61054
+      "budget": 61054,
+      "budgetSource": "mock"
     },
     {
       "department": "Premier B2C",
@@ -170,7 +218,8 @@
       "claimCount": 10,
       "travelAllocated": 17363,
       "actualTotal": 30601,
-      "budget": 35060
+      "budget": 35060,
+      "budgetSource": "mock"
     },
     {
       "department": "Impact Projects",
@@ -179,7 +228,8 @@
       "claimCount": 2,
       "travelAllocated": 3473,
       "actualTotal": 9813,
-      "budget": 13084
+      "budget": 13084,
+      "budgetSource": "mock"
     }
   ],
   "byBU": [
@@ -190,7 +240,8 @@
       "avgAmount": 5571.185654008439,
       "zingAllocated": 1285114,
       "actualTotal": 2605485,
-      "budget": 3031343
+      "budget": 3031343,
+      "budgetSource": "mock"
     },
     {
       "bu": "SSS",
@@ -199,7 +250,8 @@
       "avgAmount": 7195.523809523809,
       "zingAllocated": 797096,
       "actualTotal": 1854838,
-      "budget": 2151844
+      "budget": 2151844,
+      "budgetSource": "mock"
     },
     {
       "bu": "PBD",
@@ -208,7 +260,8 @@
       "avgAmount": 7542.744525547445,
       "zingAllocated": 742872,
       "actualTotal": 1776228,
-      "budget": 1562712
+      "budget": 1562712,
+      "budgetSource": "mock"
     },
     {
       "bu": "LED",
@@ -217,7 +270,8 @@
       "avgAmount": 7480.0990990990995,
       "zingAllocated": 601889,
       "actualTotal": 1432180,
-      "budget": 1340144
+      "budget": 1340144,
+      "budgetSource": "mock"
     },
     {
       "bu": "ENS",
@@ -226,7 +280,8 @@
       "avgAmount": 9668.882352941177,
       "zingAllocated": 184362,
       "actualTotal": 513104,
-      "budget": 677450
+      "budget": 677450,
+      "budgetSource": "mock"
     },
     {
       "bu": "ELO",
@@ -235,7 +290,8 @@
       "avgAmount": 7714.894736842105,
       "zingAllocated": 206052,
       "actualTotal": 499218,
-      "budget": 614080
+      "budget": 614080,
+      "budgetSource": "mock"
     },
     {
       "bu": "CSO",
@@ -244,7 +300,8 @@
       "avgAmount": 6622,
       "zingAllocated": 189785,
       "actualTotal": 421555,
-      "budget": 405486
+      "budget": 405486,
+      "budgetSource": "mock"
     },
     {
       "bu": "CSS",
@@ -253,7 +310,8 @@
       "avgAmount": 7934.133333333333,
       "zingAllocated": 162673,
       "actualTotal": 400697,
-      "budget": 473487
+      "budget": 473487,
+      "budgetSource": "mock"
     },
     {
       "bu": "SSO",
@@ -262,7 +320,8 @@
       "avgAmount": 7846.551724137931,
       "zingAllocated": 157250,
       "actualTotal": 384800,
-      "budget": 473383
+      "budget": 473383,
+      "budgetSource": "mock"
     },
     {
       "bu": "USP",
@@ -271,7 +330,8 @@
       "avgAmount": 3783.230769230769,
       "zingAllocated": 211474,
       "actualTotal": 359020,
-      "budget": 438828
+      "budget": 438828,
+      "budgetSource": "mock"
     },
     {
       "bu": "PBP",
@@ -280,7 +340,8 @@
       "avgAmount": 6135.863636363636,
       "zingAllocated": 119293,
       "actualTotal": 254282,
-      "budget": 238650
+      "budget": 238650,
+      "budgetSource": "mock"
     },
     {
       "bu": "CEP",
@@ -289,7 +350,8 @@
       "avgAmount": 8370.833333333334,
       "zingAllocated": 97604,
       "actualTotal": 248279,
-      "budget": 324564
+      "budget": 324564,
+      "budgetSource": "mock"
     },
     {
       "bu": "MKT",
@@ -298,7 +360,8 @@
       "avgAmount": 8034.466666666666,
       "zingAllocated": 81336,
       "actualTotal": 201853,
-      "budget": 182948
+      "budget": 182948,
+      "budgetSource": "mock"
     },
     {
       "bu": "HRD",
@@ -307,7 +370,8 @@
       "avgAmount": 8664.384615384615,
       "zingAllocated": 70491,
       "actualTotal": 183128,
-      "budget": 237053
+      "budget": 237053,
+      "budgetSource": "mock"
     },
     {
       "bu": "CPS",
@@ -316,7 +380,8 @@
       "avgAmount": 7866.538461538462,
       "zingAllocated": 70491,
       "actualTotal": 172756,
-      "budget": 215899
+      "budget": 215899,
+      "budgetSource": "mock"
     },
     {
       "bu": "ASO",
@@ -325,7 +390,8 @@
       "avgAmount": 7605.3,
       "zingAllocated": 54224,
       "actualTotal": 130277,
-      "budget": 161136
+      "budget": 161136,
+      "budgetSource": "mock"
     },
     {
       "bu": "EPO",
@@ -334,7 +400,8 @@
       "avgAmount": 8776.222222222223,
       "zingAllocated": 48802,
       "actualTotal": 127788,
-      "budget": 143285
+      "budget": 143285,
+      "budgetSource": "mock"
     },
     {
       "bu": "PLC",
@@ -343,7 +410,8 @@
       "avgAmount": 8461.125,
       "zingAllocated": 43379,
       "actualTotal": 111068,
-      "budget": 104280
+      "budget": 104280,
+      "budgetSource": "mock"
     },
     {
       "bu": "USU",
@@ -352,7 +420,8 @@
       "avgAmount": 7485.571428571428,
       "zingAllocated": 37957,
       "actualTotal": 90356,
-      "budget": 119072
+      "budget": 119072,
+      "budgetSource": "mock"
     },
     {
       "bu": "Unassigned",
@@ -361,7 +430,8 @@
       "avgAmount": 5383.625,
       "zingAllocated": 43379,
       "actualTotal": 86448,
-      "budget": 102585
+      "budget": 102585,
+      "budgetSource": "mock"
     },
     {
       "bu": "DAS",
@@ -370,7 +440,8 @@
       "avgAmount": 7196.166666666667,
       "zingAllocated": 32535,
       "actualTotal": 75712,
-      "budget": 91760
+      "budget": 91760,
+      "budgetSource": "mock"
     },
     {
       "bu": "PBS",
@@ -379,7 +450,8 @@
       "avgAmount": 11021.75,
       "zingAllocated": 21690,
       "actualTotal": 65777,
-      "budget": 74302
+      "budget": 74302,
+      "budgetSource": "mock"
     },
     {
       "bu": "18",
@@ -388,7 +460,8 @@
       "avgAmount": 8504.5,
       "zingAllocated": 21690,
       "actualTotal": 55708,
-      "budget": 66172
+      "budget": 66172,
+      "budgetSource": "mock"
     },
     {
       "bu": "HBC",
@@ -397,7 +470,8 @@
       "avgAmount": 5265.2,
       "zingAllocated": 27112,
       "actualTotal": 53438,
-      "budget": 58317
+      "budget": 58317,
+      "budgetSource": "mock"
     },
     {
       "bu": "PMO",
@@ -406,7 +480,8 @@
       "avgAmount": 9118.333333333334,
       "zingAllocated": 16267,
       "actualTotal": 43622,
-      "budget": 50121
+      "budget": 50121,
+      "budgetSource": "mock"
     },
     {
       "bu": "11",
@@ -415,7 +490,8 @@
       "avgAmount": 8339,
       "zingAllocated": 16267,
       "actualTotal": 41284,
-      "budget": 39628
+      "budget": 39628,
+      "budgetSource": "mock"
     },
     {
       "bu": "FIN",
@@ -424,7 +500,8 @@
       "avgAmount": 7788,
       "zingAllocated": 16267,
       "actualTotal": 39631,
-      "budget": 45524
+      "budget": 45524,
+      "budgetSource": "mock"
     },
     {
       "bu": "DAO",
@@ -433,7 +510,8 @@
       "avgAmount": 7286.333333333333,
       "zingAllocated": 16267,
       "actualTotal": 38126,
-      "budget": 49357
+      "budget": 49357,
+      "budgetSource": "mock"
     },
     {
       "bu": "EPS",
@@ -442,7 +520,8 @@
       "avgAmount": 12673,
       "zingAllocated": 10845,
       "actualTotal": 36191,
-      "budget": 48761
+      "budget": 48761,
+      "budgetSource": "mock"
     },
     {
       "bu": "EIO",
@@ -451,7 +530,8 @@
       "avgAmount": 10294.5,
       "zingAllocated": 10845,
       "actualTotal": 31434,
-      "budget": 41912
+      "budget": 41912,
+      "budgetSource": "mock"
     },
     {
       "bu": "ADM",
@@ -460,7 +540,8 @@
       "avgAmount": 1279.5,
       "zingAllocated": 10845,
       "actualTotal": 13404,
-      "budget": 14715
+      "budget": 14715,
+      "budgetSource": "mock"
     },
     {
       "bu": "0",
@@ -469,7 +550,8 @@
       "avgAmount": 1973,
       "zingAllocated": 5422,
       "actualTotal": 7395,
-      "budget": 8493
+      "budget": 8493,
+      "budgetSource": "mock"
     }
   ]
 }

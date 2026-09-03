@@ -85,6 +85,15 @@ export interface DepartmentSpendJson {
     travelAllocated: number;
     actualTotal: number;
     budget: number;
+    budgetSource: 'real' | 'mock';
+    // Present only when budgetSource === 'real': the FY26-27-year-to-date slice of
+    // approved/travel-allocated/actual, scoped to the same months as `budget`, so the
+    // bar being compared to a real budget figure isn't the all-time actualTotal above.
+    ytdApprovedTotal?: number;
+    ytdTravelAllocated?: number;
+    ytdActualTotal?: number;
+    budgetFYTotal?: number;
+    budgetPeriodLabel?: string;
   }[];
   byBU: {
     bu: string;
@@ -94,6 +103,7 @@ export interface DepartmentSpendJson {
     zingAllocated: number;
     actualTotal: number;
     budget: number;
+    budgetSource: 'mock';
   }[];
 }
 

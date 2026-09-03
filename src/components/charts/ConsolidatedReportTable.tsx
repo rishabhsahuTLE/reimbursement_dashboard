@@ -445,7 +445,7 @@ export function ConsolidatedReportTable() {
           rows={filteredRows}
           getRowKey={(r) => r.claimId}
           defaultSort={{ key: 'monthKey', direction: 'desc' }}
-          defaultPageSize={25}
+          defaultPageSize={5}
         />
       </Card>
     </>

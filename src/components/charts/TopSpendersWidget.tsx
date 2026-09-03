@@ -55,7 +55,7 @@ export function TopSpendersWidget() {
         getRowKey={(e) => e.empCode}
         onRowClick={(e) => setSelectedEmpCode(e.empCode)}
         defaultSort={{ key: 'totalApproved', direction: 'desc' }}
-        defaultPageSize={25}
+        defaultPageSize={5}
       />
       <p className="caption">Click an employee to see their full claim breakdown.</p>
 

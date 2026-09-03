@@ -11,6 +11,12 @@ export interface DepartmentSpendJson {
     travelAllocated: number;
     actualTotal: number;
     budget: number;
+    budgetSource: 'real' | 'mock';
+    ytdApprovedTotal?: number;
+    ytdTravelAllocated?: number;
+    ytdActualTotal?: number;
+    budgetFYTotal?: number;
+    budgetPeriodLabel?: string;
   }[];
   byBU: {
     bu: string;
@@ -20,6 +26,7 @@ export interface DepartmentSpendJson {
     zingAllocated: number;
     actualTotal: number;
     budget: number;
+    budgetSource: 'mock';
   }[];
 }
 
