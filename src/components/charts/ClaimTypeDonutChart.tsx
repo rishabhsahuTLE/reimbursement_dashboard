@@ -150,7 +150,7 @@ export function ClaimTypeDonutChart() {
                   <Cell key={r.key} fill={r.fill} />
                 ))}
               </Pie>
-              <Tooltip content={<DonutTooltip />} />
+              <Tooltip content={<DonutTooltip />} wrapperStyle={{ zIndex: 20 }} />
             </PieChart>
           </ResponsiveContainer>
           <div
@@ -161,6 +161,7 @@ export function ClaimTypeDonutChart() {
               transform: 'translate(-50%, -50%)',
               textAlign: 'center',
               pointerEvents: 'none',
+              zIndex: 1,
             }}
           >
             <div className="stat-value" style={{ fontSize: 15 }}>
